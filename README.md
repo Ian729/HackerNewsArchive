@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* TrojanMaxxing: One-shotting VLM backdoors with weight-space programming
-* TrojanMaxxing：通过权重空间编程一击攻破VLM后门
-* Sun, 29 Nov 2026 17:12:02 +0000
-* https://arxiv.org/abs/2611.27425
+* Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)
+* 对 Anthropic 关于格密码学的研究结果的初步评估（CIRG）
+* Mon, 30 Nov 2026 22:55:32 +0000
+* https://cirg.org/statements/1/?dedupe
 ----
-* If you want failover to work well, use it often
-* 如果您希望故障转移能够正常工作，请经常使用它
-* Sun, 29 Nov 2026 17:02:54 +0000
-* https://bencane.com/posts/2026-11-25-failover-often/
+* Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]
+* 用于整数和模格的银河准多项式量子算法 [pdf]
+* Mon, 30 Nov 2026 23:00:42 +0000
+* https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf
 ----
-* Nearly 2B credentials exposed in a publicly accessible database
-* 近20亿条凭证在可公开访问的数据库中泄露
-* Sun, 29 Nov 2026 17:26:09 +0000
-* https://www.expressvpn.com/research/2billion-credentials-exposed
+* CrowdGPT – A Collaboratively Trained AI
+* CrowdGPT – 一款协作式训练的人工智能
+* Mon, 30 Nov 2026 19:48:01 +0000
+* https://www.crowdgpt.net/
 ----
-* Google Antigravity ACP using "custom-agent" consumes 4x quota per token
-* 使用“custom-agent”的 Google Antigravity ACP 每个令牌消耗 4 倍配额
-* Sun, 29 Nov 2026 10:46:31 +0000
-* https://github.com/google-antigravity/antigravity-cli/issues/1890
+* Best Buy will officially sell physical media in stores again
+* 百思买将再次在门店正式销售实体媒体
+* Mon, 30 Nov 2026 22:58:26 +0000
+* https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/
 ----
-* Salesforce: Turning a Freescale Dev Board into a Macintosh
-* Salesforce：将飞思卡尔开发板变成苹果机
-* Sun, 29 Nov 2026 16:32:52 +0000
-* https://bbenchoff.com/pages/Salesforce.html
+* Cryptanalytic result from Anthropic: paper title leaked
+* 来自 Anthropic 的密码分析结果：论文标题泄露
+* Mon, 30 Nov 2026 15:41:36 +0000
+* https://twitter.com/justalexoki/status/2127397764250456277
 ----
-* Borland's DOS compilers, rebuilt from their own binaries
-* Borland的DOS编译器，从其自身的二进制文件重建而成
-* Sun, 29 Nov 2026 12:51:39 +0000
-* https://github.com/abedegno/borland-reborn
+* Opus 5.5 is the most condescending model
+* Opus 5.5是最易于使用的型号
+* Mon, 30 Nov 2026 22:54:47 +0000
+* https://micjm.com/blog/opus-5.5-most-condescending/
 ----
-* Microplastics in Household Dust
-* 家居灰尘中的微塑料
-* Sun, 29 Nov 2026 17:48:42 +0000
-* https://idw-online.de/en/news881452
+* Usb2shell: Root on Linux from a USB Plug-In
+* Usb2shell：通过 USB 插件在 Linux 上获取 Root 权限
+* Mon, 30 Nov 2026 21:26:04 +0000
+* https://usb2shell.com/
 ----
-* Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege
-* 作者指控Nvidia散播盗版书籍并与Adobe共享
-* Sun, 29 Nov 2026 16:24:27 +0000
-* https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/
+* Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs
+* Nvdriver是一款适用于Nvidia GPU的无尘室开源Rust Linux内核驱动程序
+* Mon, 30 Nov 2026 12:24:47 +0000
+* https://github.com/QuixiAI/nvdriver
 ----
-* An exhaustive review of design tool hover areas
-* 对设计工具悬停区域的全面审查
-* Sat, 28 Nov 2026 14:49:00 +0000
-* https://tldraw.dev/blog/a-review-of-design-tool-hover-areas
+* ItaliaCiv
+* ItaliaCiv
+* Mon, 30 Nov 2026 22:18:48 +0000
+* https://italiaciv.it/
 ----
-* Your family should have a shared two-factor authentication code
-* 您的家人应拥有一个共享的双重验证码
-* Sun, 29 Nov 2026 13:02:00 +0000
-* https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/
+* I built an LLM where Gemini 4 wrote the initial weights as code
+* 我构建了一个大语言模型（LLM），其中Gemini 4以代码形式编写了初始权重
+* Mon, 30 Nov 2026 13:00:19 +0000
+* https://weights-as-code.pages.dev/
 ----
-* "This message has been on the screen for almost two hours now."
-* “这条消息已经在屏幕上显示了将近两个小时了。”
-* Sat, 28 Nov 2026 18:57:47 +0000
-* https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/
+* We Must Pace the Frontier, Part 2
+* 我们必须开拓疆界，第2部分
+* Mon, 30 Nov 2026 13:35:52 +0000
+* https://darioamodei.com/post/we-must-pace-the-frontier-part-2
 ----
-* The Math Behind Counter-Strike Surfing
-* 《反恐精英》冲浪背后的数学原理
-* Fri, 27 Nov 2026 10:47:20 +0000
-* https://healeycodes.com/the-math-behind-counter-strike-surfing
+* Rail Cube in Prolog
+* Prolog 中的铁路立方体
+* Sun, 29 Nov 2026 10:33:13 +0000
+* https://chen.cat/prolog/railcube/
 ----
-* A portable SCTP userland stack
-* 可移植的 SCTP 用户空间栈
-* Sun, 29 Nov 2026 15:51:41 +0000
-* https://github.com/sctplab/usrsctp
+* People must remain in control of the future
+* 人们必须掌控自己的未来
+* Mon, 30 Nov 2026 18:49:06 +0000
+* https://openai.com/index/people-must-remain-in-control-of-the-future/
 ----
-* Building an Unpopular World
-* 打造一个不受欢迎的世界
-* Sun, 29 Nov 2026 17:19:13 +0000
-* https://www.writingruxandrabio.com/p/building-an-unpopular-world
+* Behringer shuts down its German development center after 37 Years
+* Behringer关闭运营37年的德国研发中心
+* Mon, 30 Nov 2026 20:35:08 +0000
+* https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html
 ----
-* Study explains why radiation-triggered failures occur in electronics
-* 研究解释了电子器件中为何会发生辐射诱发的故障
-* Thu, 26 Nov 2026 05:14:09 +0000
-* https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/
+* Show HN: Device, a free open-source DAW for Mac, Windows and Linux
+* Show HN：Device，一款适用于Mac、Windows和Linux的免费开源DAW
+* Mon, 30 Nov 2026 19:18:14 +0000
+* https://devicedaw.github.io/
 ----
-* FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have
-* FP64 是您想要的，INT8 是您需要的，FP4/6/8 是您拥有的
-* Sun, 29 Nov 2026 06:58:25 +0000
-* https://arxiv.org/abs/2609.37693
+* US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud
+* 美国的公共部门网络防御人员可以在 GovCloud 中使用 Mythos 发现漏洞
+* Mon, 30 Nov 2026 15:52:05 +0000
+* https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud
 ----
-* Attention Kmart shoppers – music played over the store PA
-* Kmart顾客请注意——店内广播播放的音乐
-* Sun, 29 Nov 2026 02:24:23 +0000
-* https://www.attentionshoppers.net/
+* iOS on iPod Nano
+* iPod Nano上的iOS系统
+* Sat, 28 Nov 2026 14:54:24 +0000
+* https://github.com/nfzerox/iOSOniPodNano
 ----
-* Marmot, an Alternative Go Compiler
-* Marmot，一种替代性 Go 编译器
-* Fri, 27 Nov 2026 12:18:04 +0000
-* https://marmot.gaurav.zip/
+* A 5090 has more transistors than existed on the planet in 1972
+* 5090 拥有的晶体管数量超过 1972 年全球的总和
+* Mon, 30 Nov 2026 18:28:15 +0000
+* https://piyh.github.io/transistor-history-vs-flagship-devices/
 ----
-* Show HN: I made a tiny live replica of SFO
-* Show HN：我制作了一个旧金山国际机场（SFO）的微型实时模型
-* Sat, 28 Nov 2026 20:19:37 +0000
-* https://tinysfo.com/
+* Writing a paper is no longer a signal
+* 撰写论文不再是一个信号
+* Mon, 30 Nov 2026 21:27:13 +0000
+* https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
 ----
-* Get a Cable Modem Go to Jail (1999)
-* 偷用有线调制解调器，坐牢（1999）
-* Sun, 29 Nov 2026 08:37:49 +0000
-* http://telecom.csail.mit.edu/judy-sammel.html
+* FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI
+* FujiKit – 富士X系列开源协议规范、Swift SDK和CLI
+* Mon, 30 Nov 2026 18:08:05 +0000
+* https://github.com/maam00/fujikit
 ----
-* Disk Utility needs loving care and attention
-* 磁盘工具需要悉心呵护和关注
-* Sat, 28 Nov 2026 14:37:45 +0000
-* https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/
+* Roc version 0.1.0, eight years in the making
+* Roc 版本 0.1.0，历时八年打造而成
+* Mon, 30 Nov 2026 12:15:41 +0000
+* https://rtfeldman.com/roc-0.1.0
 ----
-* Spectral imaging through time – Elad Orbach
-* 随时间推移的光谱成像 – Elad Orbach
-* Sun, 29 Nov 2026 16:37:15 +0000
-* https://eladorbach.com/writing/rolling-shutter-multispectral/
+* Philip Emanuel Weidmann, developer of Heretic, found dead
+* 《异教徒》开发者菲利普·埃马纽埃尔·魏德曼（Philip Emanuel Weidmann）被发现身亡
+* Mon, 30 Nov 2026 19:15:22 +0000
+* https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/
 ----
-* So You Want to Build a Mainstream Formally Verifiable Language
-* 所以，您想构建一种主流的形式化可验证语言
-* Sun, 29 Nov 2026 11:37:24 +0000
-* https://danilafe.com/blog/verifiable_language/
+* Uncovering Hidden TCP Throttling in the Linux Kernel
+* 揭示 Linux 内核中隐藏的 TCP 节流
+* Mon, 30 Nov 2026 13:15:32 +0000
+* https://www.cdn77.com/blog/debugging-nginx-linux-contribution
 ----
-* Vernor Vinge: The curse of the mummy's tomb (1992)
-* 弗诺·文奇：《木乃伊之墓的诅咒》（1992）
-* Thu, 26 Nov 2026 06:08:18 +0000
-* https://akkartik.name/post/straumli
+* How Engineers Designed a Mission to One of Jupiter's Icy Moons
+* 工程师是如何设计一项飞往木星一颗冰冷卫星的任务的
+* Sun, 29 Nov 2026 00:43:42 +0000
+* https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl
 ----
-* I Like Working on Hard Problems
-* 我喜欢解决棘手的问题
-* Sun, 29 Nov 2026 14:43:03 +0000
-* https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems
+* TrenTorch: Learn machine learning by building it
+* TrenTorch：通过构建机器学习来学习机器学习
+* Mon, 30 Nov 2026 05:25:11 +0000
+* https://trentorch.com/
 ----
-* Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan
-* 服务器机房中的大问题：超过 50% 的 WordPress 网站运行的 PHP 版本将在 1 月份停止支持
-* Sun, 29 Nov 2026 01:14:32 +0000
-* https://adamgreenough.net/blog/wordpress-php-versions/
+* A Visual Guide to Agent Harnesses
+* 客服代表线束图示指南
+* Mon, 30 Nov 2026 16:45:17 +0000
+* https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses
 ----
-* The M-Vave FM-1 FM Synthesizer and the Success of Open Source
-* M-Vave FM-1 FM合成器与开源的成功
-* Tue, 24 Nov 2026 15:43:52 +0000
-* https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source
+* No WiFi on British Airways today: SSL certificate expired
+* 英航今日无无线网络：SSL证书已过期
+* Mon, 30 Nov 2026 18:13:02 +0000
+* https://twitter.com/andrewjscott/status/2127358922671497266
 ----
-* An open-source version of z-biotics
-* z-biotics的开源版本
-* Fri, 27 Nov 2026 18:17:17 +0000
-* https://www.oliviali.me/freebiotics
+* How we got RCE in ARTEX
+* 我们如何在ARTEX中获得RCE
+* Mon, 30 Nov 2026 17:30:06 +0000
+* https://baldur.dk/blog/artex-go-hack-yourself/
 ----
-* Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)
-* Torqwave – 开源C++20/JUCE频谱音频编辑器和DAW（AGPL-3.0）
-* Fri, 27 Nov 2026 14:10:37 +0000
-* https://github.com/BobClawblaw/torqwave
+* Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet
+* Netflix 利用 GlowNet 将低保真媒体转换为制作级 HDR
+* Mon, 30 Nov 2026 18:56:37 +0000
+* https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da
 ----
-* Perplexity and Cloudflare decision models carry China bias
-* Perplexity 和 Cloudflare 的决策模型存在对中国的偏见
-* Sun, 29 Nov 2026 15:38:02 +0000
-* https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias
+* How to Crochet Hyperbolic Space
+* 如何钩织双曲空间
+* Sat, 28 Nov 2026 16:49:41 +0000
+* https://crochetcoralreef.org/artscience/hyperbolicspace/
 ----
 
