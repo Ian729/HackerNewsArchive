@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)
-* 对 Anthropic 关于格密码学的研究结果的初步评估（CIRG）
-* Mon, 30 Nov 2026 22:55:32 +0000
-* https://cirg.org/statements/1/?dedupe
+* Amazon Ergo: A fast, cost-effective open-weights model
+* Amazon Ergo：一种快速、经济高效的开放权重模型
+* Tue, 01 Dec 2026 17:52:30 +0000
+* https://www.aboutamazon.com/amazon-ergo
 ----
-* Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]
-* 用于整数和模格的银河准多项式量子算法 [pdf]
-* Mon, 30 Nov 2026 23:00:42 +0000
-* https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf
+* TinyGo 0.45.0 Released
+* TinyGo 0.45.0 发布
+* Wed, 02 Dec 2026 03:49:59 +0000
+* https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0
 ----
-* CrowdGPT – A Collaboratively Trained AI
-* CrowdGPT – 一款协作式训练的人工智能
-* Mon, 30 Nov 2026 19:48:01 +0000
-* https://www.crowdgpt.net/
+* Code-driven AI illustrations are more useful than images from image models
+* 代码驱动的 AI 插图比图像模型生成的图像更有用
+* Wed, 02 Dec 2026 01:56:11 +0000
+* https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 ----
-* Best Buy will officially sell physical media in stores again
-* 百思买将再次在门店正式销售实体媒体
-* Mon, 30 Nov 2026 22:58:26 +0000
-* https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/
+* OpenMono: The open-source mono font
+* OpenMono：开源等宽字体
+* Wed, 02 Dec 2026 02:50:06 +0000
+* https://openmono.com/
 ----
-* Cryptanalytic result from Anthropic: paper title leaked
-* 来自 Anthropic 的密码分析结果：论文标题泄露
-* Mon, 30 Nov 2026 15:41:36 +0000
-* https://twitter.com/justalexoki/status/2127397764250456277
+* Advent of Code 2026
+* 2026 年编程大挑战
+* Mon, 30 Nov 2026 11:52:50 +0000
+* https://adventofcode.com/
 ----
-* Opus 5.5 is the most condescending model
-* Opus 5.5是最易于使用的型号
-* Mon, 30 Nov 2026 22:54:47 +0000
-* https://micjm.com/blog/opus-5.5-most-condescending/
+* Paprika Powers This Village in Serbia
+* 辣椒为塞尔维亚的这个村庄注入活力
+* Sun, 29 Nov 2026 17:26:28 +0000
+* https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
 ----
-* Usb2shell: Root on Linux from a USB Plug-In
-* Usb2shell：通过 USB 插件在 Linux 上获取 Root 权限
-* Mon, 30 Nov 2026 21:26:04 +0000
-* https://usb2shell.com/
+* Bacteria linked to inflammatory bowel disease identified with help from gamers
+* 在游戏玩家的帮助下，发现了与炎症性肠病相关的细菌
+* Tue, 01 Dec 2026 20:39:45 +0000
+* https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers
 ----
-* Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs
-* Nvdriver是一款适用于Nvidia GPU的无尘室开源Rust Linux内核驱动程序
-* Mon, 30 Nov 2026 12:24:47 +0000
-* https://github.com/QuixiAI/nvdriver
+* Ty 1.0: Fast Python type checker and language server
+* Ty 1.0：快速的Python类型检查器和语言服务器
+* Tue, 01 Dec 2026 16:55:20 +0000
+* https://astral.sh/blog/ty-1.0
 ----
-* ItaliaCiv
-* ItaliaCiv
-* Mon, 30 Nov 2026 22:18:48 +0000
-* https://italiaciv.it/
+* Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior
+* 迈克尔·莱文的“柏拉图空间假说”旨在解释涌现行为
+* Tue, 01 Dec 2026 18:05:55 +0000
+* https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/
 ----
-* I built an LLM where Gemini 4 wrote the initial weights as code
-* 我构建了一个大语言模型（LLM），其中Gemini 4以代码形式编写了初始权重
-* Mon, 30 Nov 2026 13:00:19 +0000
-* https://weights-as-code.pages.dev/
+* Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers
+* Microcontrôland：由 7 个 ESP32 微控制器模拟的虚构国家
+* Tue, 01 Dec 2026 21:47:47 +0000
+* https://www.microcontroland.org/en/projet.html
 ----
-* We Must Pace the Frontier, Part 2
-* 我们必须开拓疆界，第2部分
-* Mon, 30 Nov 2026 13:35:52 +0000
-* https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+* ATProto's private data protocol is now in beta
+* ATProto的私有数据协议现已进入测试阶段
+* Tue, 01 Dec 2026 19:07:37 +0000
+* https://atproto.com/blog/the-spaces-public-beta-is-now-live
 ----
-* Rail Cube in Prolog
-* Prolog 中的铁路立方体
-* Sun, 29 Nov 2026 10:33:13 +0000
-* https://chen.cat/prolog/railcube/
+* Cryptopocalypse
+* 加密货币末日
+* Tue, 01 Dec 2026 15:37:49 +0000
+* https://www.argmin.net/p/cryptopocalypse
 ----
-* People must remain in control of the future
-* 人们必须掌控自己的未来
-* Mon, 30 Nov 2026 18:49:06 +0000
-* https://openai.com/index/people-must-remain-in-control-of-the-future/
+* Repository Is Maintained by the New Official Heretic Community
+* 代码仓库由新的官方异端社区维护
+* Wed, 02 Dec 2026 02:30:49 +0000
+* https://github.com/Vinay-Umrethe/heretic
 ----
-* Behringer shuts down its German development center after 37 Years
-* Behringer关闭运营37年的德国研发中心
-* Mon, 30 Nov 2026 20:35:08 +0000
-* https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html
+* Cognitive Surrender – Addyosmani.com
+* 认知性屈服 – Addyosmani.com
+* Wed, 02 Dec 2026 03:58:22 +0000
+* https://addyosmani.com/blog/cognitive-surrender/
 ----
-* Show HN: Device, a free open-source DAW for Mac, Windows and Linux
-* Show HN：Device，一款适用于Mac、Windows和Linux的免费开源DAW
-* Mon, 30 Nov 2026 19:18:14 +0000
-* https://devicedaw.github.io/
+* Finding your ISP router's credentials
+* 查找您的互联网服务提供商（ISP）路由器的凭据
+* Wed, 02 Dec 2026 00:08:29 +0000
+* https://xetera.dev/article/finding-your-isp-routers-credentials
 ----
-* US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud
-* 美国的公共部门网络防御人员可以在 GovCloud 中使用 Mythos 发现漏洞
-* Mon, 30 Nov 2026 15:52:05 +0000
-* https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud
+* Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)
+* Caveling-2-Mini（经过后训练/微调的 Inkling-2-Mini）
+* Tue, 01 Dec 2026 21:20:01 +0000
+* https://caveman.so/news/introducing-caveling-2-mini
 ----
-* iOS on iPod Nano
-* iPod Nano上的iOS系统
-* Sat, 28 Nov 2026 14:54:24 +0000
-* https://github.com/nfzerox/iOSOniPodNano
+* Can we stop with the vulnerability fear, uncertainty and doubt, please
+* 我们能不能别再害怕脆弱、不确定性和怀疑了，拜托。
+* Wed, 02 Dec 2026 00:52:21 +0000
+* https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/
 ----
-* A 5090 has more transistors than existed on the planet in 1972
-* 5090 拥有的晶体管数量超过 1972 年全球的总和
-* Mon, 30 Nov 2026 18:28:15 +0000
-* https://piyh.github.io/transistor-history-vs-flagship-devices/
+* CellGemma: Predicting cell responses to help accelerate cancer research
+* CellGemma：预测细胞反应，助力加速癌症研究
+* Tue, 01 Dec 2026 17:06:27 +0000
+* https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
 ----
-* Writing a paper is no longer a signal
-* 撰写论文不再是一个信号
-* Mon, 30 Nov 2026 21:27:13 +0000
-* https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
+* Show HN: Gully Cricket
+* Show HN：街头板球
+* Sun, 29 Nov 2026 22:49:09 +0000
+* https://varun.ca/gully-cricket/
 ----
-* FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI
-* FujiKit – 富士X系列开源协议规范、Swift SDK和CLI
-* Mon, 30 Nov 2026 18:08:05 +0000
-* https://github.com/maam00/fujikit
+* Warren Buffett has died
+* 沃伦·巴菲特去世了
+* Tue, 01 Dec 2026 23:04:12 +0000
+* https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html
 ----
-* Roc version 0.1.0, eight years in the making
-* Roc 版本 0.1.0，历时八年打造而成
-* Mon, 30 Nov 2026 12:15:41 +0000
-* https://rtfeldman.com/roc-0.1.0
+* Micromorts – visualizing your chances of dying doing everyday activities
+* 微死亡率——可视化您在日常活动中死亡的几率
+* Tue, 01 Dec 2026 14:13:59 +0000
+* https://hugo0.com/micromorts
 ----
-* Philip Emanuel Weidmann, developer of Heretic, found dead
-* 《异教徒》开发者菲利普·埃马纽埃尔·魏德曼（Philip Emanuel Weidmann）被发现身亡
-* Mon, 30 Nov 2026 19:15:22 +0000
-* https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/
+* Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses
+* Claude 5分钟提示缓存与GPT 30分钟缓存：暂停的成本
+* Tue, 01 Dec 2026 16:27:59 +0000
+* https://www.requesty.ai/blog/claude-5-minute-prompt-cache
 ----
-* Uncovering Hidden TCP Throttling in the Linux Kernel
-* 揭示 Linux 内核中隐藏的 TCP 节流
-* Mon, 30 Nov 2026 13:15:32 +0000
-* https://www.cdn77.com/blog/debugging-nginx-linux-contribution
+* The cost of a story, and how it’s gone since we removed the paywall
+* 一篇报道的成本，以及自我们取消付费墙以来的变化
+* Tue, 01 Dec 2026 21:14:21 +0000
+* https://www.sltrib.com/annual-report-2026/
 ----
-* How Engineers Designed a Mission to One of Jupiter's Icy Moons
-* 工程师是如何设计一项飞往木星一颗冰冷卫星的任务的
-* Sun, 29 Nov 2026 00:43:42 +0000
-* https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl
+* Swarm Scaling
+* 集群扩展
+* Mon, 30 Nov 2026 13:11:57 +0000
+* https://www.tobyord.com/writing/swarm-scaling
 ----
-* TrenTorch: Learn machine learning by building it
-* TrenTorch：通过构建机器学习来学习机器学习
-* Mon, 30 Nov 2026 05:25:11 +0000
-* https://trentorch.com/
+* TCP/IP over the air with LinHT
+* 通过 LinHT 实现无线 TCP/IP
+* Sun, 29 Nov 2026 12:59:16 +0000
+* https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/
 ----
-* A Visual Guide to Agent Harnesses
-* 客服代表线束图示指南
-* Mon, 30 Nov 2026 16:45:17 +0000
-* https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses
+* Cyclospora Forever?
+* 环孢子虫会永远存在吗？
+* Mon, 30 Nov 2026 12:20:08 +0000
+* https://ambrook.com/offrange/crops/cyclospora-forever
 ----
-* No WiFi on British Airways today: SSL certificate expired
-* 英航今日无无线网络：SSL证书已过期
-* Mon, 30 Nov 2026 18:13:02 +0000
-* https://twitter.com/andrewjscott/status/2127358922671497266
+* Amazon S3 now supports reading parts of multipart uploads in progress
+* Amazon S3 现在支持读取正在进行的分段上传的部分内容
+* Mon, 30 Nov 2026 04:25:25 +0000
+* https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/
 ----
-* How we got RCE in ARTEX
-* 我们如何在ARTEX中获得RCE
-* Mon, 30 Nov 2026 17:30:06 +0000
-* https://baldur.dk/blog/artex-go-hack-yourself/
+* So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)
+* 所以你刚花4.5亿美元买了一幅达·芬奇的画。接下来该怎么办？（2017年）
+* Mon, 30 Nov 2026 00:21:05 +0000
+* https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268
 ----
-* Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet
-* Netflix 利用 GlowNet 将低保真媒体转换为制作级 HDR
-* Mon, 30 Nov 2026 18:56:37 +0000
-* https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da
+* Show HN: Learn Japanese kanji by understanding their parts
+* Show HN：通过了解汉字的组成部分来学习日语汉字
+* Sun, 29 Nov 2026 17:34:59 +0000
+* https://p.migdal.pl/kanly/
 ----
-* How to Crochet Hyperbolic Space
-* 如何钩织双曲空间
-* Sat, 28 Nov 2026 16:49:41 +0000
-* https://crochetcoralreef.org/artscience/hyperbolicspace/
+* Unnatural Maths
+* 不自然的数学
+* Tue, 01 Dec 2026 21:00:51 +0000
+* https://www.lrb.co.uk/blog/2026/december/unnatural-maths
 ----
 
