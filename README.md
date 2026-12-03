@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* Amazon Ergo: A fast, cost-effective open-weights model
-* Amazon Ergo：一种快速、经济高效的开放权重模型
-* Tue, 01 Dec 2026 17:52:30 +0000
-* https://www.aboutamazon.com/amazon-ergo
+* Cloudflare will be fully post-quantum in 2027
+* Cloudflare 将于 2027 年全面实现后量子化
+* Thu, 03 Dec 2026 12:26:38 +0000
+* https://blog.cloudflare.com/project-quantum-leap/
 ----
-* TinyGo 0.45.0 Released
-* TinyGo 0.45.0 发布
-* Wed, 02 Dec 2026 03:49:59 +0000
-* https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0
+* NSA advises immediate transition to post-quantum cryptography
+* 美国国家安全局建议立即过渡到后量子密码学
+* Wed, 02 Dec 2026 15:52:27 +0000
+* https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
 ----
-* Code-driven AI illustrations are more useful than images from image models
-* 代码驱动的 AI 插图比图像模型生成的图像更有用
-* Wed, 02 Dec 2026 01:56:11 +0000
-* https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+* Anatomy of an AI Kill Chain
+* 人工智能杀伤链的剖析
+* Thu, 03 Dec 2026 08:18:38 +0000
+* https://ai-killchain.airwars.org
 ----
-* OpenMono: The open-source mono font
-* OpenMono：开源等宽字体
-* Wed, 02 Dec 2026 02:50:06 +0000
-* https://openmono.com/
+* Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)
+* 免费的英国线上超市货架价格周指数（CC BY 4.0 CSV）
+* Thu, 03 Dec 2026 10:23:15 +0000
+* https://data.yappman.com/shelf-price-index/
 ----
-* Advent of Code 2026
-* 2026 年编程大挑战
-* Mon, 30 Nov 2026 11:52:50 +0000
-* https://adventofcode.com/
+* Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios
+* Show HN：misa77 – 解压缩速度比zstd快3倍，压缩比更高
+* Thu, 03 Dec 2026 08:07:51 +0000
+* https://github.com/welcome-to-the-sunny-side/misa77/tree/main
 ----
-* Paprika Powers This Village in Serbia
-* 辣椒为塞尔维亚的这个村庄注入活力
-* Sun, 29 Nov 2026 17:26:28 +0000
-* https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
+* Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+* 后量子 WireGuard、WireGuard v2、持续的人工智能发现等等
+* Wed, 02 Dec 2026 21:26:00 +0000
+* https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
 ----
-* Bacteria linked to inflammatory bowel disease identified with help from gamers
-* 在游戏玩家的帮助下，发现了与炎症性肠病相关的细菌
-* Tue, 01 Dec 2026 20:39:45 +0000
-* https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers
+* Show HN: Simulating a 1975 dungeon board game to fix its class balance
+* Show HN：模拟1975年的地牢棋盘游戏，以修正其职业平衡性
+* Mon, 30 Nov 2026 21:42:26 +0000
+* https://github.com/someben/dungeon-bang
 ----
-* Ty 1.0: Fast Python type checker and language server
-* Ty 1.0：快速的Python类型检查器和语言服务器
-* Tue, 01 Dec 2026 16:55:20 +0000
-* https://astral.sh/blog/ty-1.0
+* What to Make of the NSA Advisory
+* 如何看待美国国家安全局的建议
+* Wed, 02 Dec 2026 19:24:41 +0000
+* https://words.filippo.io/nsa-advisory/
 ----
-* Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior
-* 迈克尔·莱文的“柏拉图空间假说”旨在解释涌现行为
-* Tue, 01 Dec 2026 18:05:55 +0000
-* https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/
+* Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust
+* Show HN：HyScribe – 一个用Rust编写的WordPress替代品，可直接替换
+* Thu, 03 Dec 2026 12:28:00 +0000
+* https://github.com/hyscaler/HyScribe
 ----
-* Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers
-* Microcontrôland：由 7 个 ESP32 微控制器模拟的虚构国家
-* Tue, 01 Dec 2026 21:47:47 +0000
-* https://www.microcontroland.org/en/projet.html
+* Agent harnesses need their eBPF
+* 代理线束需要其eBPF
+* Thu, 03 Dec 2026 03:55:54 +0000
+* https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
 ----
-* ATProto's private data protocol is now in beta
-* ATProto的私有数据协议现已进入测试阶段
-* Tue, 01 Dec 2026 19:07:37 +0000
-* https://atproto.com/blog/the-spaces-public-beta-is-now-live
+* The end of freelance web development
+* 自由职业网页开发的终结
+* Wed, 02 Dec 2026 18:00:41 +0000
+* https://marcarea.com/weblog/2026/11/04/ai-and-me
 ----
-* Cryptopocalypse
-* 加密货币末日
-* Tue, 01 Dec 2026 15:37:49 +0000
-* https://www.argmin.net/p/cryptopocalypse
+* The E-ink Computing Challenge
+* 电子墨水计算挑战
+* Mon, 30 Nov 2026 20:30:18 +0000
+* https://riddle.press/the-e-ink-computing-challenge/
 ----
-* Repository Is Maintained by the New Official Heretic Community
-* 代码仓库由新的官方异端社区维护
-* Wed, 02 Dec 2026 02:30:49 +0000
-* https://github.com/Vinay-Umrethe/heretic
+* Nvidia partners with SpaceX to launch datacenters into space
+* Nvidia与SpaceX合作，将数据中心送入太空
+* Wed, 02 Dec 2026 15:41:51 +0000
+* https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880
 ----
-* Cognitive Surrender – Addyosmani.com
-* 认知性屈服 – Addyosmani.com
-* Wed, 02 Dec 2026 03:58:22 +0000
-* https://addyosmani.com/blog/cognitive-surrender/
+* HTML esoterica – en-GB vs. en_GB
+* HTML 隐秘知识 – en-GB 与 en_GB
+* Tue, 01 Dec 2026 07:17:42 +0000
+* https://www.htmhell.dev/adventcalendar/2026/1/
 ----
-* Finding your ISP router's credentials
-* 查找您的互联网服务提供商（ISP）路由器的凭据
-* Wed, 02 Dec 2026 00:08:29 +0000
-* https://xetera.dev/article/finding-your-isp-routers-credentials
+* Creating Logic Using Waves: Photonic Gates [video]
+* 使用波创建逻辑：光子门 [视频]
+* Mon, 30 Nov 2026 15:40:08 +0000
+* https://www.youtube.com/watch?v=ln0zZcQXv38
 ----
-* Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)
-* Caveling-2-Mini（经过后训练/微调的 Inkling-2-Mini）
-* Tue, 01 Dec 2026 21:20:01 +0000
-* https://caveman.so/news/introducing-caveling-2-mini
+* After a year of tinkering, my factory is finally running smoothly
+* 经过一年的摸索，我的工厂终于步入正轨了。
+* Wed, 02 Dec 2026 21:52:43 +0000
+* https://twitter.com/Steve_Yegge/status/2127977854944288923
 ----
-* Can we stop with the vulnerability fear, uncertainty and doubt, please
-* 我们能不能别再害怕脆弱、不确定性和怀疑了，拜托。
-* Wed, 02 Dec 2026 00:52:21 +0000
-* https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/
+* Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again
+* Jiga（YC W21）正在招聘产品经理，以重振制造业的辉煌
+* Thu, 03 Dec 2026 07:00:05 +0000
+* https://jiga.io/about-us/
 ----
-* CellGemma: Predicting cell responses to help accelerate cancer research
-* CellGemma：预测细胞反应，助力加速癌症研究
-* Tue, 01 Dec 2026 17:06:27 +0000
-* https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+* The Michigan Left is a clever highway fix for cutting left-turn crashes
+* “密歇根左转”是一种巧妙的高速公路解决方案，旨在减少左转事故。
+* Tue, 01 Dec 2026 18:52:27 +0000
+* https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/
 ----
-* Show HN: Gully Cricket
-* Show HN：街头板球
-* Sun, 29 Nov 2026 22:49:09 +0000
-* https://varun.ca/gully-cricket/
+* Joint statement on transition to post-quantum cryptography
+* 关于向后量子密码学过渡的联合声明
+* Thu, 03 Dec 2026 03:58:00 +0000
+* https://openai.com/index/joint-statement-post-quantum-cryptography/
 ----
-* Warren Buffett has died
-* 沃伦·巴菲特去世了
-* Tue, 01 Dec 2026 23:04:12 +0000
-* https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html
+* Why the NSA Wants You to Hurry
+* 为什么美国国家安全局希望您尽快行动
+* Thu, 03 Dec 2026 01:07:42 +0000
+* https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/
 ----
-* Micromorts – visualizing your chances of dying doing everyday activities
-* 微死亡率——可视化您在日常活动中死亡的几率
-* Tue, 01 Dec 2026 14:13:59 +0000
-* https://hugo0.com/micromorts
+* Memory Safety for Skeptics – Queue
+* 面向怀疑论者的内存安全 – 队列
+* Mon, 30 Nov 2026 15:47:29 +0000
+* https://queue.acm.org/doi/10.1145/3773095
 ----
-* Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses
-* Claude 5分钟提示缓存与GPT 30分钟缓存：暂停的成本
-* Tue, 01 Dec 2026 16:27:59 +0000
-* https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+* Zig gets improved float parser/formatter
+* Zig 获得了改进的浮点数解析器/格式化程序
+* Wed, 02 Dec 2026 18:42:21 +0000
+* https://codeberg.org/ziglang/zig/pulls/37793
 ----
-* The cost of a story, and how it’s gone since we removed the paywall
-* 一篇报道的成本，以及自我们取消付费墙以来的变化
-* Tue, 01 Dec 2026 21:14:21 +0000
-* https://www.sltrib.com/annual-report-2026/
+* Laravel Go
+* Laravel Go
+* Wed, 02 Dec 2026 18:16:11 +0000
+* https://github.com/laravel/go
 ----
-* Swarm Scaling
-* 集群扩展
-* Mon, 30 Nov 2026 13:11:57 +0000
-* https://www.tobyord.com/writing/swarm-scaling
+* Optimizing Decision Models by Asking Side Questions
+* 通过提出旁敲侧击的问题来优化决策模型
+* Tue, 01 Dec 2026 16:16:42 +0000
+* https://www.cmpnd.ai/blog/optimizing-decision-models-side-questions.html
 ----
-* TCP/IP over the air with LinHT
-* 通过 LinHT 实现无线 TCP/IP
-* Sun, 29 Nov 2026 12:59:16 +0000
-* https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/
+* Magical tales have a longer history than previously suspected: research (2016)
+* 神话故事的历史比此前想象的要长：研究（2016年）
+* Mon, 30 Nov 2026 20:05:59 +0000
+* https://www.smithsonianmag.com/smart-news/fairy-tales-could-be-older-ever-imagined-180957882/
 ----
-* Cyclospora Forever?
-* 环孢子虫会永远存在吗？
-* Mon, 30 Nov 2026 12:20:08 +0000
-* https://ambrook.com/offrange/crops/cyclospora-forever
+* Anthropic and OpenAI should release their secret internal models
+* Anthropic和OpenAI应发布其秘密的内部模型
+* Wed, 02 Dec 2026 20:28:54 +0000
+* https://www.dwarkesh.com/p/no-internal-external-gap
 ----
-* Amazon S3 now supports reading parts of multipart uploads in progress
-* Amazon S3 现在支持读取正在进行的分段上传的部分内容
-* Mon, 30 Nov 2026 04:25:25 +0000
-* https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/
+* Dfdu: Fast disk usage browser for the terminal and desktop
+* Dfdu：适用于终端和桌面的快速磁盘使用情况浏览器
+* Tue, 01 Dec 2026 15:08:08 +0000
+* https://github.com/jordond/dfdu
 ----
-* So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)
-* 所以你刚花4.5亿美元买了一幅达·芬奇的画。接下来该怎么办？（2017年）
-* Mon, 30 Nov 2026 00:21:05 +0000
-* https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268
+* B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP
+* 加拿大皇家骑警突袭疑似经营朝鲜“笔记本电脑农场”的卑诗省住宅
+* Wed, 02 Dec 2026 16:35:22 +0000
+* https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396
 ----
-* Show HN: Learn Japanese kanji by understanding their parts
-* Show HN：通过了解汉字的组成部分来学习日语汉字
-* Sun, 29 Nov 2026 17:34:59 +0000
-* https://p.migdal.pl/kanly/
+* Navigating Stanisław Lem
+* 探索斯坦尼斯瓦夫·莱姆
+* Wed, 02 Dec 2026 08:49:30 +0000
+* https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/
 ----
-* Unnatural Maths
-* 不自然的数学
-* Tue, 01 Dec 2026 21:00:51 +0000
-* https://www.lrb.co.uk/blog/2026/december/unnatural-maths
+* Amber Eye: a Slay the Spire engine approaching top-level play
+* 琥珀之眼：一款接近顶级水平的《杀戮尖塔》引擎
+* Wed, 02 Dec 2026 18:38:35 +0000
+* https://8e9f.github.io/amber_eye/
 ----
 
