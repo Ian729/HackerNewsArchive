@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
+* Did AI rediscover a cryptographic attack NSA had known since 2015?
+* 人工智能是否重新发现了美国国家安全局自2015年以来就已知的加密攻击？
+* Fri, 04 Dec 2026 16:00:11 +0000
+* https://an.dywa.ng/ecc.html
+----
+* Claude still falls for old jailbreak exploits
+* 克劳德仍然中招于旧的越狱漏洞利用
+* Fri, 04 Dec 2026 18:03:19 +0000
+* https://spectrum.ieee.org/anthropic-ipo-security
+----
+* Rare books destroyed in freakish truck crash, upending Oakland man's future
+* 罕见书籍在离奇的卡车事故中被毁，奥克兰男子的未来被彻底颠覆
+* Fri, 04 Dec 2026 17:56:12 +0000
+* https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/
+----
+* CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
+* CleanYourTV：从安卓电视和谷歌电视中移除广告和臃肿软件
+* Fri, 04 Dec 2026 15:44:29 +0000
+* https://cleanyour.tv
+----
+* Icewind Dale
+* 冰风谷
+* Fri, 04 Dec 2026 17:08:25 +0000
+* https://www.filfre.net/2026/12/icewind-dale/
+----
+* Our next chapter: Thunderbird Technologies Corporation
+* 我们的下一章：Thunderbird Technologies Corporation
+* Fri, 04 Dec 2026 18:12:51 +0000
+* https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/
+----
+* Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX
+* Show HN：Weavon，99.93% Pandoc，9.3 MB Rust，快15-50倍，无需TeX即可生成PDF
+* Fri, 04 Dec 2026 16:03:19 +0000
+* https://github.com/weavon/weavon
+----
+* Darling: Steam, WebKit and the Road to Mac OS 9
+* Darling：Steam、WebKit和通往Mac OS 9的道路
+* Fri, 04 Dec 2026 18:28:08 +0000
+* https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/
+----
+* Into which trinitarian heresy hath ye fallen?
+* 你们堕入了哪一种三位一体的异端？
+* Fri, 04 Dec 2026 17:48:54 +0000
+* https://blesswrong.com
+----
+* Wax: A User-Friendly Syntax for WebAssembly
+* Wax：一种易于使用的 WebAssembly 语法
+* Fri, 04 Dec 2026 15:12:21 +0000
+* https://tarides.com/blog/2026-11-26-wax/
+----
+* I pen plotted secp256k1 (Bitcoin's elliptic curve)
+* 我用笔绘制了secp256k1（比特币的椭圆曲线）
+* Fri, 04 Dec 2026 16:47:29 +0000
+* https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve
+----
+* Got PQC?
+* 有 PQC 吗？
+* Fri, 04 Dec 2026 11:50:20 +0000
+* https://www.gotpqc.com
+----
+* Open Source Volumetric Capture
+* 开源体积捕捉
+* Fri, 04 Dec 2026 18:01:59 +0000
+* https://ritmps.github.io/chumps/
+----
+* The spectrum between coding and vibe coding
+* 编码与氛围编码之间的谱系
+* Fri, 04 Dec 2026 16:33:53 +0000
+* https://dmitryfrank.com/articles/ai_for_coding_in_2026
+----
+* Acute Effects of Fasting on Cognitive Performance: A Systematic Review
+* 禁食对认知能力的急性影响：系统综述
+* Fri, 04 Dec 2026 17:31:39 +0000
+* https://psycnet.apa.org/fulltext/2026-76741-001.html
+----
+* How I almost found the eMudhra d=4 Private Key
+* 我差点找到eMudhra d=4私钥的经过
+* Fri, 04 Dec 2026 09:15:31 +0000
+* https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html
+----
+* US banks are sharing Social Security numbers with advertising giants Reddit, X
+* 美国银行正在与广告巨头Reddit、X共享社会保障号码
+* Fri, 04 Dec 2026 12:37:52 +0000
+* https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/
+----
+* HN Jobs Trends
+* HN 职位趋势
+* Fri, 04 Dec 2026 15:57:57 +0000
+* https://hnjobs.mathieularose.com/
+----
+* Keeping HTTPS Connections Safe in Chrome
+* 在 Chrome 中确保 HTTPS 连接安全
+* Fri, 04 Dec 2026 05:16:56 +0000
+* https://blog.google/security/keeping-https-connections-safe-in-chrome/
+----
+* Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)
+* Google把我送进了催收名单：GCP的20分钟AI警报延迟了10小时（账单金额7.6万美元）
+* Fri, 04 Dec 2026 13:35:38 +0000
+* https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/
+----
+* An OS with no threads: The Actor Model
+* 没有线程的操作系统：Actor 模型
+* Fri, 04 Dec 2026 09:34:13 +0000
+* https://www.timdbg.com/posts/dbgos-actor-model/
+----
+* Richest 0.01% of Americans now hold their largest share of wealth in US history
+* 美国最富有的0.01%人口目前所持有的财富份额创美国历史新高
+* Fri, 04 Dec 2026 14:37:23 +0000
+* https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j
+----
+* Examining a vintage RAM chip, I find a counterfeit with a different die (2017)
+* 我正在检查一块老式RAM芯片，发现了一块带有不同裸片的假冒芯片（2017年）
+* Thu, 03 Dec 2026 15:11:15 +0000
+* https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html
+----
+* Avoiding embarrassment is getting expensive
+* 避免尴尬的代价越来越高
+* Fri, 04 Dec 2026 07:29:18 +0000
+* https://tornikeo.com/avoiding-embarrassment/
+----
+* Where does the Fourier transform come from?
+* 傅里叶变换源自何处？
+* Fri, 04 Dec 2026 16:03:22 +0000
+* https://fasterik.net/blog/where-does-the-fourier-transform-come-from/
+----
+* Fears over OpenAI missing revenue targets prompt tech sell-off
+* 对OpenAI未达收入目标的担忧引发科技股抛售潮
+* Fri, 04 Dec 2026 13:52:04 +0000
+* https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off
+----
+* How far behind are open-weight models?
+* 开放权重模型落后多少？
+* Thu, 03 Dec 2026 16:22:57 +0000
+* https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+----
+* Rex is now available to everyone
+* Rex现已面向所有人开放
+* Thu, 03 Dec 2026 17:20:53 +0000
+* https://www.superlogical.com/updates/rex-available-to-everyone
+----
 * Cloudflare will be fully post-quantum in 2027
-* Cloudflare 将于 2027 年全面实现后量子化
+* Cloudflare将于2027年全面实现后量子化
 * Thu, 03 Dec 2026 12:26:38 +0000
 * https://blog.cloudflare.com/project-quantum-leap/
 ----
-* NSA advises immediate transition to post-quantum cryptography
-* 美国国家安全局建议立即过渡到后量子密码学
-* Wed, 02 Dec 2026 15:52:27 +0000
-* https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
-----
-* Anatomy of an AI Kill Chain
-* 人工智能杀伤链的剖析
-* Thu, 03 Dec 2026 08:18:38 +0000
-* https://ai-killchain.airwars.org
-----
-* Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)
-* 免费的英国线上超市货架价格周指数（CC BY 4.0 CSV）
-* Thu, 03 Dec 2026 10:23:15 +0000
-* https://data.yappman.com/shelf-price-index/
-----
-* Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios
-* Show HN：misa77 – 解压缩速度比zstd快3倍，压缩比更高
-* Thu, 03 Dec 2026 08:07:51 +0000
-* https://github.com/welcome-to-the-sunny-side/misa77/tree/main
-----
-* Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
-* 后量子 WireGuard、WireGuard v2、持续的人工智能发现等等
-* Wed, 02 Dec 2026 21:26:00 +0000
-* https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
-----
-* Show HN: Simulating a 1975 dungeon board game to fix its class balance
-* Show HN：模拟1975年的地牢棋盘游戏，以修正其职业平衡性
-* Mon, 30 Nov 2026 21:42:26 +0000
-* https://github.com/someben/dungeon-bang
-----
-* What to Make of the NSA Advisory
-* 如何看待美国国家安全局的建议
-* Wed, 02 Dec 2026 19:24:41 +0000
-* https://words.filippo.io/nsa-advisory/
-----
-* Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust
-* Show HN：HyScribe – 一个用Rust编写的WordPress替代品，可直接替换
-* Thu, 03 Dec 2026 12:28:00 +0000
-* https://github.com/hyscaler/HyScribe
-----
-* Agent harnesses need their eBPF
-* 代理线束需要其eBPF
-* Thu, 03 Dec 2026 03:55:54 +0000
-* https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
-----
-* The end of freelance web development
-* 自由职业网页开发的终结
-* Wed, 02 Dec 2026 18:00:41 +0000
-* https://marcarea.com/weblog/2026/11/04/ai-and-me
-----
-* The E-ink Computing Challenge
-* 电子墨水计算挑战
-* Mon, 30 Nov 2026 20:30:18 +0000
-* https://riddle.press/the-e-ink-computing-challenge/
-----
-* Nvidia partners with SpaceX to launch datacenters into space
-* Nvidia与SpaceX合作，将数据中心送入太空
-* Wed, 02 Dec 2026 15:41:51 +0000
-* https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880
-----
-* HTML esoterica – en-GB vs. en_GB
-* HTML 隐秘知识 – en-GB 与 en_GB
-* Tue, 01 Dec 2026 07:17:42 +0000
-* https://www.htmhell.dev/adventcalendar/2026/1/
-----
-* Creating Logic Using Waves: Photonic Gates [video]
-* 使用波创建逻辑：光子门 [视频]
-* Mon, 30 Nov 2026 15:40:08 +0000
-* https://www.youtube.com/watch?v=ln0zZcQXv38
-----
-* After a year of tinkering, my factory is finally running smoothly
-* 经过一年的摸索，我的工厂终于步入正轨了。
-* Wed, 02 Dec 2026 21:52:43 +0000
-* https://twitter.com/Steve_Yegge/status/2127977854944288923
-----
-* Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again
-* Jiga（YC W21）正在招聘产品经理，以重振制造业的辉煌
-* Thu, 03 Dec 2026 07:00:05 +0000
-* https://jiga.io/about-us/
-----
-* The Michigan Left is a clever highway fix for cutting left-turn crashes
-* “密歇根左转”是一种巧妙的高速公路解决方案，旨在减少左转事故。
-* Tue, 01 Dec 2026 18:52:27 +0000
-* https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/
-----
-* Joint statement on transition to post-quantum cryptography
-* 关于向后量子密码学过渡的联合声明
-* Thu, 03 Dec 2026 03:58:00 +0000
-* https://openai.com/index/joint-statement-post-quantum-cryptography/
-----
-* Why the NSA Wants You to Hurry
-* 为什么美国国家安全局希望您尽快行动
-* Thu, 03 Dec 2026 01:07:42 +0000
-* https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/
-----
-* Memory Safety for Skeptics – Queue
-* 面向怀疑论者的内存安全 – 队列
-* Mon, 30 Nov 2026 15:47:29 +0000
-* https://queue.acm.org/doi/10.1145/3773095
-----
-* Zig gets improved float parser/formatter
-* Zig 获得了改进的浮点数解析器/格式化程序
-* Wed, 02 Dec 2026 18:42:21 +0000
-* https://codeberg.org/ziglang/zig/pulls/37793
-----
-* Laravel Go
-* Laravel Go
-* Wed, 02 Dec 2026 18:16:11 +0000
-* https://github.com/laravel/go
-----
-* Optimizing Decision Models by Asking Side Questions
-* 通过提出旁敲侧击的问题来优化决策模型
-* Tue, 01 Dec 2026 16:16:42 +0000
-* https://www.cmpnd.ai/blog/optimizing-decision-models-side-questions.html
-----
-* Magical tales have a longer history than previously suspected: research (2016)
-* 神话故事的历史比此前想象的要长：研究（2016年）
-* Mon, 30 Nov 2026 20:05:59 +0000
-* https://www.smithsonianmag.com/smart-news/fairy-tales-could-be-older-ever-imagined-180957882/
-----
-* Anthropic and OpenAI should release their secret internal models
-* Anthropic和OpenAI应发布其秘密的内部模型
-* Wed, 02 Dec 2026 20:28:54 +0000
-* https://www.dwarkesh.com/p/no-internal-external-gap
-----
-* Dfdu: Fast disk usage browser for the terminal and desktop
-* Dfdu：适用于终端和桌面的快速磁盘使用情况浏览器
-* Tue, 01 Dec 2026 15:08:08 +0000
-* https://github.com/jordond/dfdu
-----
-* B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP
-* 加拿大皇家骑警突袭疑似经营朝鲜“笔记本电脑农场”的卑诗省住宅
-* Wed, 02 Dec 2026 16:35:22 +0000
-* https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396
-----
-* Navigating Stanisław Lem
-* 探索斯坦尼斯瓦夫·莱姆
-* Wed, 02 Dec 2026 08:49:30 +0000
-* https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/
-----
-* Amber Eye: a Slay the Spire engine approaching top-level play
-* 琥珀之眼：一款接近顶级水平的《杀戮尖塔》引擎
-* Wed, 02 Dec 2026 18:38:35 +0000
-* https://8e9f.github.io/amber_eye/
+* Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090
+* 未修改的 748B DeepSeek-v4.1-Flash，运行于单块 RTX 4090 上
+* Thu, 03 Dec 2026 20:30:54 +0000
+* https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
 ----
 
