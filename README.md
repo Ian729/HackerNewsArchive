@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* Did AI rediscover a cryptographic attack NSA had known since 2015?
-* 人工智能是否重新发现了美国国家安全局自2015年以来就已知的加密攻击？
-* Fri, 04 Dec 2026 16:00:11 +0000
-* https://an.dywa.ng/ecc.html
+* Joint statement from Anthropic and OpenAI on recent advances in cryptography
+* Anthropic和OpenAI关于密码学最新进展的联合声明
+* Sat, 05 Dec 2026 17:22:31 +0000
+* https://www.anthropic.com/news/joint-statement-cryptography
 ----
-* Claude still falls for old jailbreak exploits
-* 克劳德仍然中招于旧的越狱漏洞利用
-* Fri, 04 Dec 2026 18:03:19 +0000
-* https://spectrum.ieee.org/anthropic-ipo-security
+* OpenSSH: "switch default key type generated to ECDSA NISTP384"
+* OpenSSH：“将生成的默认密钥类型切换为ECDSA NISTP384”
+* Sat, 05 Dec 2026 12:51:07 +0000
+* https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8
 ----
-* Rare books destroyed in freakish truck crash, upending Oakland man's future
-* 罕见书籍在离奇的卡车事故中被毁，奥克兰男子的未来被彻底颠覆
-* Fri, 04 Dec 2026 17:56:12 +0000
-* https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/
+* Mistral Vibe: The coding agent for chonky codebases
+* Mistral Vibe：用于庞大代码库的编码代理
+* Sat, 05 Dec 2026 15:38:36 +0000
+* https://mistral.ai/products/vibe/
 ----
-* CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
-* CleanYourTV：从安卓电视和谷歌电视中移除广告和臃肿软件
-* Fri, 04 Dec 2026 15:44:29 +0000
-* https://cleanyour.tv
+* Google Play Integrity locks out alternative operating systems
+* Google Play Integrity 封锁了替代操作系统
+* Sat, 05 Dec 2026 06:44:19 +0000
+* https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
 ----
-* Icewind Dale
-* 冰风谷
-* Fri, 04 Dec 2026 17:08:25 +0000
-* https://www.filfre.net/2026/12/icewind-dale/
+* Why not rewrite ESLint in Rust?
+* 为什么不使用Rust重写ESLint？
+* Sat, 05 Dec 2026 13:19:55 +0000
+* https://github.com/eslint/eslint/discussions/21626
 ----
-* Our next chapter: Thunderbird Technologies Corporation
-* 我们的下一章：Thunderbird Technologies Corporation
-* Fri, 04 Dec 2026 18:12:51 +0000
-* https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/
+* OpenEMR Electronic Health Record Platform Under Siege
+* OpenEMR 电子健康记录平台受到攻击
+* Sat, 05 Dec 2026 12:37:21 +0000
+* https://www.vulncheck.com/blog/openemr-under-siege
 ----
-* Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX
-* Show HN：Weavon，99.93% Pandoc，9.3 MB Rust，快15-50倍，无需TeX即可生成PDF
-* Fri, 04 Dec 2026 16:03:19 +0000
-* https://github.com/weavon/weavon
+* Reinforcement Learning from Verifiable Rewards (eBook)
+* 从可验证的奖励中进行强化学习（电子书）
+* Sat, 05 Dec 2026 14:18:04 +0000
+* https://rlvrbook.com/
 ----
-* Darling: Steam, WebKit and the Road to Mac OS 9
-* Darling：Steam、WebKit和通往Mac OS 9的道路
-* Fri, 04 Dec 2026 18:28:08 +0000
-* https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/
+* AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment
+* 人工智能驱动的诈骗经济：说服知识、消费者弱势赋能
+* Sat, 05 Dec 2026 14:23:49 +0000
+* https://journals.sagepub.com/doi/10.1177/10949968261487442
 ----
-* Into which trinitarian heresy hath ye fallen?
-* 你们堕入了哪一种三位一体的异端？
-* Fri, 04 Dec 2026 17:48:54 +0000
-* https://blesswrong.com
+* OpenAI mcpfs: MCP Filesystem Tools
+* OpenAI mcpfs：MCP 文件系统工具
+* Sat, 05 Dec 2026 13:06:08 +0000
+* https://github.com/openai/mcpfs
 ----
-* Wax: A User-Friendly Syntax for WebAssembly
-* Wax：一种易于使用的 WebAssembly 语法
-* Fri, 04 Dec 2026 15:12:21 +0000
-* https://tarides.com/blog/2026-11-26-wax/
+* Just know stuff. (Or, how to achieve success in a machine learning PhD)
+* 只要知道一些东西。（或者，如何取得机器学习博士学位的成功）
+* Sat, 05 Dec 2026 13:36:57 +0000
+* https://kidger.site/thoughts/just-know-stuff/
 ----
-* I pen plotted secp256k1 (Bitcoin's elliptic curve)
-* 我用笔绘制了secp256k1（比特币的椭圆曲线）
-* Fri, 04 Dec 2026 16:47:29 +0000
-* https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve
+* Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote
+* 国会在下周的国防投票中可能使加密消息面临风险
+* Sat, 05 Dec 2026 17:09:04 +0000
+* https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote
 ----
-* Got PQC?
-* 有 PQC 吗？
-* Fri, 04 Dec 2026 11:50:20 +0000
-* https://www.gotpqc.com
+* Show HN: Post-quantum secure boot for the ESP32 and Pico 2
+* Show HN：适用于ESP32和Pico 2的后量子安全启动
+* Sat, 05 Dec 2026 12:50:49 +0000
+* https://github.com/microtun/microtun-boot
 ----
-* Open Source Volumetric Capture
-* 开源体积捕捉
-* Fri, 04 Dec 2026 18:01:59 +0000
-* https://ritmps.github.io/chumps/
+* Show HN: Scene.p10node – A handbook of camera angles, shots and film technique
+* Show HN：Scene.p10node – 摄影机角度、镜头和电影技巧手册
+* Wed, 02 Dec 2026 19:43:26 +0000
+* https://scene.p10node.org/en
 ----
-* The spectrum between coding and vibe coding
-* 编码与氛围编码之间的谱系
-* Fri, 04 Dec 2026 16:33:53 +0000
-* https://dmitryfrank.com/articles/ai_for_coding_in_2026
+* For random numbers on the GPU, encrypt a counter
+* 对于 GPU 上的随机数，加密一个计数器
+* Wed, 02 Dec 2026 19:25:21 +0000
+* https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/
 ----
-* Acute Effects of Fasting on Cognitive Performance: A Systematic Review
-* 禁食对认知能力的急性影响：系统综述
-* Fri, 04 Dec 2026 17:31:39 +0000
-* https://psycnet.apa.org/fulltext/2026-76741-001.html
+* Your Attention Costs $100k
+* 您的关注价值10万美元
+* Sat, 05 Dec 2026 10:41:53 +0000
+* https://tornikeo.com/your-attention-costs-100k/
 ----
-* How I almost found the eMudhra d=4 Private Key
-* 我差点找到eMudhra d=4私钥的经过
-* Fri, 04 Dec 2026 09:15:31 +0000
-* https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html
+* Forced Colour Testing
+* 强制颜色测试
+* Thu, 03 Dec 2026 08:50:22 +0000
+* https://www.24a11y.com/2026/forced-colour-testing/
 ----
-* US banks are sharing Social Security numbers with advertising giants Reddit, X
-* 美国银行正在与广告巨头Reddit、X共享社会保障号码
-* Fri, 04 Dec 2026 12:37:52 +0000
-* https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/
+* Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic
+* 您的硬件密钥是否仍然安全？以理服人，化解对美国国家安全局的恐慌
+* Sat, 05 Dec 2026 14:00:02 +0000
+* https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/
 ----
-* HN Jobs Trends
-* HN 职位趋势
-* Fri, 04 Dec 2026 15:57:57 +0000
-* https://hnjobs.mathieularose.com/
+* FreeHand
+* FreeHand
+* Sat, 05 Dec 2026 05:29:40 +0000
+* https://microsoft.github.io/FreeHand/
 ----
-* Keeping HTTPS Connections Safe in Chrome
-* 在 Chrome 中确保 HTTPS 连接安全
-* Fri, 04 Dec 2026 05:16:56 +0000
-* https://blog.google/security/keeping-https-connections-safe-in-chrome/
+* BetterSPICE is a free SPICE circuit simulator
+* BetterSPICE 是一款免费的 SPICE 电路仿真器
+* Sat, 05 Dec 2026 04:52:49 +0000
+* https://bspicesim.com/
 ----
-* Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)
-* Google把我送进了催收名单：GCP的20分钟AI警报延迟了10小时（账单金额7.6万美元）
-* Fri, 04 Dec 2026 13:35:38 +0000
-* https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/
+* Exercise may increase muscle size primarily by reducing protein breakdown
+* 运动主要通过减少蛋白质分解来增加肌肉体积
+* Sat, 05 Dec 2026 14:34:08 +0000
+* https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1
 ----
-* An OS with no threads: The Actor Model
-* 没有线程的操作系统：Actor 模型
-* Fri, 04 Dec 2026 09:34:13 +0000
-* https://www.timdbg.com/posts/dbgos-actor-model/
+* Make Me a Million-Bench: a benchmark where AIs build companies in the real world
+* Make Me a Million-Bench：一个让人工智能在现实世界中创办公司的基准测试
+* Sat, 05 Dec 2026 01:02:50 +0000
+* https://andonlabs.com/evals/mmm-bench
 ----
-* Richest 0.01% of Americans now hold their largest share of wealth in US history
-* 美国最富有的0.01%人口目前所持有的财富份额创美国历史新高
-* Fri, 04 Dec 2026 14:37:23 +0000
-* https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j
+* A growing number of heists target cargoes of kit for data centres
+* 越来越多的盗窃案将目标瞄准数据中心设备的货物
+* Sat, 05 Dec 2026 13:46:02 +0000
+* https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme
 ----
-* Examining a vintage RAM chip, I find a counterfeit with a different die (2017)
-* 我正在检查一块老式RAM芯片，发现了一块带有不同裸片的假冒芯片（2017年）
-* Thu, 03 Dec 2026 15:11:15 +0000
-* https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html
+* California to require businesses to provide customers with human support
+* 加州将要求企业为顾客提供人工客服
+* Sat, 05 Dec 2026 08:00:58 +0000
+* https://calmatters.digitaldemocracy.org/bills/b-29278
 ----
-* Avoiding embarrassment is getting expensive
-* 避免尴尬的代价越来越高
-* Fri, 04 Dec 2026 07:29:18 +0000
-* https://tornikeo.com/avoiding-embarrassment/
+* Website where an animated cat generates your password
+* 一只动画猫生成您的密码的网站
+* Sat, 05 Dec 2026 13:49:49 +0000
+* https://www.catpassword.com
 ----
-* Where does the Fourier transform come from?
-* 傅里叶变换源自何处？
-* Fri, 04 Dec 2026 16:03:22 +0000
-* https://fasterik.net/blog/where-does-the-fourier-transform-come-from/
+* What broke when I enabled PQC for Git and SSH
+* 为 Git 和 SSH 启用 PQC 时出了什么问题
+* Sat, 05 Dec 2026 04:34:53 +0000
+* https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f
 ----
-* Fears over OpenAI missing revenue targets prompt tech sell-off
-* 对OpenAI未达收入目标的担忧引发科技股抛售潮
-* Fri, 04 Dec 2026 13:52:04 +0000
-* https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off
+* AI Cyberattack on the Government of Canada has left defence vulnerable
+* 针对加拿大政府的人工智能网络攻击使国防变得脆弱
+* Sat, 05 Dec 2026 15:34:07 +0000
+* https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/
 ----
-* How far behind are open-weight models?
-* 开放权重模型落后多少？
-* Thu, 03 Dec 2026 16:22:57 +0000
-* https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+* NSA, NIST, and post-quantum cryptography (2022)
+* 美国国家安全局、美国国家标准与技术研究院和后量子密码学（2022 年）
+* Sat, 05 Dec 2026 06:29:36 +0000
+* https://blog.cr.yp.to/20220805-nsa.html
 ----
-* Rex is now available to everyone
-* Rex现已面向所有人开放
-* Thu, 03 Dec 2026 17:20:53 +0000
-* https://www.superlogical.com/updates/rex-available-to-everyone
+* Making cement in seconds just needs a big microwave
+* 只需一台大微波炉，几秒钟就能制成水泥
+* Wed, 02 Dec 2026 00:13:24 +0000
+* https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/
 ----
-* Cloudflare will be fully post-quantum in 2027
-* Cloudflare将于2027年全面实现后量子化
-* Thu, 03 Dec 2026 12:26:38 +0000
-* https://blog.cloudflare.com/project-quantum-leap/
+* Drop the FFN – A Column Attention Transformer for TinyStories
+* 舍弃 FFN – 用于 TinyStories 的列注意力变换器
+* Sat, 05 Dec 2026 12:25:26 +0000
+* https://github.com/jiaminres/drop-the-ffn
 ----
-* Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090
-* 未修改的 748B DeepSeek-v4.1-Flash，运行于单块 RTX 4090 上
-* Thu, 03 Dec 2026 20:30:54 +0000
-* https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
+* Intellectual Debt After Generative AI
+* 生成式人工智能之后的知识债务
+* Fri, 04 Dec 2026 07:24:44 +0000
+* https://www.noemamag.com/intellectual-debt-after-generative-ai/
 ----
 
