@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* Joint statement from Anthropic and OpenAI on recent advances in cryptography
-* Anthropic和OpenAI关于密码学最新进展的联合声明
-* Sat, 05 Dec 2026 17:22:31 +0000
-* https://www.anthropic.com/news/joint-statement-cryptography
+* Tencent solves 65 unsolved math problems with open-weight models and traces
+* 腾讯利用开放权重模型和跟踪技术解决了 65 个未解数学问题
+* Sun, 06 Dec 2026 16:04:41 +0000
+* https://hy.tencent.ai/research/hymath?langVersion=en
 ----
-* OpenSSH: "switch default key type generated to ECDSA NISTP384"
-* OpenSSH：“将生成的默认密钥类型切换为ECDSA NISTP384”
-* Sat, 05 Dec 2026 12:51:07 +0000
-* https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8
+* Cracking the cryptogram in a Zürich law firm's window
+* 破解苏黎世律师事务所窗户上的密码
+* Sun, 06 Dec 2026 16:20:37 +0000
+* https://www.dogatekin.com/blog/zurich-cryptogram/
 ----
-* Mistral Vibe: The coding agent for chonky codebases
-* Mistral Vibe：用于庞大代码库的编码代理
-* Sat, 05 Dec 2026 15:38:36 +0000
-* https://mistral.ai/products/vibe/
+* How fast can *you* break an elliptic curve?
+* *您*破解椭圆曲线的速度有多快？
+* Sun, 06 Dec 2026 17:44:04 +0000
+* https://ecdlp.live/
 ----
-* Google Play Integrity locks out alternative operating systems
-* Google Play Integrity 封锁了替代操作系统
-* Sat, 05 Dec 2026 06:44:19 +0000
-* https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
+* I Randomly Started Caring About Coconut Water
+* 我莫名其妙地开始关注椰子水了
+* Tue, 01 Dec 2026 16:14:11 +0000
+* https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html
 ----
-* Why not rewrite ESLint in Rust?
-* 为什么不使用Rust重写ESLint？
-* Sat, 05 Dec 2026 13:19:55 +0000
-* https://github.com/eslint/eslint/discussions/21626
+* Mt. Gox still hasn't finished paying creditors, 12 years on
+* 12年过去了，Mt. Gox仍未完成对债权人的偿付
+* Sun, 06 Dec 2026 14:28:54 +0000
+* https://blog.everstrike.io/mt-gox-repayment-timeline/
 ----
-* OpenEMR Electronic Health Record Platform Under Siege
-* OpenEMR 电子健康记录平台受到攻击
-* Sat, 05 Dec 2026 12:37:21 +0000
-* https://www.vulncheck.com/blog/openemr-under-siege
+* Using Kindle Paperwhite first gen (5th gen) in 2026
+* 2026 年使用第一代 Kindle Paperwhite（第 5 代）
+* Sun, 06 Dec 2026 16:38:31 +0000
+* https://issei.space/blog/kindle-paperwhite-5th-gen-2026/
 ----
-* Reinforcement Learning from Verifiable Rewards (eBook)
-* 从可验证的奖励中进行强化学习（电子书）
-* Sat, 05 Dec 2026 14:18:04 +0000
-* https://rlvrbook.com/
+* LLM UI Smells and How to Avoid Them
+* LLM UI 的“坏味道”及其避免方法
+* Sun, 06 Dec 2026 13:36:11 +0000
+* https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
 ----
-* AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment
-* 人工智能驱动的诈骗经济：说服知识、消费者弱势赋能
-* Sat, 05 Dec 2026 14:23:49 +0000
-* https://journals.sagepub.com/doi/10.1177/10949968261487442
+* Mid-conversation system instructions in the Gemini API
+* Gemini API 中的对话中系统指令
+* Sun, 06 Dec 2026 17:08:35 +0000
+* https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
 ----
-* OpenAI mcpfs: MCP Filesystem Tools
-* OpenAI mcpfs：MCP 文件系统工具
-* Sat, 05 Dec 2026 13:06:08 +0000
-* https://github.com/openai/mcpfs
+* How Hot Are Mitochondria?
+* 线粒体有多热？
+* Tue, 01 Dec 2026 15:58:51 +0000
+* https://matthewleighton.substack.com/p/how-hot-are-mitochondria
 ----
-* Just know stuff. (Or, how to achieve success in a machine learning PhD)
-* 只要知道一些东西。（或者，如何取得机器学习博士学位的成功）
-* Sat, 05 Dec 2026 13:36:57 +0000
-* https://kidger.site/thoughts/just-know-stuff/
+* Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES
+* Artie（YC S23）正在招聘高级/资深工程师和企业AES
+* Sun, 06 Dec 2026 17:04:06 +0000
+* https://artie.com/careers
 ----
-* Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote
-* 国会在下周的国防投票中可能使加密消息面临风险
-* Sat, 05 Dec 2026 17:09:04 +0000
-* https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote
+* Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB
+* Mirage：22 MB 的 VLM、OCR、检测、分割和决策
+* Sun, 06 Dec 2026 16:35:19 +0000
+* https://cactuscompute.com/blog/mirage
 ----
-* Show HN: Post-quantum secure boot for the ESP32 and Pico 2
-* Show HN：适用于ESP32和Pico 2的后量子安全启动
-* Sat, 05 Dec 2026 12:50:49 +0000
-* https://github.com/microtun/microtun-boot
+* OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
+* OpenSSH 新增对复合 ML-DSA 87 / ECDSA p384 的支持
+* Sun, 06 Dec 2026 05:37:18 +0000
+* https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94
 ----
-* Show HN: Scene.p10node – A handbook of camera angles, shots and film technique
-* Show HN：Scene.p10node – 摄影机角度、镜头和电影技巧手册
-* Wed, 02 Dec 2026 19:43:26 +0000
-* https://scene.p10node.org/en
+* US home prices: record highs in dollars, but not after inflation
+* 美国房价：以美元计创历史新高，但未计入通胀因素
+* Sun, 06 Dec 2026 17:06:56 +0000
+* https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/
 ----
-* For random numbers on the GPU, encrypt a counter
-* 对于 GPU 上的随机数，加密一个计数器
-* Wed, 02 Dec 2026 19:25:21 +0000
-* https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/
+* Snakes can cartwheel, hilarious new slow-motion footage shows
+* 慢动作新视频令人捧腹：蛇居然会翻跟头
+* Tue, 01 Dec 2026 22:32:34 +0000
+* https://www.sciencefocus.com/news/snakes-cartwheel-footage
 ----
-* Your Attention Costs $100k
-* 您的关注价值10万美元
-* Sat, 05 Dec 2026 10:41:53 +0000
-* https://tornikeo.com/your-attention-costs-100k/
+* Making It Easier to Build and Ship Games on Xbox
+* 让在 Xbox 上开发和发布游戏变得更加轻松
+* Wed, 02 Dec 2026 22:04:52 +0000
+* https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/
 ----
-* Forced Colour Testing
-* 强制颜色测试
-* Thu, 03 Dec 2026 08:50:22 +0000
-* https://www.24a11y.com/2026/forced-colour-testing/
+* Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan
+* 日本秋田县研究团队设计的机器人狗旨在吓退熊
+* Sun, 06 Dec 2026 18:38:33 +0000
+* https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/
 ----
-* Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic
-* 您的硬件密钥是否仍然安全？以理服人，化解对美国国家安全局的恐慌
-* Sat, 05 Dec 2026 14:00:02 +0000
-* https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/
+* OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY
+* OpenAI首席财务官透露，“30亿美元广告收入”是按一天的收入折算成全年的数字
+* Sun, 06 Dec 2026 14:46:23 +0000
+* https://twitter.com/ns123abc/status/2128911006709457268
 ----
-* FreeHand
-* FreeHand
-* Sat, 05 Dec 2026 05:29:40 +0000
-* https://microsoft.github.io/FreeHand/
+* MAI Transcribe 2.5: The new frontier of speech recognition
+* MAI Transcribe 2.5：语音识别的新疆域
+* Sun, 06 Dec 2026 04:03:56 +0000
+* https://microsoft.ai/news/mai-transcribe-2-5/
 ----
-* BetterSPICE is a free SPICE circuit simulator
-* BetterSPICE 是一款免费的 SPICE 电路仿真器
-* Sat, 05 Dec 2026 04:52:49 +0000
-* https://bspicesim.com/
+* Local models are good enough now
+* 本地模型现在已经足够好了
+* Sun, 06 Dec 2026 12:32:50 +0000
+* https://www.potluria.com/blog/local-models-are-good-enough-now
 ----
-* Exercise may increase muscle size primarily by reducing protein breakdown
-* 运动主要通过减少蛋白质分解来增加肌肉体积
-* Sat, 05 Dec 2026 14:34:08 +0000
-* https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1
+* Project Gutenberg stuck offline after vandal turns book pages into link farm
+* 古腾堡计划因有人将书籍页面变成链接群而被Vandal下线
+* Sun, 06 Dec 2026 16:32:32 +0000
+* https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326
 ----
-* Make Me a Million-Bench: a benchmark where AIs build companies in the real world
-* Make Me a Million-Bench：一个让人工智能在现实世界中创办公司的基准测试
-* Sat, 05 Dec 2026 01:02:50 +0000
-* https://andonlabs.com/evals/mmm-bench
+* Minisign 2 Is Here
+* Minisign 2 现已推出
+* Sun, 06 Dec 2026 06:49:14 +0000
+* https://00f.net/2026/12/04/minisign2/
 ----
-* A growing number of heists target cargoes of kit for data centres
-* 越来越多的盗窃案将目标瞄准数据中心设备的货物
-* Sat, 05 Dec 2026 13:46:02 +0000
-* https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme
+* Gaia unveils two-billion-star map of our galaxy and beyond
+* 盖亚卫星揭示了银河系及更遥远星系中20亿颗恒星的星图
+* Sun, 06 Dec 2026 02:14:12 +0000
+* https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
 ----
-* California to require businesses to provide customers with human support
-* 加州将要求企业为顾客提供人工客服
-* Sat, 05 Dec 2026 08:00:58 +0000
-* https://calmatters.digitaldemocracy.org/bills/b-29278
+* Intel confirms Hyper-Threading flaw in several CPUs
+* 英特尔确认多款CPU存在超线程缺陷
+* Sun, 06 Dec 2026 07:53:47 +0000
+* https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m
 ----
-* Website where an animated cat generates your password
-* 一只动画猫生成您的密码的网站
-* Sat, 05 Dec 2026 13:49:49 +0000
-* https://www.catpassword.com
+* Killed Any Mutants Lately?
+* 最近杀过变种人吗？
+* Wed, 02 Dec 2026 21:54:41 +0000
+* https://entropicthoughts.com/killed-any-mutants-recently
 ----
-* What broke when I enabled PQC for Git and SSH
-* 为 Git 和 SSH 启用 PQC 时出了什么问题
-* Sat, 05 Dec 2026 04:34:53 +0000
-* https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f
+* Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism
+* 美洲狮捕杀现场法医鉴定：识别捕食、食腐、盗食行为
+* Sat, 05 Dec 2026 21:46:45 +0000
+* https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/
 ----
-* AI Cyberattack on the Government of Canada has left defence vulnerable
-* 针对加拿大政府的人工智能网络攻击使国防变得脆弱
-* Sat, 05 Dec 2026 15:34:07 +0000
-* https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/
+* Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens
+* 亚历山大港沙拉拉特花园中亚历山大大帝陵墓的证据
+* Wed, 02 Dec 2026 13:18:58 +0000
+* https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens
 ----
-* NSA, NIST, and post-quantum cryptography (2022)
-* 美国国家安全局、美国国家标准与技术研究院和后量子密码学（2022 年）
-* Sat, 05 Dec 2026 06:29:36 +0000
-* https://blog.cr.yp.to/20220805-nsa.html
+* The bitter lesson for agent memory
+* 代理记忆的惨痛教训
+* Sun, 06 Dec 2026 00:06:28 +0000
+* https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
 ----
-* Making cement in seconds just needs a big microwave
-* 只需一台大微波炉，几秒钟就能制成水泥
-* Wed, 02 Dec 2026 00:13:24 +0000
-* https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/
+* An Antikythera Field Trip
+* 安提基特拉岛实地考察之旅
+* Sun, 06 Dec 2026 12:57:20 +0000
+* https://analogue.press/p/an-antikythera-field-trip
 ----
-* Drop the FFN – A Column Attention Transformer for TinyStories
-* 舍弃 FFN – 用于 TinyStories 的列注意力变换器
-* Sat, 05 Dec 2026 12:25:26 +0000
-* https://github.com/jiaminres/drop-the-ffn
+* OpenBridge, a modern standard for industrial UIs
+* OpenBridge，工业用户界面的现代化标准
+* Sat, 05 Dec 2026 21:31:51 +0000
+* https://www.openbridge.no
 ----
-* Intellectual Debt After Generative AI
-* 生成式人工智能之后的知识债务
-* Fri, 04 Dec 2026 07:24:44 +0000
-* https://www.noemamag.com/intellectual-debt-after-generative-ai/
+* The need for at least a third mobile OS option
+* 至少需要第三个移动操作系统选项
+* Sat, 05 Dec 2026 19:30:07 +0000
+* https://blog.ovalerio.net/archives/3359
 ----
 
