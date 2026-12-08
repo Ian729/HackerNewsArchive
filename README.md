@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* Unprivileged users can hijack TCP ports on Linux kernels since 4.11
-* 自4.11版起，无权限用户可以劫持Linux内核上的TCP端口
-* Mon, 07 Dec 2026 21:06:26 +0000
-* https://www.openwall.com/lists/oss-security/2026/12/07/3
+* After the Lead Detonation in Iowa
+* 爱荷华州铅爆炸事件后
+* Tue, 08 Dec 2026 20:58:32 +0000
+* https://www.science.org/content/blog-post/after-lead-detonation-iowa
 ----
-* Thank You HN: Six Years of Mathematics
-* 感谢HN：六年的数学之旅
-* Mon, 07 Dec 2026 18:46:09 +0000
-* https://news.ycombinator.com/item?id=50798828
+* Nano Banana 3
+* 迷你香蕉 3
+* Tue, 08 Dec 2026 17:03:55 +0000
+* https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
 ----
-* 21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets
-* 存在21年之久的Linux内核漏洞可经由精心构造的IPv6数据包绕过防火墙
-* Mon, 07 Dec 2026 21:20:41 +0000
-* https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+* Vega
+* 贝加
+* Tue, 08 Dec 2026 19:19:10 +0000
+* https://www.nianticspatial.com/blog/vega
 ----
-* Cohere Transcribe 2: Open-Weight Speech Recognition
-* Cohere Transcribe 2：开放权重语音识别
-* Mon, 07 Dec 2026 19:49:54 +0000
-* https://cohere.com/blog/transcribe-2
+* On Donald Knuth’s lecture “Claude and The Art of Computer Programming”
+* 关于唐纳德·克努斯的讲座《克劳德与计算机编程的艺术》
+* Tue, 08 Dec 2026 14:48:53 +0000
+* https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
 ----
-* They are vibecoding in the field
-* 他们在现场进行氛围编码
-* Mon, 07 Dec 2026 17:00:54 +0000
-* https://fig.blue/posts/they-are-vibecoding-in-the-field/
+* Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
+* 发自肺腑的呐喊：限制将大语言模型用于密码学研究是不对的
+* Tue, 08 Dec 2026 19:57:30 +0000
+* https://web.eecs.umich.edu/~paulgrub/essay.html
 ----
-* Beyond the Theorem Economy
-* 超越理论经济学
-* Mon, 07 Dec 2026 23:56:19 +0000
-* https://davidbessis.substack.com/p/beyond-the-theorem-economy
+* State of AI, 2026
+* 2026 年人工智能发展现状
+* Tue, 08 Dec 2026 17:00:16 +0000
+* https://openrouter.ai/state-of-ai/2026
 ----
-* Ask HN: Is Learning a Waste of Time?
-* 问HN：学习是浪费时间吗？
-* Mon, 07 Dec 2026 17:37:36 +0000
-* https://news.ycombinator.com/item?id=50797973
+* The New Autodidacts
+* 新一代自学者
+* Tue, 08 Dec 2026 05:33:10 +0000
+* https://yalereview.org/article/charlie-tyson-new-autodidacts
 ----
-* Small acts of kindness matter more than you think (2023)
-* 小小的善举比您想象的更有意义（2023年）
-* Mon, 07 Dec 2026 16:44:34 +0000
-* https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap
+* Why did big pharmaceutical companies abandon antibiotics?
+* 为什么大型制药公司放弃了抗生素？
+* Sat, 05 Dec 2026 13:10:58 +0000
+* https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies
 ----
-* Ask HN: Is AI "Skill" Irrelevant?
-* 向HN提问：人工智能“技能”是否无关紧要？
-* Mon, 07 Dec 2026 15:39:06 +0000
-* https://news.ycombinator.com/item?id=50796504
+* Life has seven secrets but I can only remember one at a time
+* 人生有七个秘密，但我一次只能记住一个。
+* Tue, 08 Dec 2026 16:36:12 +0000
+* https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can
 ----
-* OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o
-* OpenRouter 有 GPT-4 和 GPT-3.5 端点，但它们会转到 GPT-4.1 mini/4o
-* Sun, 06 Dec 2026 00:55:53 +0000
-* https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d
+* Copilot Fusion
+* Copilot Fusion
+* Tue, 08 Dec 2026 17:50:55 +0000
+* https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
 ----
-* Critical Vulnerability Chain in TeamViewer Clients
-* TeamViewer 客户端中的严重漏洞链
-* Mon, 07 Dec 2026 11:35:17 +0000
-* https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
+* Local LLM development is here?
+* 本地LLM开发已经到来？
+* Tue, 08 Dec 2026 11:43:29 +0000
+* https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
 ----
-* AI circular financing, mapped: is there an AI bubble?
-* 人工智能循环融资图谱：是否存在人工智能泡沫？
-* Tue, 08 Dec 2026 00:08:07 +0000
-* https://ai-circular-economy.com/
+* Tell HN: Ten years ago I asked HN for help
+* 告诉HN：十年前我曾向HN求助
+* Tue, 08 Dec 2026 08:17:34 +0000
+* https://news.ycombinator.com/item?id=50805617
 ----
-* Dehydrated 'water bears' may be able to survive a millennium on Mars
-* 脱水的“水熊”可能在火星上存活一千年
-* Fri, 04 Dec 2026 15:33:24 +0000
-* https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars
+* Ask HN: I'm burned out
+* 问HN：我精疲力竭了
+* Tue, 08 Dec 2026 14:25:02 +0000
+* https://news.ycombinator.com/item?id=50808749
 ----
-* Xbox CLI
-* Xbox CLI
-* Thu, 03 Dec 2026 12:13:29 +0000
-* https://github.com/xbox/cli/blob/main/docs/README.md
+* The EU is sneaking Chat Control through the backdoor
+* 欧盟正通过后门偷偷推进聊天管控
+* Tue, 08 Dec 2026 16:59:41 +0000
+* https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance
 ----
-* P-256, Workhorse Elliptic Curve, Dies at 29
-* P-256，工作马椭圆曲线，29岁去世
-* Mon, 07 Dec 2026 13:02:00 +0000
-* https://www.int08h.com/post/p-256-obituary/
+* Frank Miller has died
+* 弗兰克·米勒去世了
+* Tue, 08 Dec 2026 17:15:28 +0000
+* https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/
 ----
-* A Better UTF-8 Automaton
-* 更好的 UTF-8 自动机
-* Sun, 06 Dec 2026 12:55:15 +0000
-* https://orlp.net/blog/utf8-dfa/
+* Updates to our Usage Policy and cyber safeguards for cryptanalysis
+* 针对密码分析的“使用政策”和网络安全措施更新
+* Tue, 08 Dec 2026 17:19:39 +0000
+* https://claude.com/changelog/cyber-safeguards-cryptanalysis
 ----
-* No New Crops
-* 没有新作物
-* Wed, 02 Dec 2026 13:00:07 +0000
-* https://ambrook.com/offrange/perspective/no-new-crops
+* Security Update Regarding HashiCorp CI Systems
+* 有关HashiCorp CI系统的安全更新
+* Tue, 08 Dec 2026 12:57:15 +0000
+* https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
 ----
-* GitHub needs collective moderation primitives
-* GitHub 需要集体审核原语
-* Mon, 07 Dec 2026 16:54:26 +0000
-* https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives
+* Plasma physics progress towards fusion energy
+* 等离子体物理学在聚变能方面的进展
+* Tue, 08 Dec 2026 16:04:57 +0000
+* https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria
 ----
-* Lawmakers Probe Data Security at ID Verification Firms
-* 立法者调查身份验证公司的数据安全情况
-* Mon, 07 Dec 2026 15:19:41 +0000
-* https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
+* The War Thunder Forum Closure
+* 《战争雷霆》论坛关闭
+* Mon, 07 Dec 2026 21:11:10 +0000
+* https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315
 ----
-* Exit Signs: A deep dive into the backhaul infrastructure of residential proxies
-* 出口迹象：深入探讨住宅代理的回传基础设施
-* Mon, 07 Dec 2026 16:26:54 +0000
-* https://arxiv.org/abs/2612.07426
+* Every infra tool eventually hosts a Minecraft server
+* 每个基础设施工具最终都会托管一个Minecraft服务器
+* Tue, 08 Dec 2026 14:01:33 +0000
+* https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/
 ----
-* Converge (YC S23) is hiring a product engineer (NYC)
-* Converge (YC S23) 正在招聘产品工程师（纽约市）
-* Mon, 07 Dec 2026 17:01:25 +0000
-* https://www.runconverge.com/careers/product-engineer
+* Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures
+* Alpöge声称已证明ABC猜想、Vojta猜想和其他主要数论猜想
+* Mon, 07 Dec 2026 23:34:06 +0000
+* https://twitter.com/__alpoge__/status/2130080183470411888
 ----
-* First footage of an anglerfish sucking prey into its toothed maw
-* 首段记录鮟鱇鱼将猎物吸入其满是尖牙的巨口的影像
-* Sun, 06 Dec 2026 01:50:05 +0000
-* https://www.cbc.ca/lite/story/9.7447059
+* Solving the 1B Concurrent Connections (C1B) Problem on My Laptop
+* 解决笔记本电脑上的 10 亿并发连接 (C1B) 问题
+* Thu, 03 Dec 2026 13:21:09 +0000
+* https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/
 ----
-* No Internet, No Problem: LoRa for an Off-Grid Alpine Hut
-* 没有互联网，没关系：LoRa 用于离网高山小屋
-* Mon, 07 Dec 2026 10:46:20 +0000
-* https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/
+* Show HN: FiiO Snowsky Disc player custom firmware
+* Show HN：FiiO Snowsky 碟机定制固件
+* Sat, 05 Dec 2026 20:37:56 +0000
+* https://github.com/olegantonyan/discfw
 ----
-* Tesla and SpaceX end talks over merger
-* 特斯拉和SpaceX结束合并谈判
-* Mon, 07 Dec 2026 12:12:10 +0000
-* https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2
+* Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac
+* Show HN：Platen Reader，一款适用于iOS和Mac的免费开源EPUB阅读器
+* Wed, 02 Dec 2026 14:11:38 +0000
+* https://shahidhussain.com/projects/platen-reader/
 ----
-* Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)
-* Show HN：GVX - 通过gVisor实现的无特权Linux容器（macOS、Windows、Android）
-* Sat, 05 Dec 2026 15:20:15 +0000
-* https://github.com/gfire-sigs/gvx
+* Repurposing dark fiber for high-resolution surveillance of urban wildlife
+* 将暗光纤用于对城市野生动物的高分辨率监测
+* Sat, 05 Dec 2026 23:57:52 +0000
+* https://www.nature.com/articles/s43247-025-02904-y
 ----
-* Show HN: I found a dead Microsoft URL on a $3 shirt and registered it
-* Show HN：我在一件3美元的T恤上发现了一个失效的微软网址，并注册了这个网址
-* Mon, 07 Dec 2026 19:11:24 +0000
-* https://defyallchallenges.com/
+* QuestDB (YC S20) Is Hiring a Core Database Engineer
+* QuestDB（YC S20）正在招聘核心数据库工程师
+* Tue, 08 Dec 2026 12:02:17 +0000
+* https://questdb.com/careers/core-database-engineer/
 ----
-* Disruption with GitHub Actions
-* GitHub Actions 出现中断
-* Mon, 07 Dec 2026 19:30:37 +0000
-* https://www.githubstatus.com/incidents/53t083fsgv4t
+* The Singularity
+* 奇点
+* Tue, 08 Dec 2026 16:16:49 +0000
+* https://www.math.columbia.edu/~woit/wordpress/?p=16037
 ----
-* Show HN: A map of where your savings would last a lifetime
-* Show HN：一张显示您的储蓄能维持一辈子的地图
-* Mon, 07 Dec 2026 18:50:29 +0000
-* https://wheretoretire.app
+* Show HN: Gaussian Splat of a Blue Morpho Didius
+* Show HN：蓝闪蝶的“高斯点”
+* Tue, 08 Dec 2026 12:47:49 +0000
+* https://superspl.at/scene/5a0f9818
 ----
-* So all software is free as in money now?
-* 所以现在所有软件都是免费的吗？
-* Mon, 07 Dec 2026 08:43:46 +0000
-* https://matduggan.com/so-all-software-is-free-as-in-money-now/
+* Measuring the impact of ads on Netflix
+* 衡量广告对 Netflix 的影响
+* Tue, 08 Dec 2026 14:45:02 +0000
+* https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d
 ----
-* Amiga Books: All models are covered from the A1000 to the A4000
-* Amiga书籍：涵盖从A1000到A4000的所有型号
-* Mon, 07 Dec 2026 23:45:48 +0000
-* https://commodore.bombjack.org/amiga/
+* System Settings and its last mile problem
+* 系统设置及其“最后一英里”问题
+* Wed, 02 Dec 2026 14:00:16 +0000
+* https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/
 ----
 
