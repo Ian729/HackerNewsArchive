@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* Tencent solves 65 unsolved math problems with open-weight models and traces
-* 腾讯利用开放权重模型和跟踪技术解决了 65 个未解数学问题
-* Sun, 06 Dec 2026 16:04:41 +0000
-* https://hy.tencent.ai/research/hymath?langVersion=en
+* Unprivileged users can hijack TCP ports on Linux kernels since 4.11
+* 自4.11版起，无权限用户可以劫持Linux内核上的TCP端口
+* Mon, 07 Dec 2026 21:06:26 +0000
+* https://www.openwall.com/lists/oss-security/2026/12/07/3
 ----
-* Cracking the cryptogram in a Zürich law firm's window
-* 破解苏黎世律师事务所窗户上的密码
-* Sun, 06 Dec 2026 16:20:37 +0000
-* https://www.dogatekin.com/blog/zurich-cryptogram/
+* Thank You HN: Six Years of Mathematics
+* 感谢HN：六年的数学之旅
+* Mon, 07 Dec 2026 18:46:09 +0000
+* https://news.ycombinator.com/item?id=50798828
 ----
-* How fast can *you* break an elliptic curve?
-* *您*破解椭圆曲线的速度有多快？
-* Sun, 06 Dec 2026 17:44:04 +0000
-* https://ecdlp.live/
+* 21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets
+* 存在21年之久的Linux内核漏洞可经由精心构造的IPv6数据包绕过防火墙
+* Mon, 07 Dec 2026 21:20:41 +0000
+* https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
 ----
-* I Randomly Started Caring About Coconut Water
-* 我莫名其妙地开始关注椰子水了
-* Tue, 01 Dec 2026 16:14:11 +0000
-* https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html
+* Cohere Transcribe 2: Open-Weight Speech Recognition
+* Cohere Transcribe 2：开放权重语音识别
+* Mon, 07 Dec 2026 19:49:54 +0000
+* https://cohere.com/blog/transcribe-2
 ----
-* Mt. Gox still hasn't finished paying creditors, 12 years on
-* 12年过去了，Mt. Gox仍未完成对债权人的偿付
-* Sun, 06 Dec 2026 14:28:54 +0000
-* https://blog.everstrike.io/mt-gox-repayment-timeline/
+* They are vibecoding in the field
+* 他们在现场进行氛围编码
+* Mon, 07 Dec 2026 17:00:54 +0000
+* https://fig.blue/posts/they-are-vibecoding-in-the-field/
 ----
-* Using Kindle Paperwhite first gen (5th gen) in 2026
-* 2026 年使用第一代 Kindle Paperwhite（第 5 代）
-* Sun, 06 Dec 2026 16:38:31 +0000
-* https://issei.space/blog/kindle-paperwhite-5th-gen-2026/
+* Beyond the Theorem Economy
+* 超越理论经济学
+* Mon, 07 Dec 2026 23:56:19 +0000
+* https://davidbessis.substack.com/p/beyond-the-theorem-economy
 ----
-* LLM UI Smells and How to Avoid Them
-* LLM UI 的“坏味道”及其避免方法
-* Sun, 06 Dec 2026 13:36:11 +0000
-* https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+* Ask HN: Is Learning a Waste of Time?
+* 问HN：学习是浪费时间吗？
+* Mon, 07 Dec 2026 17:37:36 +0000
+* https://news.ycombinator.com/item?id=50797973
 ----
-* Mid-conversation system instructions in the Gemini API
-* Gemini API 中的对话中系统指令
-* Sun, 06 Dec 2026 17:08:35 +0000
-* https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
+* Small acts of kindness matter more than you think (2023)
+* 小小的善举比您想象的更有意义（2023年）
+* Mon, 07 Dec 2026 16:44:34 +0000
+* https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap
 ----
-* How Hot Are Mitochondria?
-* 线粒体有多热？
-* Tue, 01 Dec 2026 15:58:51 +0000
-* https://matthewleighton.substack.com/p/how-hot-are-mitochondria
+* Ask HN: Is AI "Skill" Irrelevant?
+* 向HN提问：人工智能“技能”是否无关紧要？
+* Mon, 07 Dec 2026 15:39:06 +0000
+* https://news.ycombinator.com/item?id=50796504
 ----
-* Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES
-* Artie（YC S23）正在招聘高级/资深工程师和企业AES
-* Sun, 06 Dec 2026 17:04:06 +0000
-* https://artie.com/careers
+* OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o
+* OpenRouter 有 GPT-4 和 GPT-3.5 端点，但它们会转到 GPT-4.1 mini/4o
+* Sun, 06 Dec 2026 00:55:53 +0000
+* https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d
 ----
-* Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB
-* Mirage：22 MB 的 VLM、OCR、检测、分割和决策
-* Sun, 06 Dec 2026 16:35:19 +0000
-* https://cactuscompute.com/blog/mirage
+* Critical Vulnerability Chain in TeamViewer Clients
+* TeamViewer 客户端中的严重漏洞链
+* Mon, 07 Dec 2026 11:35:17 +0000
+* https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
 ----
-* OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
-* OpenSSH 新增对复合 ML-DSA 87 / ECDSA p384 的支持
-* Sun, 06 Dec 2026 05:37:18 +0000
-* https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94
+* AI circular financing, mapped: is there an AI bubble?
+* 人工智能循环融资图谱：是否存在人工智能泡沫？
+* Tue, 08 Dec 2026 00:08:07 +0000
+* https://ai-circular-economy.com/
 ----
-* US home prices: record highs in dollars, but not after inflation
-* 美国房价：以美元计创历史新高，但未计入通胀因素
-* Sun, 06 Dec 2026 17:06:56 +0000
-* https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/
+* Dehydrated 'water bears' may be able to survive a millennium on Mars
+* 脱水的“水熊”可能在火星上存活一千年
+* Fri, 04 Dec 2026 15:33:24 +0000
+* https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars
 ----
-* Snakes can cartwheel, hilarious new slow-motion footage shows
-* 慢动作新视频令人捧腹：蛇居然会翻跟头
-* Tue, 01 Dec 2026 22:32:34 +0000
-* https://www.sciencefocus.com/news/snakes-cartwheel-footage
+* Xbox CLI
+* Xbox CLI
+* Thu, 03 Dec 2026 12:13:29 +0000
+* https://github.com/xbox/cli/blob/main/docs/README.md
 ----
-* Making It Easier to Build and Ship Games on Xbox
-* 让在 Xbox 上开发和发布游戏变得更加轻松
-* Wed, 02 Dec 2026 22:04:52 +0000
-* https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/
+* P-256, Workhorse Elliptic Curve, Dies at 29
+* P-256，工作马椭圆曲线，29岁去世
+* Mon, 07 Dec 2026 13:02:00 +0000
+* https://www.int08h.com/post/p-256-obituary/
 ----
-* Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan
-* 日本秋田县研究团队设计的机器人狗旨在吓退熊
-* Sun, 06 Dec 2026 18:38:33 +0000
-* https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/
+* A Better UTF-8 Automaton
+* 更好的 UTF-8 自动机
+* Sun, 06 Dec 2026 12:55:15 +0000
+* https://orlp.net/blog/utf8-dfa/
 ----
-* OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY
-* OpenAI首席财务官透露，“30亿美元广告收入”是按一天的收入折算成全年的数字
-* Sun, 06 Dec 2026 14:46:23 +0000
-* https://twitter.com/ns123abc/status/2128911006709457268
+* No New Crops
+* 没有新作物
+* Wed, 02 Dec 2026 13:00:07 +0000
+* https://ambrook.com/offrange/perspective/no-new-crops
 ----
-* MAI Transcribe 2.5: The new frontier of speech recognition
-* MAI Transcribe 2.5：语音识别的新疆域
-* Sun, 06 Dec 2026 04:03:56 +0000
-* https://microsoft.ai/news/mai-transcribe-2-5/
+* GitHub needs collective moderation primitives
+* GitHub 需要集体审核原语
+* Mon, 07 Dec 2026 16:54:26 +0000
+* https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives
 ----
-* Local models are good enough now
-* 本地模型现在已经足够好了
-* Sun, 06 Dec 2026 12:32:50 +0000
-* https://www.potluria.com/blog/local-models-are-good-enough-now
+* Lawmakers Probe Data Security at ID Verification Firms
+* 立法者调查身份验证公司的数据安全情况
+* Mon, 07 Dec 2026 15:19:41 +0000
+* https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
 ----
-* Project Gutenberg stuck offline after vandal turns book pages into link farm
-* 古腾堡计划因有人将书籍页面变成链接群而被Vandal下线
-* Sun, 06 Dec 2026 16:32:32 +0000
-* https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326
+* Exit Signs: A deep dive into the backhaul infrastructure of residential proxies
+* 出口迹象：深入探讨住宅代理的回传基础设施
+* Mon, 07 Dec 2026 16:26:54 +0000
+* https://arxiv.org/abs/2612.07426
 ----
-* Minisign 2 Is Here
-* Minisign 2 现已推出
-* Sun, 06 Dec 2026 06:49:14 +0000
-* https://00f.net/2026/12/04/minisign2/
+* Converge (YC S23) is hiring a product engineer (NYC)
+* Converge (YC S23) 正在招聘产品工程师（纽约市）
+* Mon, 07 Dec 2026 17:01:25 +0000
+* https://www.runconverge.com/careers/product-engineer
 ----
-* Gaia unveils two-billion-star map of our galaxy and beyond
-* 盖亚卫星揭示了银河系及更遥远星系中20亿颗恒星的星图
-* Sun, 06 Dec 2026 02:14:12 +0000
-* https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
+* First footage of an anglerfish sucking prey into its toothed maw
+* 首段记录鮟鱇鱼将猎物吸入其满是尖牙的巨口的影像
+* Sun, 06 Dec 2026 01:50:05 +0000
+* https://www.cbc.ca/lite/story/9.7447059
 ----
-* Intel confirms Hyper-Threading flaw in several CPUs
-* 英特尔确认多款CPU存在超线程缺陷
-* Sun, 06 Dec 2026 07:53:47 +0000
-* https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m
+* No Internet, No Problem: LoRa for an Off-Grid Alpine Hut
+* 没有互联网，没关系：LoRa 用于离网高山小屋
+* Mon, 07 Dec 2026 10:46:20 +0000
+* https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/
 ----
-* Killed Any Mutants Lately?
-* 最近杀过变种人吗？
-* Wed, 02 Dec 2026 21:54:41 +0000
-* https://entropicthoughts.com/killed-any-mutants-recently
+* Tesla and SpaceX end talks over merger
+* 特斯拉和SpaceX结束合并谈判
+* Mon, 07 Dec 2026 12:12:10 +0000
+* https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2
 ----
-* Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism
-* 美洲狮捕杀现场法医鉴定：识别捕食、食腐、盗食行为
-* Sat, 05 Dec 2026 21:46:45 +0000
-* https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/
+* Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)
+* Show HN：GVX - 通过gVisor实现的无特权Linux容器（macOS、Windows、Android）
+* Sat, 05 Dec 2026 15:20:15 +0000
+* https://github.com/gfire-sigs/gvx
 ----
-* Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens
-* 亚历山大港沙拉拉特花园中亚历山大大帝陵墓的证据
-* Wed, 02 Dec 2026 13:18:58 +0000
-* https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens
+* Show HN: I found a dead Microsoft URL on a $3 shirt and registered it
+* Show HN：我在一件3美元的T恤上发现了一个失效的微软网址，并注册了这个网址
+* Mon, 07 Dec 2026 19:11:24 +0000
+* https://defyallchallenges.com/
 ----
-* The bitter lesson for agent memory
-* 代理记忆的惨痛教训
-* Sun, 06 Dec 2026 00:06:28 +0000
-* https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+* Disruption with GitHub Actions
+* GitHub Actions 出现中断
+* Mon, 07 Dec 2026 19:30:37 +0000
+* https://www.githubstatus.com/incidents/53t083fsgv4t
 ----
-* An Antikythera Field Trip
-* 安提基特拉岛实地考察之旅
-* Sun, 06 Dec 2026 12:57:20 +0000
-* https://analogue.press/p/an-antikythera-field-trip
+* Show HN: A map of where your savings would last a lifetime
+* Show HN：一张显示您的储蓄能维持一辈子的地图
+* Mon, 07 Dec 2026 18:50:29 +0000
+* https://wheretoretire.app
 ----
-* OpenBridge, a modern standard for industrial UIs
-* OpenBridge，工业用户界面的现代化标准
-* Sat, 05 Dec 2026 21:31:51 +0000
-* https://www.openbridge.no
+* So all software is free as in money now?
+* 所以现在所有软件都是免费的吗？
+* Mon, 07 Dec 2026 08:43:46 +0000
+* https://matduggan.com/so-all-software-is-free-as-in-money-now/
 ----
-* The need for at least a third mobile OS option
-* 至少需要第三个移动操作系统选项
-* Sat, 05 Dec 2026 19:30:07 +0000
-* https://blog.ovalerio.net/archives/3359
+* Amiga Books: All models are covered from the A1000 to the A4000
+* Amiga书籍：涵盖从A1000到A4000的所有型号
+* Mon, 07 Dec 2026 23:45:48 +0000
+* https://commodore.bombjack.org/amiga/
 ----
 
