@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* After the Lead Detonation in Iowa
-* 爱荷华州铅爆炸事件后
-* Tue, 08 Dec 2026 20:58:32 +0000
-* https://www.science.org/content/blog-post/after-lead-detonation-iowa
+* The internet needs new locks. Don't let NSA pick them
+* 互联网需要新的锁。别让美国国家安全局来选
+* Wed, 09 Dec 2026 18:16:47 +0000
+* https://soghoian.net/blog/internet-needs-new-locks/
 ----
-* Nano Banana 3
-* 迷你香蕉 3
-* Tue, 08 Dec 2026 17:03:55 +0000
-* https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+* Olo – A whole desktop for Linux, in the spirit of BeOS
+* Olo – 秉承BeOS精神的完整Linux桌面
+* Wed, 09 Dec 2026 21:29:44 +0000
+* https://olo-desktop.com/
 ----
-* Vega
-* 贝加
-* Tue, 08 Dec 2026 19:19:10 +0000
-* https://www.nianticspatial.com/blog/vega
+* Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation
+* Cisco Secure Email Gateway：未经验证的根 RCE 正在被积极利用
+* Thu, 10 Dec 2026 00:10:33 +0000
+* https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
 ----
-* On Donald Knuth’s lecture “Claude and The Art of Computer Programming”
-* 关于唐纳德·克努斯的讲座《克劳德与计算机编程的艺术》
-* Tue, 08 Dec 2026 14:48:53 +0000
-* https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+* After Oakland installed classroom air purifiers, kids missed less school
+* 奥克兰在教室安装空气净化器后，孩子们缺课的情况有所减少
+* Wed, 09 Dec 2026 21:16:45 +0000
+* https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/
 ----
-* Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
-* 发自肺腑的呐喊：限制将大语言模型用于密码学研究是不对的
-* Tue, 08 Dec 2026 19:57:30 +0000
-* https://web.eecs.umich.edu/~paulgrub/essay.html
+* Theta – A foundation model trained on neural network weights directly
+* Theta – 直接在神经网络权重上训练的基础模型
+* Wed, 09 Dec 2026 14:59:58 +0000
+* https://weightspacelabs.ai/theta/
 ----
-* State of AI, 2026
-* 2026 年人工智能发展现状
-* Tue, 08 Dec 2026 17:00:16 +0000
-* https://openrouter.ai/state-of-ai/2026
+* .NET Framework flaw lets unauthenticated attackers run code
+* .NET Framework漏洞让未经身份验证的攻击者能够执行代码
+* Wed, 09 Dec 2026 21:03:04 +0000
+* https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce
 ----
-* The New Autodidacts
-* 新一代自学者
-* Tue, 08 Dec 2026 05:33:10 +0000
-* https://yalereview.org/article/charlie-tyson-new-autodidacts
+* GPUI Has Its Own Repository
+* GPUI 有自己的代码仓库
+* Wed, 09 Dec 2026 19:05:35 +0000
+* https://zed.dev/blog/gpui-own-repository
 ----
-* Why did big pharmaceutical companies abandon antibiotics?
-* 为什么大型制药公司放弃了抗生素？
-* Sat, 05 Dec 2026 13:10:58 +0000
-* https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies
+* Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say
+* 诉讼文件称，Dario Amodei批准从LibGen种子下载500万本书
+* Wed, 09 Dec 2026 18:43:50 +0000
+* https://twitter.com/i/trending/2130681329087906197
 ----
-* Life has seven secrets but I can only remember one at a time
-* 人生有七个秘密，但我一次只能记住一个。
-* Tue, 08 Dec 2026 16:36:12 +0000
-* https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can
+* LibreOffice downloads and donations surge as Europe grows wary of US tech
+* 随着欧洲对美国技术的警惕性日益增强，LibreOffice 的下载量和捐款额激增
+* Wed, 09 Dec 2026 19:55:07 +0000
+* https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394
 ----
-* Copilot Fusion
-* Copilot Fusion
-* Tue, 08 Dec 2026 17:50:55 +0000
-* https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+* Plants That Live Off Fungi
+* 以真菌为生的植物
+* Wed, 09 Dec 2026 20:29:36 +0000
+* https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html
 ----
-* Local LLM development is here?
-* 本地LLM开发已经到来？
-* Tue, 08 Dec 2026 11:43:29 +0000
-* https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
+* Proofs for Free
+* 免费提供校样
+* Wed, 09 Dec 2026 18:22:51 +0000
+* https://elm-lang.org/news/proofs-for-free
 ----
-* Tell HN: Ten years ago I asked HN for help
-* 告诉HN：十年前我曾向HN求助
-* Tue, 08 Dec 2026 08:17:34 +0000
-* https://news.ycombinator.com/item?id=50805617
+* Show HN: NearAuth – Your phone being next to your laptop is the second factor
+* Show HN：NearAuth – 您的手机靠近笔记本电脑就是第二重因素
+* Wed, 09 Dec 2026 21:57:34 +0000
+* https://nearauth.ai/continuous-authentication
 ----
-* Ask HN: I'm burned out
-* 问HN：我精疲力竭了
-* Tue, 08 Dec 2026 14:25:02 +0000
-* https://news.ycombinator.com/item?id=50808749
+* HashiCorp has identified unauthorized access to HCP Terraform
+* HashiCorp已发现对HCP Terraform的未经授权访问
+* Wed, 09 Dec 2026 17:01:47 +0000
+* https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
 ----
-* The EU is sneaking Chat Control through the backdoor
-* 欧盟正通过后门偷偷推进聊天管控
-* Tue, 08 Dec 2026 16:59:41 +0000
-* https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance
+* Anthropic announces Explore, a Claude artifacts app store
+* Anthropic宣布推出Claude Artifacts应用商店Explore
+* Wed, 09 Dec 2026 21:50:25 +0000
+* https://claude.com/resources/articles/explore-artifacts
 ----
-* Frank Miller has died
-* 弗兰克·米勒去世了
-* Tue, 08 Dec 2026 17:15:28 +0000
-* https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/
+* Backblaze customer found a tracking pixel that sent user file names to LinkedIn
+* Backblaze客户发现了一个跟踪像素，该像素将用户文件名发送到LinkedIn
+* Wed, 09 Dec 2026 21:12:15 +0000
+* https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/
 ----
-* Updates to our Usage Policy and cyber safeguards for cryptanalysis
-* 针对密码分析的“使用政策”和网络安全措施更新
-* Tue, 08 Dec 2026 17:19:39 +0000
-* https://claude.com/changelog/cyber-safeguards-cryptanalysis
+* Ask HN: What are the best resources/examples for writing well?
+* 问HN：有哪些写好文章的最佳资源/范例？
+* Wed, 09 Dec 2026 10:29:58 +0000
+* https://news.ycombinator.com/item?id=50820868
 ----
-* Security Update Regarding HashiCorp CI Systems
-* 有关HashiCorp CI系统的安全更新
-* Tue, 08 Dec 2026 12:57:15 +0000
-* https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+* SwiftCrossUI
+* SwiftCrossUI
+* Wed, 09 Dec 2026 13:57:57 +0000
+* https://swiftcrossui.dev
 ----
-* Plasma physics progress towards fusion energy
-* 等离子体物理学在聚变能方面的进展
-* Tue, 08 Dec 2026 16:04:57 +0000
-* https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria
+* Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges
+* 在我们的新网络靶场中，Kimi K3.1 Pro 的表现与 Claude Mythos 5 相当。
+* Wed, 09 Dec 2026 18:24:12 +0000
+* https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
 ----
-* The War Thunder Forum Closure
-* 《战争雷霆》论坛关闭
-* Mon, 07 Dec 2026 21:11:10 +0000
-* https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315
+* How much water and electricity does AI use?
+* 人工智能消耗多少水和电？
+* Wed, 09 Dec 2026 21:02:22 +0000
+* https://openai.com/index/how-much-water-and-electricity-does-ai-use/
 ----
-* Every infra tool eventually hosts a Minecraft server
-* 每个基础设施工具最终都会托管一个Minecraft服务器
-* Tue, 08 Dec 2026 14:01:33 +0000
-* https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/
+* Zerostack Client SDK – the Unix-like library for building agents
+* Zerostack客户端SDK – 用于构建代理的类Unix库
+* Wed, 09 Dec 2026 22:15:10 +0000
+* https://crates.io/crates/zerostack-client-sdk
 ----
-* Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures
-* Alpöge声称已证明ABC猜想、Vojta猜想和其他主要数论猜想
-* Mon, 07 Dec 2026 23:34:06 +0000
-* https://twitter.com/__alpoge__/status/2130080183470411888
+* Bluefin goes distroless, rebuilt on GNOME OS from source
+* Bluefin 摆脱了发行版束缚，基于 GNOME OS 从源代码重新构建
+* Wed, 09 Dec 2026 22:15:02 +0000
+* https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/
 ----
-* Solving the 1B Concurrent Connections (C1B) Problem on My Laptop
-* 解决笔记本电脑上的 10 亿并发连接 (C1B) 问题
-* Thu, 03 Dec 2026 13:21:09 +0000
-* https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/
+* Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day
+* 微软修补1300个漏洞，并警告Exchange零日漏洞
+* Wed, 09 Dec 2026 20:34:25 +0000
+* https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
 ----
-* Show HN: FiiO Snowsky Disc player custom firmware
-* Show HN：FiiO Snowsky 碟机定制固件
-* Sat, 05 Dec 2026 20:37:56 +0000
-* https://github.com/olegantonyan/discfw
+* Google AI Ultra plan in eligible coding agents
+* 符合条件的编码代理中的 Google AI Ultra 方案
+* Wed, 09 Dec 2026 22:38:06 +0000
+* https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
 ----
-* Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac
-* Show HN：Platen Reader，一款适用于iOS和Mac的免费开源EPUB阅读器
-* Wed, 02 Dec 2026 14:11:38 +0000
-* https://shahidhussain.com/projects/platen-reader/
+* Understanding the VP ≠ VNP Proof
+* 了解 VP ≠ VNP 证明
+* Sat, 05 Dec 2026 15:42:57 +0000
+* https://www.daniellowengrub.com/blog/2026/11/29/vnp
 ----
-* Repurposing dark fiber for high-resolution surveillance of urban wildlife
-* 将暗光纤用于对城市野生动物的高分辨率监测
-* Sat, 05 Dec 2026 23:57:52 +0000
-* https://www.nature.com/articles/s43247-025-02904-y
+* Looks Like the Intelligence Explosion Will Happen in 2027 After All
+* 看来，智能爆炸最终还是会在2027年发生
+* Wed, 09 Dec 2026 13:08:53 +0000
+* https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion
 ----
-* QuestDB (YC S20) Is Hiring a Core Database Engineer
-* QuestDB（YC S20）正在招聘核心数据库工程师
-* Tue, 08 Dec 2026 12:02:17 +0000
-* https://questdb.com/careers/core-database-engineer/
+* Quantum attacks on ECC within the block times of most cryptocurrencies
+* 在大多数加密货币的区块时间内对ECC发起量子攻击
+* Wed, 09 Dec 2026 12:34:13 +0000
+* https://arxiv.org/abs/2612.13694
 ----
-* The Singularity
-* 奇点
-* Tue, 08 Dec 2026 16:16:49 +0000
-* https://www.math.columbia.edu/~woit/wordpress/?p=16037
+* Nvidia 10Q
+* Nvidia 10Q
+* Wed, 09 Dec 2026 22:07:02 +0000
+* https://www.sec.gov/edgar/browse/?CIK=1045810
 ----
-* Show HN: Gaussian Splat of a Blue Morpho Didius
-* Show HN：蓝闪蝶的“高斯点”
-* Tue, 08 Dec 2026 12:47:49 +0000
-* https://superspl.at/scene/5a0f9818
+* The 10 Levels of Shader Math
+* 着色器数学的 10 个级别
+* Sun, 06 Dec 2026 03:20:29 +0000
+* https://fragcoord.xyz/t/tf1bv2g5
 ----
-* Measuring the impact of ads on Netflix
-* 衡量广告对 Netflix 的影响
-* Tue, 08 Dec 2026 14:45:02 +0000
-* https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d
+* Solving the K8s-1M Problem
+* 解决K8s-1M问题
+* Tue, 08 Dec 2026 15:59:14 +0000
+* https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/
 ----
-* System Settings and its last mile problem
-* 系统设置及其“最后一英里”问题
-* Wed, 02 Dec 2026 14:00:16 +0000
-* https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/
+* Why are we taking AI executives seriously?
+* 我们为什么会认真对待人工智能高管？
+* Wed, 09 Dec 2026 14:23:33 +0000
+* https://news.ycombinator.com/item?id=50822944
 ----
 
