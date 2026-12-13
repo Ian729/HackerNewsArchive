@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* GPT-6.3 Astra
-* GPT-6.3 Astra
-* Fri, 11 Dec 2026 18:57:48 +0000
-* https://openai.com/index/introducing-gpt-6-3-astra/
+* I found re-used images in Alzheimer's papers
+* 我在阿尔茨海默病论文中发现了重复使用的图片
+* Sat, 12 Dec 2026 21:44:48 +0000
+* https://science.caseyhandmer.com/alzheimers/
 ----
-* Cosmopolitan v5.0
-* Cosmopolitan v5.0
-* Fri, 11 Dec 2026 23:10:41 +0000
-* https://github.com/jart/cosmopolitan/releases/tag/5.0.0
+* OpenAI's proof of the Extended Riemann Hypothesis passes lean checks
+* OpenAI 对广义黎曼猜想的证明通过了精益检查
+* Sat, 12 Dec 2026 22:48:46 +0000
+* https://math.mit.edu/~drew/erh/
 ----
-* Portable Markdown – A PDF Alternative
-* 便携式 Markdown – PDF 的替代方案
-* Fri, 11 Dec 2026 21:32:56 +0000
-* https://portablemarkdown.com
+* The abc conjecture [pdf]
+* abc猜想 [pdf]
+* Sat, 12 Dec 2026 18:11:14 +0000
+* https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
 ----
-* Show HN: I built a retro game console for my kids
-* Show HN：我为孩子们打造了一台复古游戏机
-* Thu, 10 Dec 2026 14:04:33 +0000
-* https://simedw.com/2026/12/10/skiva-retro-console/
+* Installing PWA just became way easier
+* 安装 PWA 现在变得更加简单了
+* Sun, 13 Dec 2026 00:21:40 +0000
+* https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
 ----
-* Detecting unreported random number generation in scientific papers
-* 检测科学论文中未报告的随机数生成
-* Fri, 11 Dec 2026 21:40:53 +0000
-* https://moreisdifferent.blog/p/detecting-random-number-generator
+* Zinc: An OCaml Bytecode CPU on FPGA
+* Zinc：基于 FPGA 的 OCaml 字节码 CPU
+* Sat, 12 Dec 2026 21:13:04 +0000
+* https://www.tunbury.org/2026/12/02/zinc-fpga/
+----
+* S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors
+* S-Transistors报告石墨烯晶体管中试线晶圆良率达99.86%
+* Sun, 13 Dec 2026 01:03:29 +0000
+* https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/
+----
+* TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+* TableTop-Beamer：用于桌面棋盘游戏的氛围投影映射
+* Sat, 12 Dec 2026 17:02:50 +0000
+* https://github.com/McFredward/TableTop-Beamer
+----
+* Cat Petting Simulator
+* 撸猫模拟器
+* Sat, 12 Dec 2026 20:19:27 +0000
+* https://pet-the-cat.pages.dev/
+----
+* MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more
+* 联发科AP驱动程序：WPA2/WPA3身份验证绕过、SAE密钥恢复、预身份验证DoS等
+* Sat, 12 Dec 2026 17:42:47 +0000
+* https://www.openwall.com/lists/oss-security/2026/12/12/5
+----
+* Acorn Computers co-founder Chris Curry dies aged 80
+* Acorn Computers联合创始人克里斯·柯里（Chris Curry）去世，享年80岁
+* Sat, 12 Dec 2026 01:44:48 +0000
+* https://www.bbc.co.uk/news/articles/cw62p1pevy79o
+----
+* BMDS – Bare Metal Do Stuff
+* BMDS – 裸机操作
+* Sat, 12 Dec 2026 22:17:45 +0000
+* https://github.com/jthwho/bmds
+----
+* Critical security update in Home Assistant 2026.12.2
+* Home Assistant 2026.12.2 的关键安全更新
+* Sat, 12 Dec 2026 17:04:55 +0000
+* https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/
+----
+* Algebraic Independence of Odd Zeta Values [pdf]
+* 奇数ζ函数值的代数独立性 [pdf]
+* Sat, 12 Dec 2026 22:26:36 +0000
+* https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf
+----
+* Ask HN: What are your favorite niche books?
+* 问HN：您最喜欢的小众书籍有哪些？
+* Sat, 12 Dec 2026 14:19:14 +0000
+* https://news.ycombinator.com/item?id=50865757
+----
+* Building a 3″ 1S Toothpick FPV Drone
+* 打造3英寸1S牙签式FPV无人机
+* Mon, 07 Dec 2026 15:44:50 +0000
+* https://www.jakobmaier.at/posts/3-inch-toothpick-drone/
+----
+* A Brain Tumor Patient's Journey
+* 脑瘤患者的求医之路
+* Thu, 10 Dec 2026 19:07:16 +0000
+* https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/
+----
+* Debian Linux on 2020 iPad Pro with A12Z SoC
+* 2020 款搭载 A12Z SoC 的 iPad Pro 上的 Debian Linux
+* Sat, 12 Dec 2026 20:33:39 +0000
+* https://github.com/Pauli1Go/a12z-linux
+----
+* Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus
+* Show HN：通过向传感器的I²C总线写入数据来修复宜家的锁定空气监测器
+* Sat, 12 Dec 2026 18:35:46 +0000
+* https://github.com/tuct/alpstuga-esphome
 ----
 * How Diplomats See the World
 * 外交官眼中的世界
 * Sat, 12 Dec 2026 01:09:04 +0000
 * https://asteriskmag.com/issues/15/how-diplomats-see-the-world
 ----
-* Jank is being renamed to ClojureNative
-* Jank将更名为ClojureNative
-* Fri, 11 Dec 2026 18:53:40 +0000
-* https://jank-lang.org/blog/2026-12-11-clojurenative/
+* How I spent 20 months making an ultra-cheap SLAM camera
+* 我如何花了20个月时间制作一款超低价SLAM相机
+* Thu, 10 Dec 2026 15:13:11 +0000
+* https://mightycamera.com/story
 ----
-* I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet
-* 我将我的家庭网络升级到了 10 Gb/s，以配合 8 Gb/s 的互联网速度
-* Wed, 09 Dec 2026 17:17:53 +0000
-* https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html
+* The Beauty of Curtis's Botanical Magazine
+* 《柯蒂斯植物学杂志》的美
+* Mon, 07 Dec 2026 17:09:31 +0000
+* https://blog.alexbeals.com/posts/curtis-botanical
 ----
-* A kind thing more people should do
-* 更多人应该做的一件善事
-* Fri, 11 Dec 2026 21:23:24 +0000
-* https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/
+* Stop the STOP CSAM Act
+* 阻止《打击儿童性虐待材料法案》（STOP CSAM Act）的通过
+* Fri, 11 Dec 2026 15:49:40 +0000
+* https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
 ----
-* Show HN: AI Era: an open timeline of artificial intelligence since 1700
-* Show HN：人工智能时代：自1700年以来的人工智能开放时间线
-* Sat, 12 Dec 2026 01:34:36 +0000
-* https://eraofai.org/
+* Seagate has sold out all of next years HDD supply, raising prices to test demand
+* 希捷已售罄明年的所有硬盘供应，并上调价格以测试需求
+* Sun, 13 Dec 2026 01:05:38 +0000
+* https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage
 ----
-* GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task
-* GPT-6.3 Astra 落后于 Claude Fable 5.2 1 分，但每项任务的成本低约 4 倍
-* Fri, 11 Dec 2026 21:12:51 +0000
-* https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+* Show HN: No Slop UI
+* Show HN：无杂乱的UI
+* Sat, 12 Dec 2026 12:34:40 +0000
+* https://no-slop-ui.dev/
 ----
-* France's first electronic instrument library to open in Saint-Denis
-* 法国首家电子乐器图书馆在圣但尼开馆
-* Tue, 08 Dec 2026 10:53:37 +0000
-* https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis
+* The Making of a Market Maker (2025)
+* 《打造做市商》（2025年）
+* Sat, 12 Dec 2026 20:57:52 +0000
+* https://colossus.com/article/thomas-peterffy-market-maker/
 ----
-* A Statement from Cryptography Researchers
-* 来自密码学研究人员的声明
-* Fri, 11 Dec 2026 13:13:34 +0000
-* https://cryptography-letter.ai
+* Show HN: Building a peer to peer "internet"
+* Show HN：构建点对点“互联网”
+* Sat, 12 Dec 2026 10:35:10 +0000
+* https://github.com/plainprince/pwb
 ----
-* Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning
-* 大规模演化策略：超越强化学习的 LLM 微调
-* Fri, 11 Dec 2026 17:12:56 +0000
-* https://arxiv.org/abs/2509.24372
+* QEMU is wasting your time
+* QEMU正在浪费您的时间
+* Sat, 12 Dec 2026 17:52:08 +0000
+* https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time
 ----
-* Crush v1.0
-* Crush v1.0
-* Fri, 11 Dec 2026 18:05:42 +0000
-* https://github.com/charmbracelet/crush/releases/tag/v1.0.0
+* Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
+* Ptolemy – 适用于 Apple Silicon 的 3D 加速 Mac OS 9 和 X 模拟器
+* Sat, 12 Dec 2026 14:46:13 +0000
+* https://github.com/dadanobel/ptolemy
 ----
-* Raymond Roussel's 1914 novel anticipated the age of digital resurrection
-* 雷蒙·鲁塞尔（Raymond Roussel）1914年的小说预见了数字复活的时代
-* Sat, 12 Dec 2026 02:04:11 +0000
-* https://blue-continuum.com/the-invention-of-immortality
+* Where we live, and where we don't
+* 我们居住的地方，以及我们不居住的地方
+* Sat, 12 Dec 2026 15:10:30 +0000
+* https://wherewelive.bogachev.fr/
 ----
-* MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead
-* 据报道，披露14个Windows零日漏洞的研究人员MSNightmare已去世
-* Fri, 11 Dec 2026 18:09:45 +0000
-* https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/
-----
-* Radius
-* 半径
-* Fri, 11 Dec 2026 14:57:28 +0000
-* https://earendil.com/posts/radius/
-----
-* My bike was stolen. I tracked it down and got it back
-* 我的自行车被偷了。我追踪到了自行车，并把它找了回来。
-* Sun, 06 Dec 2026 22:56:38 +0000
-* https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back
-----
-* Lean is cool, but have you heard of Dafny?
-* Lean很酷，但您听说过Dafny吗？
-* Fri, 11 Dec 2026 17:42:32 +0000
-* https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny
-----
-* Ask HN: Technical books for learning AI?
-* 向HN提问：有哪些技术书籍适合学习人工智能？
-* Fri, 11 Dec 2026 15:57:15 +0000
-* https://news.ycombinator.com/item?id=50854831
-----
-* PostHog got attacked and what we're doing about it
-* PostHog遭到了攻击，以及我们正在采取的应对措施
-* Fri, 11 Dec 2026 22:46:00 +0000
-* https://posthog.com/blog/posthog-attack-dec-2026
-----
-* TensorFlow Enters Maintenance Mode
-* TensorFlow 进入维护模式
-* Fri, 11 Dec 2026 23:26:07 +0000
-* https://developers.googleblog.com/whats-new-in-tensorflow-222/
-----
-* RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards
-* RISC-V ISA 手册被批准为 ISO/IEC 26791 国际标准
-* Fri, 11 Dec 2026 18:23:01 +0000
-* https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/
-----
-* Dario Amodei wants to destroy open LLMs through the TRACE Act?
-* Dario Amodei 想通过《TRACE 法案》摧毁开源大语言模型？
-* Fri, 11 Dec 2026 12:28:05 +0000
-* https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
-----
-* Drones that land on live power lines and recharge from the magnetic field
-* 在带电输电线上降落并从磁场中充电的无人机
-* Fri, 11 Dec 2026 15:26:35 +0000
-* https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/
-----
-* Show HN: Atlas of Spheres (homotopy groups, lean)
-* Show HN：球面图谱（同伦群，Lean）
-* Tue, 08 Dec 2026 17:03:27 +0000
-* https://spheres.konradvoelkel.com/
-----
-* IBM banning communications about HashiCorp incident
-* IBM 禁止讨论 HashiCorp 事件
-* Fri, 11 Dec 2026 20:17:24 +0000
-* https://twitter.com/GergelyOrosz/status/2131474363119800642
-----
-* Claude suspected I was removing DRM from Kindle books I own and shut itself down
-* Claude 怀疑我在移除自己拥有的 Kindle 书籍的 DRM，并自行关闭了
-* Fri, 11 Dec 2026 16:36:22 +0000
-* https://twitter.com/jcenters/status/2131159012800626885
-----
-* Secret Squares: Why Do Quadratic Forms Rule Physics?
-* 平方的秘密：为什么二次型在物理学中占主导地位？
-* Fri, 11 Dec 2026 17:36:09 +0000
-* https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/
+* Show HN: Turning an old iPad into an always-on wall dashboard
+* Show HN：将旧iPad变成始终在线的墙面仪表板
+* Sat, 12 Dec 2026 06:23:05 +0000
+* https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html
 ----
 
