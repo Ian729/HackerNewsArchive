@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* I found re-used images in Alzheimer's papers
-* 我在阿尔茨海默病论文中发现了重复使用的图片
-* Sat, 12 Dec 2026 21:44:48 +0000
-* https://science.caseyhandmer.com/alzheimers/
+* CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key
+* CVE-2026-146431：Dropbear SSH 时序泄漏漏洞可导致 Ecdsa 私钥被提取
+* Mon, 14 Dec 2026 00:31:21 +0000
+* https://nvd.nist.gov/vuln/detail/cve-2026-146431
 ----
-* OpenAI's proof of the Extended Riemann Hypothesis passes lean checks
-* OpenAI 对广义黎曼猜想的证明通过了精益检查
-* Sat, 12 Dec 2026 22:48:46 +0000
-* https://math.mit.edu/~drew/erh/
+* Why I Am Leaving Canonical
+* 我为什么离开Canonical
+* Sun, 13 Dec 2026 23:31:19 +0000
+* https://vurt.org/articles/leaving-canonical/
 ----
-* The abc conjecture [pdf]
-* abc猜想 [pdf]
-* Sat, 12 Dec 2026 18:11:14 +0000
-* https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+* Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
+* 搭载 Vulkan 1.4 的适用于 M4 Mac 的 Linux；M5 即将发布；Gravity Linux 发布
+* Sun, 13 Dec 2026 19:39:58 +0000
+* https://gravitylinux.org/blog/m4-release/
 ----
-* Installing PWA just became way easier
-* 安装 PWA 现在变得更加简单了
-* Sun, 13 Dec 2026 00:21:40 +0000
-* https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
+* Ask HN: What are you working on? (December 2026)
+* 向HN提问：您正在做什么？（2026年12月）
+* Sun, 13 Dec 2026 19:58:37 +0000
+* https://news.ycombinator.com/item?id=50880426
 ----
-* Zinc: An OCaml Bytecode CPU on FPGA
-* Zinc：基于 FPGA 的 OCaml 字节码 CPU
-* Sat, 12 Dec 2026 21:13:04 +0000
-* https://www.tunbury.org/2026/12/02/zinc-fpga/
+* Ancient DNA shows no sign of modern dog breeds until the Middle Ages
+* 古代DNA显示，直到中世纪才出现现代犬种的迹象
+* Fri, 11 Dec 2026 11:08:44 +0000
+* https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/
 ----
-* S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors
-* S-Transistors报告石墨烯晶体管中试线晶圆良率达99.86%
-* Sun, 13 Dec 2026 01:03:29 +0000
-* https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/
+* Photographic VR at 30 FPS on a 90 MHz Pentium in 1994
+* 1994年，在90 MHz奔腾处理器上以30 FPS运行的摄影VR
+* Mon, 14 Dec 2026 00:45:48 +0000
+* https://colo.to/vtv.html
 ----
-* TableTop-Beamer: Atmospheric projection mapping for tabletop board games
-* TableTop-Beamer：用于桌面棋盘游戏的氛围投影映射
-* Sat, 12 Dec 2026 17:02:50 +0000
-* https://github.com/McFredward/TableTop-Beamer
+* Native macOS on OnePlus Pad 2 Pro
+* OnePlus Pad 2 Pro 上的原生 macOS
+* Sun, 13 Dec 2026 21:00:41 +0000
+* https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md
 ----
-* Cat Petting Simulator
-* 撸猫模拟器
-* Sat, 12 Dec 2026 20:19:27 +0000
-* https://pet-the-cat.pages.dev/
+* At 17, Hannah Cairo Solved a Major Math Mystery
+* 17岁时，Hannah Cairo解决了数学界的一大谜题
+* Mon, 14 Dec 2026 01:18:15 +0000
+* https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/
 ----
-* MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more
-* 联发科AP驱动程序：WPA2/WPA3身份验证绕过、SAE密钥恢复、预身份验证DoS等
-* Sat, 12 Dec 2026 17:42:47 +0000
-* https://www.openwall.com/lists/oss-security/2026/12/12/5
+* The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth
+* SØPHIA Android应用程序可以通过WiFi和蓝牙识别便衣警察的车辆
+* Thu, 10 Dec 2026 15:54:36 +0000
+* https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
 ----
-* Acorn Computers co-founder Chris Curry dies aged 80
-* Acorn Computers联合创始人克里斯·柯里（Chris Curry）去世，享年80岁
-* Sat, 12 Dec 2026 01:44:48 +0000
-* https://www.bbc.co.uk/news/articles/cw62p1pevy79o
+* Google Fi adds Verizon as a second 5G network
+* Google Fi新增威瑞森作为第二个5G网络
+* Sun, 13 Dec 2026 18:56:23 +0000
+* https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/
 ----
-* BMDS – Bare Metal Do Stuff
-* BMDS – 裸机操作
-* Sat, 12 Dec 2026 22:17:45 +0000
-* https://github.com/jthwho/bmds
+* MIT CADR Lisp Machine Emulator in the Browser
+* 浏览器中的 MIT CADR Lisp 机器模拟器
+* Mon, 14 Dec 2026 00:25:12 +0000
+* https://stass.github.io/webcadr/
 ----
-* Critical security update in Home Assistant 2026.12.2
-* Home Assistant 2026.12.2 的关键安全更新
-* Sat, 12 Dec 2026 17:04:55 +0000
-* https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/
+* First steps on a new server
+* 在新服务器上的第一步
+* Sun, 13 Dec 2026 14:28:14 +0000
+* https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/
 ----
-* Algebraic Independence of Odd Zeta Values [pdf]
-* 奇数ζ函数值的代数独立性 [pdf]
-* Sat, 12 Dec 2026 22:26:36 +0000
-* https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf
+* A guide through civil court for people who show up alone
+* 面向独自出庭人员的民事法庭指南
+* Sun, 13 Dec 2026 04:08:35 +0000
+* https://free.law/justice-initiatives/litigant-portal/
 ----
-* Ask HN: What are your favorite niche books?
-* 问HN：您最喜欢的小众书籍有哪些？
-* Sat, 12 Dec 2026 14:19:14 +0000
-* https://news.ycombinator.com/item?id=50865757
+* AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors
+* AI 代理使用 303 台显示器的密钥破解了 HDMI 的 HDCP 2.x 加密
+* Sat, 12 Dec 2026 21:18:38 +0000
+* https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
 ----
-* Building a 3″ 1S Toothpick FPV Drone
-* 打造3英寸1S牙签式FPV无人机
-* Mon, 07 Dec 2026 15:44:50 +0000
-* https://www.jakobmaier.at/posts/3-inch-toothpick-drone/
+* I turned my hometown into a 144 km² open world by talking to an old Echo Dot
+* 我通过与一个旧的Echo Dot对话，将我的家乡变成了144平方公里的开放世界。
+* Sun, 13 Dec 2026 14:14:38 +0000
+* https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/
 ----
-* A Brain Tumor Patient's Journey
-* 脑瘤患者的求医之路
-* Thu, 10 Dec 2026 19:07:16 +0000
-* https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/
+* Ask HN: Best podcasts of 2026?
+* 问HN：2026年最佳播客？
+* Sun, 13 Dec 2026 13:22:22 +0000
+* https://news.ycombinator.com/item?id=50876124
 ----
-* Debian Linux on 2020 iPad Pro with A12Z SoC
-* 2020 款搭载 A12Z SoC 的 iPad Pro 上的 Debian Linux
-* Sat, 12 Dec 2026 20:33:39 +0000
-* https://github.com/Pauli1Go/a12z-linux
+* Bild AI (YC W25) Is a Founding Product Engineer
+* Bild AI (YC W25) 是一位创始产品工程师
+* Sun, 13 Dec 2026 21:00:31 +0000
+* https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036
 ----
-* Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus
-* Show HN：通过向传感器的I²C总线写入数据来修复宜家的锁定空气监测器
-* Sat, 12 Dec 2026 18:35:46 +0000
-* https://github.com/tuct/alpstuga-esphome
+* Blood: A memory-safe systems language
+* Blood：一种内存安全的系统语言
+* Mon, 14 Dec 2026 00:34:02 +0000
+* https://blood-lang.org/
 ----
-* How Diplomats See the World
-* 外交官眼中的世界
-* Sat, 12 Dec 2026 01:09:04 +0000
-* https://asteriskmag.com/issues/15/how-diplomats-see-the-world
+* AI is writing the equivalent of the public internet every 15 days
+* 人工智能每15天就会撰写出相当于公共互联网的信息量
+* Sun, 13 Dec 2026 19:06:06 +0000
+* https://www.sid.ai/research/llm-output-vs-human-text
 ----
-* How I spent 20 months making an ultra-cheap SLAM camera
-* 我如何花了20个月时间制作一款超低价SLAM相机
-* Thu, 10 Dec 2026 15:13:11 +0000
-* https://mightycamera.com/story
+* Rust Needs to Decentralize
+* Rust需要去中心化
+* Sun, 13 Dec 2026 15:46:35 +0000
+* https://jyn.dev/rust-needs-to-decentralize/
 ----
-* The Beauty of Curtis's Botanical Magazine
-* 《柯蒂斯植物学杂志》的美
-* Mon, 07 Dec 2026 17:09:31 +0000
-* https://blog.alexbeals.com/posts/curtis-botanical
+* Deterministic BitTorrent Infohashes for Open-Weight Models
+* 用于开放权重模型的确定性 BitTorrent 信息哈希
+* Sun, 13 Dec 2026 14:26:20 +0000
+* https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md
 ----
-* Stop the STOP CSAM Act
-* 阻止《打击儿童性虐待材料法案》（STOP CSAM Act）的通过
-* Fri, 11 Dec 2026 15:49:40 +0000
-* https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
+* Consider the Lobster (2004) [pdf]
+* 《论龙虾》（2004）[pdf]
+* Sun, 13 Dec 2026 18:50:14 +0000
+* https://www.columbia.edu/~col8/lobsterarticle.pdf
 ----
-* Seagate has sold out all of next years HDD supply, raising prices to test demand
-* 希捷已售罄明年的所有硬盘供应，并上调价格以测试需求
-* Sun, 13 Dec 2026 01:05:38 +0000
-* https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage
+* Ask HN: What are you optimistic about?
+* 问HN：您对什么持乐观态度？
+* Sun, 13 Dec 2026 04:16:47 +0000
+* https://news.ycombinator.com/item?id=50872798
 ----
-* Show HN: No Slop UI
-* Show HN：无杂乱的UI
-* Sat, 12 Dec 2026 12:34:40 +0000
-* https://no-slop-ui.dev/
+* Serial Diners Official Rules
+* “常客”官方规则
+* Sat, 12 Dec 2026 19:38:39 +0000
+* https://probability.ca/diners/rules.html
 ----
-* The Making of a Market Maker (2025)
-* 《打造做市商》（2025年）
-* Sat, 12 Dec 2026 20:57:52 +0000
-* https://colossus.com/article/thomas-peterffy-market-maker/
+* Young viewers are rapidly losing interest in AI-made content
+* 年轻观众对人工智能生成的内容的兴趣正在迅速下降
+* Mon, 14 Dec 2026 01:37:28 +0000
+* https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
 ----
-* Show HN: Building a peer to peer "internet"
-* Show HN：构建点对点“互联网”
-* Sat, 12 Dec 2026 10:35:10 +0000
-* https://github.com/plainprince/pwb
+* Reprogramming Kernels for Rubin
+* 为Rubin重新编程内核
+* Fri, 11 Dec 2026 08:17:16 +0000
+* https://modal.com/blog/reprogramming-rubin
 ----
-* QEMU is wasting your time
-* QEMU正在浪费您的时间
-* Sat, 12 Dec 2026 17:52:08 +0000
-* https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time
+* Opus and Sonnet keep breaking written rules in skills
+* Opus 和 Sonnet 在技能方面不断打破成文规则
+* Sun, 13 Dec 2026 03:53:26 +0000
+* https://ajaychavda.com/blog/turn-off-superpowers-frontier-models
 ----
-* Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
-* Ptolemy – 适用于 Apple Silicon 的 3D 加速 Mac OS 9 和 X 模拟器
-* Sat, 12 Dec 2026 14:46:13 +0000
-* https://github.com/dadanobel/ptolemy
+* Engineered fabric cools skin by up to 12°C in extreme heat
+* 在酷热环境下，这款经过精心设计的面料可使皮肤降温多达12°C
+* Sun, 13 Dec 2026 11:30:43 +0000
+* https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat
 ----
-* Where we live, and where we don't
-* 我们居住的地方，以及我们不居住的地方
-* Sat, 12 Dec 2026 15:10:30 +0000
-* https://wherewelive.bogachev.fr/
+* Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026
+* 获胜的校验和：Btrfs、Bcachefs、OpenZFS、XFS、NTFS 和 ReFS（2026 年下半年）
+* Sun, 13 Dec 2026 20:14:45 +0000
+* https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/
 ----
-* Show HN: Turning an old iPad into an always-on wall dashboard
-* Show HN：将旧iPad变成始终在线的墙面仪表板
-* Sat, 12 Dec 2026 06:23:05 +0000
-* https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html
+* Be sure to clean up your SPF records when moving hosts
+* 迁移主机时，请务必清理您的SPF记录
+* Mon, 14 Dec 2026 00:33:06 +0000
+* https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/
 ----
 
