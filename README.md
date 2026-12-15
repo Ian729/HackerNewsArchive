@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key
-* CVE-2026-146431：Dropbear SSH 时序泄漏漏洞可导致 Ecdsa 私钥被提取
-* Mon, 14 Dec 2026 00:31:21 +0000
-* https://nvd.nist.gov/vuln/detail/cve-2026-146431
+* GPT-6.3 Astra is a beast at video creation and 3D modeling
+* GPT-6.3 Astra 在视频创作和 3D 建模方面表现出色
+* Tue, 15 Dec 2026 00:41:50 +0000
+* https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
 ----
-* Why I Am Leaving Canonical
-* 我为什么离开Canonical
-* Sun, 13 Dec 2026 23:31:19 +0000
-* https://vurt.org/articles/leaving-canonical/
+* Open 486
+* 开放 486
+* Tue, 15 Dec 2026 07:16:05 +0000
+* https://open486.com/
 ----
-* Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
-* 搭载 Vulkan 1.4 的适用于 M4 Mac 的 Linux；M5 即将发布；Gravity Linux 发布
-* Sun, 13 Dec 2026 19:39:58 +0000
-* https://gravitylinux.org/blog/m4-release/
+* Skydive
+* 跳伞
+* Mon, 14 Dec 2026 19:02:44 +0000
+* https://openai.com/index/meet-skydive/
 ----
-* Ask HN: What are you working on? (December 2026)
-* 向HN提问：您正在做什么？（2026年12月）
-* Sun, 13 Dec 2026 19:58:37 +0000
-* https://news.ycombinator.com/item?id=50880426
+* DeepSeek-v4.1-Flash-1214
+* DeepSeek-v4.1-Flash-1214
+* Mon, 14 Dec 2026 12:40:17 +0000
+* https://api-docs.deepseek.com/zh-cn/updates/
 ----
-* Ancient DNA shows no sign of modern dog breeds until the Middle Ages
-* 古代DNA显示，直到中世纪才出现现代犬种的迹象
-* Fri, 11 Dec 2026 11:08:44 +0000
-* https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/
+* Qualcomm builds its next flagship phone chip like a laptop processor
+* 高通打造下一代旗舰手机芯片，性能媲美笔记本电脑处理器
+* Sun, 13 Dec 2026 04:18:08 +0000
+* https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html
 ----
-* Photographic VR at 30 FPS on a 90 MHz Pentium in 1994
-* 1994年，在90 MHz奔腾处理器上以30 FPS运行的摄影VR
-* Mon, 14 Dec 2026 00:45:48 +0000
-* https://colo.to/vtv.html
+* How to get P-384 certificates from Let's Encrypt
+* 如何从 Let's Encrypt 获取 P-384 证书
+* Fri, 11 Dec 2026 15:14:40 +0000
+* https://sslboard.com/blog/p384-certificates-lets-encrypt.md/
 ----
-* Native macOS on OnePlus Pad 2 Pro
-* OnePlus Pad 2 Pro 上的原生 macOS
-* Sun, 13 Dec 2026 21:00:41 +0000
-* https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md
+* Technical Review at Oxide
+* Oxide的技术评审
+* Mon, 14 Dec 2026 19:25:33 +0000
+* https://rfd.shared.oxide.computer/rfd/0801
 ----
-* At 17, Hannah Cairo Solved a Major Math Mystery
-* 17岁时，Hannah Cairo解决了数学界的一大谜题
-* Mon, 14 Dec 2026 01:18:15 +0000
-* https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/
+* Mecari – Japanese pronunciation and pitch accent predictor
+* Mecari – 日语发音和音高重音预测器
+* Sat, 12 Dec 2026 14:41:20 +0000
+* https://google.github.io/mecari/
 ----
-* The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth
-* SØPHIA Android应用程序可以通过WiFi和蓝牙识别便衣警察的车辆
-* Thu, 10 Dec 2026 15:54:36 +0000
-* https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
+* MacBooks can feel what you type: read keystrokes from the built-in motion sensor
+* MacBook 可以感知您的输入：通过内置的运动传感器读取击键。
+* Mon, 14 Dec 2026 20:43:21 +0000
+* https://github.com/ds-kimi/keytremor
 ----
-* Google Fi adds Verizon as a second 5G network
-* Google Fi新增威瑞森作为第二个5G网络
-* Sun, 13 Dec 2026 18:56:23 +0000
-* https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/
+* Kill Your Darlings: Your Network Edge Needs to Go
+* 壮士断腕：您的网络边缘必须舍弃
+* Tue, 15 Dec 2026 01:44:10 +0000
+* https://taggart-tech.com/edge/
 ----
-* MIT CADR Lisp Machine Emulator in the Browser
-* 浏览器中的 MIT CADR Lisp 机器模拟器
-* Mon, 14 Dec 2026 00:25:12 +0000
-* https://stass.github.io/webcadr/
+* Unauthorized access to the information system of France's Ministry of Finance
+* 未经授权访问法国财政部的信息系统
+* Mon, 14 Dec 2026 21:12:33 +0000
+* https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/
 ----
-* First steps on a new server
-* 在新服务器上的第一步
-* Sun, 13 Dec 2026 14:28:14 +0000
-* https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/
+* Gemini Agent
+* Gemini 代理人
+* Mon, 14 Dec 2026 17:12:31 +0000
+* https://gemini.google/overview/agent/
 ----
-* A guide through civil court for people who show up alone
-* 面向独自出庭人员的民事法庭指南
-* Sun, 13 Dec 2026 04:08:35 +0000
-* https://free.law/justice-initiatives/litigant-portal/
+* No home
+* 没有房源
+* Mon, 14 Dec 2026 18:15:13 +0000
+* https://ethanmarcotte.com/wrote/no-home/
 ----
-* AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors
-* AI 代理使用 303 台显示器的密钥破解了 HDMI 的 HDCP 2.x 加密
-* Sat, 12 Dec 2026 21:18:38 +0000
-* https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
+* I got hacked and now treat local security with more care
+* 我曾被黑客入侵，现在对本地安全更加谨慎
+* Mon, 14 Dec 2026 19:14:50 +0000
+* https://mrlokans.work/posts/towards-a-more-secure-local-environment/
 ----
-* I turned my hometown into a 144 km² open world by talking to an old Echo Dot
-* 我通过与一个旧的Echo Dot对话，将我的家乡变成了144平方公里的开放世界。
-* Sun, 13 Dec 2026 14:14:38 +0000
-* https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/
+* HashiCorp HCP Terraform is still down after the weekend
+* HashiCorp HCP Terraform在周末过后仍处于宕机状态
+* Mon, 14 Dec 2026 12:58:59 +0000
+* https://status.hashicorp.com
 ----
-* Ask HN: Best podcasts of 2026?
-* 问HN：2026年最佳播客？
-* Sun, 13 Dec 2026 13:22:22 +0000
-* https://news.ycombinator.com/item?id=50876124
+* Haiku Activity and Contract Report, November 2026
+* Haiku 活动和合同报告，2026 年 11 月
+* Tue, 15 Dec 2026 01:41:33 +0000
+* https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026
 ----
-* Bild AI (YC W25) Is a Founding Product Engineer
-* Bild AI (YC W25) 是一位创始产品工程师
-* Sun, 13 Dec 2026 21:00:31 +0000
-* https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036
+* Verification of the Alpöge–Anonymous–Claude Lean Proofs
+* Alpöge–Anonymous–Claude Lean证明的验证
+* Tue, 15 Dec 2026 00:05:28 +0000
+* https://math.mit.edu/~drew/alpoge-anon-claude/index.html
 ----
-* Blood: A memory-safe systems language
-* Blood：一种内存安全的系统语言
-* Mon, 14 Dec 2026 00:34:02 +0000
-* https://blood-lang.org/
+* I cut GTA Online loading times by 70% (2021)
+* 我将《GTA Online》的加载时间缩短了 70%（2021 年）
+* Mon, 14 Dec 2026 18:00:33 +0000
+* https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/
 ----
-* AI is writing the equivalent of the public internet every 15 days
-* 人工智能每15天就会撰写出相当于公共互联网的信息量
-* Sun, 13 Dec 2026 19:06:06 +0000
-* https://www.sid.ai/research/llm-output-vs-human-text
+* Programmable Flow Protection: Filtering custom UDP traffic with verified C
+* 可编程流量保护：使用经过验证的 C 过滤自定义 UDP 流量
+* Tue, 15 Dec 2026 04:34:04 +0000
+* https://blog.cloudflare.com/programmable-flow-protection-ga/
 ----
-* Rust Needs to Decentralize
-* Rust需要去中心化
-* Sun, 13 Dec 2026 15:46:35 +0000
-* https://jyn.dev/rust-needs-to-decentralize/
+* Go talks catalog: Explore Go conference talks
+* Go 演讲目录：浏览 Go 会议演讲
+* Sat, 12 Dec 2026 17:18:07 +0000
+* https://talks.antonz.org/
 ----
-* Deterministic BitTorrent Infohashes for Open-Weight Models
-* 用于开放权重模型的确定性 BitTorrent 信息哈希
-* Sun, 13 Dec 2026 14:26:20 +0000
-* https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md
+* Wait till AI turns its attention to papers in the humanities and social sciences
+* 等到人工智能将注意力转向人文和社会科学领域的论文时再说吧。
+* Mon, 14 Dec 2026 18:25:33 +0000
+* https://twitter.com/paulg/status/2132515722815316160
 ----
-* Consider the Lobster (2004) [pdf]
-* 《论龙虾》（2004）[pdf]
-* Sun, 13 Dec 2026 18:50:14 +0000
-* https://www.columbia.edu/~col8/lobsterarticle.pdf
+* US cybersecurity firm Kryptos Logic provided code which powered Predator spyware
+* 美国网络安全公司Kryptos Logic提供了为Predator间谍软件提供支持的代码
+* Mon, 14 Dec 2026 17:30:31 +0000
+* https://www.lighthousereports.com/investigation/hidden-exploits/
 ----
-* Ask HN: What are you optimistic about?
-* 问HN：您对什么持乐观态度？
-* Sun, 13 Dec 2026 04:16:47 +0000
-* https://news.ycombinator.com/item?id=50872798
+* LLM Memory Calculator
+* LLM 内存计算器
+* Mon, 14 Dec 2026 16:01:18 +0000
+* https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/
 ----
-* Serial Diners Official Rules
-* “常客”官方规则
-* Sat, 12 Dec 2026 19:38:39 +0000
-* https://probability.ca/diners/rules.html
+* Service Degradation on Microsoft 365
+* Microsoft 365 服务降级
+* Mon, 14 Dec 2026 15:21:29 +0000
+* https://status.cloud.microsoft/#2026-12-14
 ----
-* Young viewers are rapidly losing interest in AI-made content
-* 年轻观众对人工智能生成的内容的兴趣正在迅速下降
-* Mon, 14 Dec 2026 01:37:28 +0000
-* https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
+* Brazil's Nubank will provide an MCP server for AI agents
+* 巴西的Nubank将为AI代理提供MCP服务器
+* Tue, 15 Dec 2026 01:24:02 +0000
+* https://nu-mcp.nubank.com.br/?lang=en
 ----
-* Reprogramming Kernels for Rubin
-* 为Rubin重新编程内核
-* Fri, 11 Dec 2026 08:17:16 +0000
-* https://modal.com/blog/reprogramming-rubin
+* Permission received from Arm to keep running this site
+* 已获得 Arm 的许可，可继续运营本网站
+* Mon, 14 Dec 2026 18:28:49 +0000
+* https://arm.jonpalmisc.com/?date=20261214
 ----
-* Opus and Sonnet keep breaking written rules in skills
-* Opus 和 Sonnet 在技能方面不断打破成文规则
-* Sun, 13 Dec 2026 03:53:26 +0000
-* https://ajaychavda.com/blog/turn-off-superpowers-frontier-models
+* Simulating iOS and Android
+* 模拟 iOS 和 Android
+* Mon, 14 Dec 2026 18:45:56 +0000
+* https://peachsim.com/why
 ----
-* Engineered fabric cools skin by up to 12°C in extreme heat
-* 在酷热环境下，这款经过精心设计的面料可使皮肤降温多达12°C
-* Sun, 13 Dec 2026 11:30:43 +0000
-* https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat
+* NIH director says "Havana syndrome" research was manipulated, unethical
+* 美国国立卫生研究院院长表示，“哈瓦那综合征”研究存在操纵行为，不符合伦理
+* Mon, 14 Dec 2026 16:41:25 +0000
+* https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/
 ----
-* Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026
-* 获胜的校验和：Btrfs、Bcachefs、OpenZFS、XFS、NTFS 和 ReFS（2026 年下半年）
-* Sun, 13 Dec 2026 20:14:45 +0000
-* https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/
+* Why Scientists Can't Recreate the Sound of Stradivarius Violins
+* 为什么科学家无法再现斯特拉迪瓦里小提琴的声音
+* Tue, 15 Dec 2026 06:54:54 +0000
+* https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html
 ----
-* Be sure to clean up your SPF records when moving hosts
-* 迁移主机时，请务必清理您的SPF记录
-* Mon, 14 Dec 2026 00:33:06 +0000
-* https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/
+* Higher-order truths about chmess (2006)
+* 关于国际象棋的高阶真理（2006）
+* Sat, 12 Dec 2026 13:46:50 +0000
+* https://www.researchgate.net/publication/225950069_Higher-Order_Truths_About_Chmess
 ----
 
