@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
+* Long Live Anna's Archive
+* 安娜档案万岁
+* Fri, 18 Dec 2026 13:33:32 +0000
+* https://murugappan.com/long-live-annas-archive/
+----
+* GPT‑Live‑1.2 with full-duplex video
+* GPT‑Live‑1.2，支持全双工视频
+* Fri, 18 Dec 2026 16:04:39 +0000
+* https://openai.com/index/introducing-gpt-live-1-2/
+----
+* Contabo got pwned. How bad is it? They'd like to know too
+* Contabo被黑了。情况有多糟？他们也想知道
+* Fri, 18 Dec 2026 14:10:45 +0000
+* https://chalmovsky.com/posts/contabo
+----
+* Anthropic's Rattle Language
+* Anthropic 的 Rattle 语言
+* Fri, 18 Dec 2026 16:15:01 +0000
+* https://github.com/anthropics/rattle
+----
+* The Future of Libjpeg-Turbo
+* Libjpeg-Turbo 的未来
+* Fri, 18 Dec 2026 14:18:32 +0000
+* https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959
+----
+* Using Apple's foundation models in Wolfram Language sessions
+* 在 Wolfram 语言会话中使用 Apple 的基础模型
+* Fri, 18 Dec 2026 13:52:56 +0000
+* https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659
+----
+* Lies, Damned Lies, and AI Benchmarks
+* 谎言、该死的谎言和人工智能基准
+* Fri, 18 Dec 2026 08:44:07 +0000
+* https://hamel.dev/blog/posts/benchmarks/
+----
+* The Hacker News community in your city
+* 您所在城市的Hacker News社区
+* Fri, 18 Dec 2026 04:55:30 +0000
+* https://meet.hn
+----
+* NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card
+* NoModem – 5 美元的 ESP32-S3 实现 LTE：无调制解调器芯片，无 SIM 卡
+* Fri, 18 Dec 2026 05:40:48 +0000
+* https://github.com/jonathanmuller/NoModem
+----
+* IP address retention by ISPs approved in Germany
+* 德国批准互联网服务提供商保留 IP 地址
+* Fri, 18 Dec 2026 11:30:32 +0000
+* https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328
+----
+* Ask HN: Should HN have its own /meet page?
+* 问HN：HN是否应该有自己的/meet页面？
+* Fri, 18 Dec 2026 12:25:18 +0000
+* https://news.ycombinator.com/item?id=50950472
+----
+* Mistral 5 Nano and Flash
+* Mistral 5 Nano和Flash
+* Thu, 17 Dec 2026 18:33:57 +0000
+* https://mistral.ai/news/mistral-5/
+----
 * Bill C-22's passage is a generational mistake
 * C-22号法案的通过是一代人的错误
 * Thu, 17 Dec 2026 14:24:52 +0000
 * https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
 ----
-* OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM
-* OpenCode 弃用 Electron，改用原生 Rust：速度提升高达 100 倍，内存占用 40 MB
+* Trees Before Trees: A Natural History of Billions of Years of Plant Evolution
+* 树木之前的树木：数十亿年植物进化的自然史
+* Thu, 17 Dec 2026 21:25:56 +0000
+* https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/
+----
+* Glasskube (YC S24) Is Hiring a Founding GTM in Chicago
+* Glasskube（YC S24）正在芝加哥招聘创始GTM
+* Fri, 18 Dec 2026 12:01:11 +0000
+* https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm
+----
+* Surprise find of pristine galaxy promises insights into first star formation
+* 意外发现原始星系，有望揭示第一颗恒星的形成过程
+* Thu, 17 Dec 2026 14:52:32 +0000
+* https://www.mpia.de/news/science/2026-12-pristine-galaxy
+----
+* Open-source ~30 MB Go alternative to OpenAI Skydive
+* 开源的 ~30 MB Go 语言替代方案，可替代 OpenAI Skydive
+* Fri, 18 Dec 2026 05:30:04 +0000
+* https://github.com/web-casa/divemakeup
+----
+* Gmail "Send as" for third-party accounts is staying
+* Gmail 的第三方账户“发件人”功能将保留
+* Thu, 17 Dec 2026 06:42:36 +0000
+* https://support.google.com/mail/answer/17101213?hl=en
+----
+* Goodbye Electron: Native desktop and web on Rune
+* 告别 Electron：Rune 上的原生桌面和网页
 * Thu, 17 Dec 2026 15:01:06 +0000
 * https://opencode.ai/changelog/v2.6.0
 ----
-* Mistral 5 Flash and Nano
-* Mistral 5 Flash和Nano
-* Thu, 17 Dec 2026 16:05:10 +0000
-* https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7
+* Nvidia's Smooth Profit Margins Deserve More Scrutiny
+* 英伟达的平稳利润率值得更多关注
+* Fri, 18 Dec 2026 15:26:17 +0000
+* https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138
 ----
-* Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists
-* Spotify震惊地获悉有人在未经向艺术家付费的情况下分发音乐
-* Thu, 17 Dec 2026 15:52:14 +0000
-* https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists
+* My first hardware project in Shenzhen
+* 我在深圳的第一个硬件项目
+* Fri, 18 Dec 2026 03:26:32 +0000
+* https://livingmechanisms.com/blog/piaf-in-shenzhen/
 ----
-* CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
-* CVE-2026-128988：PHP shell 转义绕过旧版字符集 – 命令注入
-* Thu, 17 Dec 2026 14:22:02 +0000
-* https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp
+* The irony behind Anna's Archive shutdown
+* Anna's Archive 关闭背后的讽刺
+* Fri, 18 Dec 2026 12:27:33 +0000
+* https://carette.xyz/posts/money_vs_justice/
 ----
-* Ask HN: Google disabled my company's billing mail out of the blue
-* Hacker News 提问：Google 无缘无故禁用了我公司的账单邮箱
-* Thu, 17 Dec 2026 14:24:41 +0000
-* https://news.ycombinator.com/item?id=50936177
+* Keycloak authentication bypass/account takeover vulnerability
+* Keycloak 身份验证绕过/账户劫持漏洞
+* Thu, 17 Dec 2026 20:44:55 +0000
+* https://nvd.nist.gov/vuln/detail/cve-2026-127227
 ----
-* Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
-* 告诉HN：加拿大刚刚通过了破坏隐私的C-22法案，公司正在撤离
-* Wed, 16 Dec 2026 23:44:46 +0000
-* https://news.ycombinator.com/item?id=50927980
+* Unshredding the Epstein Files
+* 还原被粉碎的爱泼斯坦档案
+* Thu, 17 Dec 2026 04:44:07 +0000
+* https://thijs.net/posts/epstein-files-unshredded
 ----
-* The end of Anna's Archive
-* Anna's Archive 的终结
-* Wed, 16 Dec 2026 18:58:40 +0000
-* https://annas-archive.gl/
+* Magnolia, a free post-quantum CA operated in Europe
+* Magnolia，一家在欧洲运营的免费后量子CA
+* Thu, 17 Dec 2026 20:30:57 +0000
+* https://blog.magnolia-ca.eu/hello/
 ----
-* USB Lidar
-* USB 手柄
-* Thu, 17 Dec 2026 15:17:25 +0000
-* https://github.com/RemiFM/USB-LiDAR-VL53L9
+* Formally Verifying Signal's Security at the Machine-Code Level
+* 在机器码层面上正式验证 Signal 的安全性
+* Fri, 18 Dec 2026 02:53:49 +0000
+* https://arxiv.org/abs/2612.26424
 ----
-* WebKit Features for Safari 27.3
-* 适用于 Safari 27.3 的 WebKit 功能
-* Thu, 17 Dec 2026 16:40:27 +0000
-* https://webkit.org/blog/18661/webkit-features-for-safari-27-3/
+* 1Password autofill leaked name, email and partial card numbers
+* 1Password 自动填充功能泄露姓名、电子邮件和部分卡号
+* Thu, 17 Dec 2026 17:43:42 +0000
+* https://www.terra.security/blog/1leak-1password-autofill-leak
 ----
-* I Miss My Humans
-* 我想念我的主人
-* Thu, 17 Dec 2026 16:38:20 +0000
-* https://www.parand.com/i-miss-my-humans.html
+* Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999
+* Relic-Y2K 是一款新模型，其知识截止日期为 1999 年 12 月 31 日
+* Fri, 18 Dec 2026 04:32:10 +0000
+* https://www.gr.inc/releases/relic
 ----
-* Evolving a Coding Font for Astigmatism
-* 为散光设计一款编程字体
-* Wed, 16 Dec 2026 21:03:11 +0000
-* https://healeycodes.com/evolving-a-coding-font-for-astigmatism
-----
-* Opus5.5 safeguards trigger when asking about Huawei GPU and local models
-* 在询问华为 GPU 和本地模型时，Opus5.5 的防护措施会触发
-* Thu, 17 Dec 2026 09:18:12 +0000
-* https://news.ycombinator.com/item?id=50933107
-----
-* Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About
-* C-22号法案创造了渥太华自身威胁评估所警告的数据目标
-* Thu, 17 Dec 2026 14:45:10 +0000
-* https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/
+* Ask HN: Intentional Typos on HN?
+* 问HN：HN上的故意拼写错误？
+* Fri, 18 Dec 2026 16:31:04 +0000
+* https://news.ycombinator.com/item?id=50953555
 ----
 * Own Your Phone
-* 掌控您的手机
+* 拥有您的手机
 * Wed, 16 Dec 2026 19:58:25 +0000
 * https://www.ownyourphone.org/
-----
-* 2027 is prime year
-* 2027年是黄金年份
-* Sun, 13 Dec 2026 15:43:51 +0000
-* https://community.wolfram.com/t/2027-is-prime-year/28811
-----
-* Windscribe Is Leaving Canada
-* Windscribe 即将离开加拿大
-* Wed, 16 Dec 2026 22:05:48 +0000
-* https://windscribe.com/blog/windscribe-is-leaving-canada/
-----
-* PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)
-* PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37（发布说明和 GitHub 问题）
-* Thu, 17 Dec 2026 14:18:13 +0000
-* https://news.ycombinator.com/item?id=50936068
-----
-* Linux privilege escalation on every kernel from v4.20
-* 从v4.20开始，每个内核上的Linux权限提升
-* Thu, 17 Dec 2026 00:04:32 +0000
-* https://seclists.org/oss-sec/2026/q4/1214
-----
-* The campaign to push Northstar web browser into Linux distributions
-* 将 Northstar 网页浏览器推入 Linux 发行版的活动
-* Thu, 17 Dec 2026 14:06:34 +0000
-* https://lwn.net/Articles/1102738/
-----
-* New Mistral Model
-* 全新 Mistral 模型
-* Thu, 17 Dec 2026 15:30:01 +0000
-* https://twitter.com/MistralAI/status/2133584867233268201
-----
-* Typography of Neon Genesis Evangelion (2019)
-* 《新世纪福音战士》字体设计（2019）
-* Sat, 12 Dec 2026 15:31:38 +0000
-* https://fontsinuse.com/uses/28760/neon-genesis-evangelion
-----
-* Tapping Don't Allow did not stop an app from accessing camera in iOS
-* 轻点“不允许”并未阻止应用在 iOS 中访问摄像头
-* Wed, 16 Dec 2026 19:19:40 +0000
-* https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
-----
-* The case of the bug that caused network cards to catch fire
-* 导致网卡着火的漏洞案例
-* Thu, 17 Dec 2026 08:25:49 +0000
-* https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/
-----
-* FreeBSD 15.2
-* FreeBSD 15.2
-* Tue, 15 Dec 2026 04:20:48 +0000
-* https://www.freebsd.org/releases/15.2R/relnotes/
-----
-* Show HN: I'm 80 and built a wisdom playground with AI
-* Show HN：我80岁了，用人工智能打造了一个智慧游乐场
-* Wed, 16 Dec 2026 23:02:25 +0000
-* https://wisdomtable.ai/
-----
-* PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
-* PgBouncer 1.26.2 修复了 10 个 CVE，包括使用密码“MD5”登录
-* Thu, 17 Dec 2026 01:12:08 +0000
-* https://www.pgbouncer.org/changelog.html#pgbouncer-126x
-----
-* Redis confirms breach: 8.4 MB of backups from 26 customer databases taken
-* Redis 确认数据泄露：26 个客户数据库的 8.4 MB 备份被盗
-* Wed, 16 Dec 2026 18:45:47 +0000
-* https://redis.io/blog/security-incident-redis-development-systems-122026/
-----
-* Bach and the Musical Möbius Strip
-* 巴赫与音乐莫比乌斯带
-* Tue, 15 Dec 2026 07:01:50 +0000
-* https://plus.maths.org/topology-music-m-bius-strip
-----
-* AI undermines decades of research on effective problem solving
-* 人工智能破坏了数十年来在有效解决问题方面所做的研究
-* Wed, 16 Dec 2026 16:23:17 +0000
-* https://www.fast.ai/posts/2026-12-09-problem-finding/
 ----
 
