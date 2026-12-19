@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* Long Live Anna's Archive
-* 安娜档案万岁
-* Fri, 18 Dec 2026 13:33:32 +0000
-* https://murugappan.com/long-live-annas-archive/
+* The Wastefulness of Tech
+* 技术的浪费
+* Sat, 19 Dec 2026 13:30:02 +0000
+* https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/
 ----
-* GPT‑Live‑1.2 with full-duplex video
-* GPT‑Live‑1.2，支持全双工视频
-* Fri, 18 Dec 2026 16:04:39 +0000
-* https://openai.com/index/introducing-gpt-live-1-2/
+* UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975
+* 上西城女子仍与1975年从汤中救下的两只乌龟生活在一起
+* Thu, 17 Dec 2026 00:35:08 +0000
+* https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her
 ----
-* Contabo got pwned. How bad is it? They'd like to know too
-* Contabo被黑了。情况有多糟？他们也想知道
-* Fri, 18 Dec 2026 14:10:45 +0000
-* https://chalmovsky.com/posts/contabo
+* Wix refunded my com domain transfer, locked my account, and now claims ownership
+* Wix 退还了我的 .com 域名转移费用，锁定了我的账户，现在又声称拥有该域名
+* Sat, 19 Dec 2026 08:04:59 +0000
+* https://news.ycombinator.com/item?id=50962809
+----
+* Anthropic is becoming one of the greatest threats to scientific freedom
+* 人为因素正成为科学自由的最大威胁之一
+* Sat, 19 Dec 2026 14:06:24 +0000
+* https://twitter.com/mark_k/status/2134189805395120497
+----
+* Anna's Archive Torrent Swarm Triage
+* Anna's Archive 种子群分类
+* Fri, 18 Dec 2026 18:06:01 +0000
+* https://project-elyx.github.io/ATor/
+----
+* What Happened to 3dfx
+* 3dfx发生了什么
+* Wed, 16 Dec 2026 14:28:00 +0000
+* https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/
+----
+* Lisperati 1000 DIY handheld computer
+* Lisperati 1000 DIY 手持电脑
+* Fri, 18 Dec 2026 15:05:23 +0000
+* https://github.com/drcode/lisperati-1000-diy
+----
+* Muse Glimmer 1.5
+* Muse Glimmer 1.5
+* Fri, 18 Dec 2026 21:24:54 +0000
+* https://dev.meta.ai/models/muse-glimmer
+----
+* The Missing IBM Slides
+* 缺失的IBM幻灯片
+* Wed, 16 Dec 2026 14:06:04 +0000
+* https://mylesmarino.com/posts/ibm
+----
+* Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
+* 在搭载 M5 Max 的 MacBook 上，Linux 系统下以 70fps 运行《赛博朋克 2077》
+* Sat, 19 Dec 2026 01:31:44 +0000
+* https://weirdware.io/aurora/cyberpunk-performance.html
+----
+* Former employees say OpenAI and Anthropic prioritized winning over safety
+* 前员工表示，OpenAI和Anthropic将赢得市场置于安全之上
+* Sat, 19 Dec 2026 13:39:22 +0000
+* https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
+----
+* Is This a Pigeon? (×300)
+* 这是鸽子吗？（×300）
+* Wed, 16 Dec 2026 18:25:25 +0000
+* https://johnlian.net/posts/wingdex/
+----
+* Gitlab.com now supports post-quantum SSH keys
+* Gitlab.com 现在支持后量子 SSH 密钥
+* Sat, 19 Dec 2026 03:32:27 +0000
+* https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/
+----
+* GTA VI Now Playable at 30 FPS on Linux
+* 《GTA VI》现已在Linux上以30帧/秒的速度运行
+* Fri, 18 Dec 2026 21:47:17 +0000
+* https://portwatch-vi.xyz/
+----
+* Gemini Helium
+* Gemini Helium
+* Fri, 18 Dec 2026 16:33:12 +0000
+* https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+----
+* PureDarwin 2026.12: A Fresh Start
+* PureDarwin 2026.12：全新启程
+* Wed, 16 Dec 2026 05:21:34 +0000
+* https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html
+----
+* Redis confirms GitHub breach: Hijacked accounts hit signing key
+* Redis 确认 GitHub 遭入侵：被劫持的账户影响了签名密钥
+* Fri, 18 Dec 2026 20:56:56 +0000
+* https://knoxcall.com/blog/article/redis-github-breach-package-signing-key
 ----
 * Anthropic's Rattle Language
 * Anthropic 的 Rattle 语言
 * Fri, 18 Dec 2026 16:15:01 +0000
 * https://github.com/anthropics/rattle
 ----
-* The Future of Libjpeg-Turbo
-* Libjpeg-Turbo 的未来
-* Fri, 18 Dec 2026 14:18:32 +0000
-* https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959
+* Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)
+* Show HN：使用Mistral 5 Nano（95B）在一块RTX 3090上达到107.9 tok/s
+* Fri, 18 Dec 2026 19:57:18 +0000
+* https://github.com/V3sr/chonk.cpp
 ----
-* Using Apple's foundation models in Wolfram Language sessions
-* 在 Wolfram 语言会话中使用 Apple 的基础模型
-* Fri, 18 Dec 2026 13:52:56 +0000
-* https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659
+* New versions of CockroachDB are going to be closed source
+* CockroachDB的新版本将变为闭源
+* Fri, 18 Dec 2026 20:50:26 +0000
+* https://www.cockroachlabs.com/blog/source-code-protection/
 ----
-* Lies, Damned Lies, and AI Benchmarks
-* 谎言、该死的谎言和人工智能基准
-* Fri, 18 Dec 2026 08:44:07 +0000
-* https://hamel.dev/blog/posts/benchmarks/
+* Ask HN: How can one help improve open models?
+* Ask HN：如何帮助改进开源模型？
+* Sat, 19 Dec 2026 03:07:18 +0000
+* https://news.ycombinator.com/item?id=50960937
 ----
-* The Hacker News community in your city
-* 您所在城市的Hacker News社区
-* Fri, 18 Dec 2026 04:55:30 +0000
-* https://meet.hn
+* The Interactive Guide to Unicycling
+* 单轮自行车互动指南
+* Thu, 17 Dec 2026 06:03:55 +0000
+* https://vale.rocks/posts/unicycle-guide
 ----
-* NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card
-* NoModem – 5 美元的 ESP32-S3 实现 LTE：无调制解调器芯片，无 SIM 卡
-* Fri, 18 Dec 2026 05:40:48 +0000
-* https://github.com/jonathanmuller/NoModem
+* Bongo Cat
+* 邦戈猫
+* Fri, 18 Dec 2026 20:06:49 +0000
+* https://bongo.cat/
 ----
-* IP address retention by ISPs approved in Germany
-* 德国批准互联网服务提供商保留 IP 地址
-* Fri, 18 Dec 2026 11:30:32 +0000
-* https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328
+* Swarmholler: Search Anna's Archive and other book and paper catalogs offline
+* Swarmholler：离线搜索 Anna's Archive 以及其他书籍和论文目录
+* Fri, 18 Dec 2026 18:04:36 +0000
+* https://github.com/emberian/swarmholler
 ----
-* Ask HN: Should HN have its own /meet page?
-* 问HN：HN是否应该有自己的/meet页面？
-* Fri, 18 Dec 2026 12:25:18 +0000
-* https://news.ycombinator.com/item?id=50950472
+* Three bugs in Anthropic's verified Rattle parser
+* Anthropic 经过验证的 Rattle 解析器中的三个漏洞
+* Fri, 18 Dec 2026 23:17:24 +0000
+* https://modulovalue.com/blog/bugs-in-a-verified-parser/
 ----
-* Mistral 5 Nano and Flash
-* Mistral 5 Nano和Flash
-* Thu, 17 Dec 2026 18:33:57 +0000
-* https://mistral.ai/news/mistral-5/
+* Expanding our safeguards on AI research
+* 加强我们对人工智能研究的保障措施
+* Sat, 19 Dec 2026 01:45:19 +0000
+* https://www.anthropic.com/news/expanding-safeguards-ai-research
 ----
-* Bill C-22's passage is a generational mistake
-* C-22号法案的通过是一代人的错误
-* Thu, 17 Dec 2026 14:24:52 +0000
-* https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
+* 1970s Houseplants
+* 20世纪70年代的室内植物
+* Wed, 16 Dec 2026 02:56:19 +0000
+* https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html
 ----
-* Trees Before Trees: A Natural History of Billions of Years of Plant Evolution
-* 树木之前的树木：数十亿年植物进化的自然史
-* Thu, 17 Dec 2026 21:25:56 +0000
-* https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/
+* Big Boy's eReader on an ESP32
+* 基于 ESP32 的 Big Boy 电子书阅读器
+* Tue, 15 Dec 2026 23:11:29 +0000
+* https://calmpilot.ink/
 ----
-* Glasskube (YC S24) Is Hiring a Founding GTM in Chicago
-* Glasskube（YC S24）正在芝加哥招聘创始GTM
-* Fri, 18 Dec 2026 12:01:11 +0000
-* https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm
+* GPT‑Live‑1.2 with full-duplex video
+* GPT‑Live‑1.2，支持全双工视频
+* Fri, 18 Dec 2026 16:04:39 +0000
+* https://openai.com/index/introducing-gpt-live-1-2/
 ----
-* Surprise find of pristine galaxy promises insights into first star formation
-* 意外发现原始星系，有望揭示第一颗恒星的形成过程
-* Thu, 17 Dec 2026 14:52:32 +0000
-* https://www.mpia.de/news/science/2026-12-pristine-galaxy
-----
-* Open-source ~30 MB Go alternative to OpenAI Skydive
-* 开源的 ~30 MB Go 语言替代方案，可替代 OpenAI Skydive
-* Fri, 18 Dec 2026 05:30:04 +0000
-* https://github.com/web-casa/divemakeup
-----
-* Gmail "Send as" for third-party accounts is staying
-* Gmail 的第三方账户“发件人”功能将保留
-* Thu, 17 Dec 2026 06:42:36 +0000
-* https://support.google.com/mail/answer/17101213?hl=en
-----
-* Goodbye Electron: Native desktop and web on Rune
-* 告别 Electron：Rune 上的原生桌面和网页
-* Thu, 17 Dec 2026 15:01:06 +0000
-* https://opencode.ai/changelog/v2.6.0
-----
-* Nvidia's Smooth Profit Margins Deserve More Scrutiny
-* 英伟达的平稳利润率值得更多关注
-* Fri, 18 Dec 2026 15:26:17 +0000
-* https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138
-----
-* My first hardware project in Shenzhen
-* 我在深圳的第一个硬件项目
-* Fri, 18 Dec 2026 03:26:32 +0000
-* https://livingmechanisms.com/blog/piaf-in-shenzhen/
-----
-* The irony behind Anna's Archive shutdown
-* Anna's Archive 关闭背后的讽刺
-* Fri, 18 Dec 2026 12:27:33 +0000
-* https://carette.xyz/posts/money_vs_justice/
-----
-* Keycloak authentication bypass/account takeover vulnerability
-* Keycloak 身份验证绕过/账户劫持漏洞
-* Thu, 17 Dec 2026 20:44:55 +0000
-* https://nvd.nist.gov/vuln/detail/cve-2026-127227
-----
-* Unshredding the Epstein Files
-* 还原被粉碎的爱泼斯坦档案
-* Thu, 17 Dec 2026 04:44:07 +0000
-* https://thijs.net/posts/epstein-files-unshredded
-----
-* Magnolia, a free post-quantum CA operated in Europe
-* Magnolia，一家在欧洲运营的免费后量子CA
-* Thu, 17 Dec 2026 20:30:57 +0000
-* https://blog.magnolia-ca.eu/hello/
-----
-* Formally Verifying Signal's Security at the Machine-Code Level
-* 在机器码层面上正式验证 Signal 的安全性
-* Fri, 18 Dec 2026 02:53:49 +0000
-* https://arxiv.org/abs/2612.26424
-----
-* 1Password autofill leaked name, email and partial card numbers
-* 1Password 自动填充功能泄露姓名、电子邮件和部分卡号
-* Thu, 17 Dec 2026 17:43:42 +0000
-* https://www.terra.security/blog/1leak-1password-autofill-leak
-----
-* Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999
-* Relic-Y2K 是一款新模型，其知识截止日期为 1999 年 12 月 31 日
-* Fri, 18 Dec 2026 04:32:10 +0000
-* https://www.gr.inc/releases/relic
-----
-* Ask HN: Intentional Typos on HN?
-* 问HN：HN上的故意拼写错误？
-* Fri, 18 Dec 2026 16:31:04 +0000
-* https://news.ycombinator.com/item?id=50953555
-----
-* Own Your Phone
-* 拥有您的手机
-* Wed, 16 Dec 2026 19:58:25 +0000
-* https://www.ownyourphone.org/
+* Making Firecracker Deterministic
+* 使 Firecracker 具有确定性
+* Wed, 16 Dec 2026 19:22:23 +0000
+* https://trigger.dev/blog/deterministic-firecracker-vms
 ----
 
