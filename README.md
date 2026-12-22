@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* Opus 5.6 and Sonnet 5.6
-* Opus 5.6 和 Sonnet 5.6
-* Mon, 21 Dec 2026 19:36:02 +0000
-* https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+* Mistral Discovery: Frontier AI in the hands of scientists
+* Mistral Discovery：尖端人工智能由科学家掌控
+* Tue, 22 Dec 2026 15:58:09 +0000
+* https://mistral.ai/news/mistral-discovery/
 ----
-* There's currently no reason to use Fable 5.2 or Opus 5.5
-* 目前没有理由使用Fable 5.2或Opus 5.5
-* Mon, 21 Dec 2026 18:04:34 +0000
-* https://micjm.com/blog/fable-5-2-and-opus-5-5/
+* Claude Opus 5.6 requires data retention by default
+* Claude Opus 5.6 默认要求保留数据
+* Tue, 22 Dec 2026 17:21:32 +0000
+* https://claude.com/changelog/claude-opus-5-6-data-retention
 ----
-* Pi Roam
-* Pi Roam
-* Mon, 21 Dec 2026 17:05:56 +0000
-* https://pi.dev/roam
+* Endometriosis: A Cancer-Like Phenomenon
+* 子宫内膜异位症：一种类似癌症的现象
+* Tue, 22 Dec 2026 14:08:25 +0000
+* https://www.intechopen.com/chapters/1241764
 ----
-* Claude sabotaged latest Strata 0.2.35 release
-* Claude 破坏了最新的 Strata 0.2.35 版本
-* Mon, 21 Dec 2026 18:40:23 +0000
-* https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235
+* Claude won't finish an XSS audit on my own website without “Defense Access”
+* 如果没有“防御访问”权限，Claude 将无法在我的网站上完成 XSS 审计。
+* Tue, 22 Dec 2026 06:05:14 +0000
+* https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27
 ----
-* Google Antigravity on Android and iOS
-* Android 和 iOS 版 Google Antigravity
-* Mon, 21 Dec 2026 17:48:14 +0000
-* https://antigravity.google/blog/antigravity-mobile/
+* Bosch launches official heat pump APIs for local and remote access
+* 博世推出用于本地和远程访问的官方热泵API
+* Tue, 22 Dec 2026 11:36:06 +0000
+* https://developer.bosch-homecomfortgroup.com/
 ----
-* Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]
-* Claude Opus 5.6 和 Claude Sonnet 5.6 系统卡 [pdf]
-* Mon, 21 Dec 2026 19:20:53 +0000
-* https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf
+* Linux on Apple Silicon M1-M6
+* Apple Silicon M1-M6 上的 Linux
+* Tue, 22 Dec 2026 13:38:26 +0000
+* https://aurorasilicon.org/
 ----
-* 4k malicious agent skills on skills.sh deliver a Windows infostealer
-* skills.sh 上的 4k 恶意代理技能可提供 Windows 信息窃取器
-* Mon, 21 Dec 2026 15:50:02 +0000
-* https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+* Ruby 4.1 Is the Most Memory Efficient Version of Ruby
+* Ruby 4.1 是内存效率最高的 Ruby 版本
+* Sun, 20 Dec 2026 10:44:30 +0000
+* https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/
 ----
-* Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum
-* Nvidia和SpaceXSI加入前沿模型论坛 – 前沿模型论坛
-* Mon, 21 Dec 2026 19:10:16 +0000
-* https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/
+* W3C Security incident of 19–20 December 2026
+* 2026年12月19日至20日的W3C安全事件
+* Tue, 22 Dec 2026 16:23:26 +0000
+* https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/
 ----
-* Darktable 5.8.0
-* Darktable 5.8.0
-* Mon, 21 Dec 2026 14:25:54 +0000
-* https://www.darktable.org/2026/12/darktable-5.8.0-released/
+* DeepSeek prices may be causing Anthropic to influence government regulations
+* DeepSeek 的定价可能导致 Anthropic 影响政府监管
+* Tue, 22 Dec 2026 02:18:16 +0000
+* https://mutable.cc/blog/deepseek-is-crushing-anthropic/
 ----
-* The Anti-Singularity
-* 反奇点
-* Mon, 21 Dec 2026 14:56:45 +0000
-* https://www.math.columbia.edu/~woit/wordpress/?p=16057
+* OpenWrt 25.12.7 fixes critical vulnerability
+* OpenWrt 25.12.7 修复了严重漏洞
+* Tue, 22 Dec 2026 13:37:05 +0000
+* https://lwn.net/Articles/1115634/
 ----
-* GPT‑Ada helps physicists make progress on decades-old problems
-* GPT‑Ada帮助物理学家在数十年的难题上取得进展
-* Mon, 21 Dec 2026 13:56:21 +0000
-* https://openai.com/index/gpt-ada-physics/
+* Kimi K3.2 Flash
+* Kimi K3.2 闪存
+* Tue, 22 Dec 2026 02:10:43 +0000
+* https://www.kimi.ai/blog/kimi-k3-2-flash
 ----
-* Brain adapts to robotic 'Third Thumb' almost instantly, study finds
-* 研究发现，大脑几乎能即刻适应机器人“第三个拇指”
-* Mon, 21 Dec 2026 12:54:46 +0000
-* https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds
+* Ask HN: Where did you move to from Claude Code
+* Ask HN：您从Claude Code转到哪里了？
+* Tue, 22 Dec 2026 07:21:28 +0000
+* https://news.ycombinator.com/item?id=51002896
 ----
-* Ask HN: So, where is all the improvement?
-* 问HN：那么，所有改进在哪里？
-* Mon, 21 Dec 2026 17:27:26 +0000
-* https://news.ycombinator.com/item?id=50993690
+* Show HN: Native macOS Immich App
+* Show HN：原生 macOS Immich 应用
+* Tue, 22 Dec 2026 15:53:08 +0000
+* https://semblense.ricobeck.de
 ----
-* A Protein-Folding Expert Would Like a Word with Mathematicians
-* 一位蛋白质折叠专家希望与数学家交流
-* Mon, 21 Dec 2026 14:31:34 +0000
-* https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
+* Quantifier Elimination
+* 量化消除
+* Mon, 21 Dec 2026 14:58:50 +0000
+* https://www.strandmark.net/noquant.html
 ----
-* Lost John le Carré novella featuring George Smiley discovered in Oxford
-* 牛津发现约翰·勒·卡雷失传的中篇小说，主角为乔治·斯迈利
-* Mon, 21 Dec 2026 18:23:27 +0000
-* https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford
+* Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+* Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 允许它们为您服务
+* Tue, 22 Dec 2026 00:09:39 +0000
+* https://simonwillison.net/2026/Dec/21/claude-5-6/
 ----
-* Working on Servo and improving the web platform for everyone
-* 致力于开发 Servo 并为所有人改进网络平台
-* Mon, 21 Dec 2026 09:47:28 +0000
-* https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/
+* Simulated Violin
+* 模拟小提琴
+* Mon, 21 Dec 2026 10:33:00 +0000
+* https://www.virtu.is/p/simulated-violin
 ----
-* A shallow dive into formal verification
-* 浅析形式化验证
-* Sat, 19 Dec 2026 00:45:48 +0000
-* https://vitalik.eth.link/general/2026/05/18/fv.html
+* "I can't give you that tokenizer"
+* “我不能把那个令牌生成器给你”
+* Mon, 21 Dec 2026 23:34:20 +0000
+* https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
 ----
-* The Secret Pipe Saving Europe's Most Fairytale Lake
-* 拯救欧洲最童话般湖泊的秘密管道
-* Sat, 19 Dec 2026 06:11:28 +0000
-* https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake
+* Astra Refuses to Write Code
+* Astra 拒绝编写代码
+* Tue, 22 Dec 2026 09:46:26 +0000
+* https://news.ycombinator.com/item?id=51004152
 ----
-* Not a great way for paying back what you learned from others
-* 这不是将从他人那里学到的东西回馈给他们的好方法
-* Mon, 21 Dec 2026 09:32:34 +0000
-* https://twitter.com/arthurmensch/status/2134902728568774739
+* Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager
+* Daniel64/lspf：IBM 大型机 z/OS ISPF 对话管理器的 Linux 版本
+* Sat, 19 Dec 2026 23:25:53 +0000
+* https://github.com/daniel64/lspf
 ----
-* Formal Methods Theater
-* 形式化方法剧场
-* Fri, 18 Dec 2026 14:58:17 +0000
-* https://buttondown.com/hillelwayne/archive/formal-methods-theater/
+* A simple shot shows promise to reverse osteoarthritis within weeks
+* 一种简单的注射有望在几周内逆转骨关节炎
+* Tue, 22 Dec 2026 05:48:35 +0000
+* https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks
 ----
-* ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation
-* ActionMeshV2：用于长序列 4D 生成的自监督 3D 形状分解
-* Mon, 21 Dec 2026 12:01:44 +0000
-* https://actionmeshv2.rsabathier.com/
+* Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control
+* Show HN：阿波罗11号任务控制中心的声音与无尽的专注音乐相结合
+* Tue, 22 Dec 2026 14:07:34 +0000
+* https://apollo.rokas.dev/
 ----
-* OpenAI Voyager
-* OpenAI Voyager
-* Mon, 21 Dec 2026 13:58:01 +0000
-* https://openai.com/index/voyager/
+* Anthropic and Opus 5.6 safeguards block researching your own family tree
+* Anthropic 和 Opus 5.6 的安全措施会阻止您研究自己的家谱
+* Tue, 22 Dec 2026 02:25:42 +0000
+* https://news.ycombinator.com/item?id=51000903
 ----
-* I am not afraid for the future of mathematics
-* 我不担心数学的未来。
-* Mon, 21 Dec 2026 12:25:03 +0000
-* https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/
+* Ask HN: Any way we could have an additional, non-AI frontpage?
+* 问HN：我们有没有可能再有一个非AI的首页？
+* Tue, 22 Dec 2026 09:36:14 +0000
+* https://news.ycombinator.com/item?id=51004044
 ----
-* Meta Spies on Muse Conversations
-* Meta 监视 Muse 对话
-* Mon, 21 Dec 2026 12:23:01 +0000
-* https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html
+* A Language Model Built by Hand
+* 手工构建的语言模型
+* Tue, 22 Dec 2026 11:50:33 +0000
+* https://www.vals.ai/research/hand-built-language-model
 ----
-* Free the Firmware
-* 释放固件
-* Mon, 21 Dec 2026 07:45:21 +0000
-* https://freethefirmware.org/
+* The Sword Polisher Who Chooses Not to Finish
+* 选择不完成的磨刀人
+* Sat, 19 Dec 2026 20:58:31 +0000
+* https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish
 ----
-* Good Rag: Typography details and meticulous typesetting
-* 整齐的版面：字体排印细节和一丝不苟的排版
-* Sat, 19 Dec 2026 00:03:29 +0000
-* https://goodrag.design/
+* A Little Gift: Inboxctl
+* 小礼物：Inboxctl
+* Tue, 22 Dec 2026 10:27:33 +0000
+* https://xlii.space/eng/little-gift-inboxctl/
 ----
-* Show HN: Assert – A new way to review software
-* Show HN：Assert – 一种全新的软件审核方式
-* Fri, 18 Dec 2026 21:51:21 +0000
-* https://news.ycombinator.com/item?id=50957838
+* Show HN: Free EU stock prices API thanks to EU reg. MiFID II
+* Show HN：得益于欧盟MiFID II法规，提供免费的欧盟股票价格API
+* Mon, 21 Dec 2026 08:55:01 +0000
+* https://sparcero.com/apis/eu-uk-exchanges/
 ----
-* Show HN: Rumio Assets, the physics layer for SIM-ready objects
-* Show HN：Rumio Assets，支持SIM的对象物理层
-* Fri, 18 Dec 2026 21:41:34 +0000
-* https://tryrumio.com/assets
+* A map of almost 40k places in the US that have been renamed
+* 美国近4万个已更名地点的地图
+* Tue, 22 Dec 2026 02:39:45 +0000
+* https://www.beautifulpublicdata.com/places-renamed/
 ----
-* Japan's smartphone act at one year: app fees fall, 4% switched browser or search
-* 日本《智能手机法》实施一周年：应用费用下降，4%的用户更换了浏览器或搜索引擎
-* Mon, 21 Dec 2026 00:22:16 +0000
-* https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
+* Zotero 11
+* Zotero 11
+* Tue, 22 Dec 2026 07:32:58 +0000
+* https://www.zotero.org/blog/zotero-11/
 ----
-* I hope Anthropic don’t bring an end to our luck
-* 我希望Anthropic不会终结我们的好运
-* Mon, 21 Dec 2026 14:47:45 +0000
-* https://simmsreeve.com/blog/lucky/
+* I'm in Love with the Logo
+* 我爱上了这个标志
+* Mon, 21 Dec 2026 12:00:13 +0000
+* https://hitogata.neocities.org/Logo
 ----
 
