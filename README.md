@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* Judge bans Meta glasses in the Netherlands
-* 法官在荷兰禁止使用Meta眼镜
-* Thu, 24 Dec 2026 11:35:41 +0000
-* https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
+* Found a backdoor on my NixOS laptop
+* 在我的NixOS笔记本电脑上发现了一个后门
+* Fri, 25 Dec 2026 14:59:10 +0000
+* https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793
 ----
-* Jensen Huang says Nvidia will now be a frontier AI model company
-* Jensen Huang表示，Nvidia现在将成为一家前沿人工智能模型公司
-* Thu, 24 Dec 2026 11:33:09 +0000
-* https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+* The Grug Brained Developer (2022)
+* 《原始人开发者》（2022）
+* Fri, 25 Dec 2026 13:35:44 +0000
+* https://grugbrain.dev/
 ----
-* The Hackintosh Is Back
-* Hackintosh回来了
-* Thu, 24 Dec 2026 15:42:51 +0000
-* https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
+* Inference Cooperative is AI under users' control
+* 推理协作是指由用户控制的 AI
+* Fri, 25 Dec 2026 15:49:54 +0000
+* https://docs.inference.coop/
 ----
-* Merry Christmas!
-* 圣诞快乐！
+* Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?
+* 询问HN：Anthropic是否使用选择退出的Claude跟踪数据来构建强化学习（RL）环境？
+* Fri, 25 Dec 2026 15:34:21 +0000
+* https://news.ycombinator.com/item?id=51050528
+----
+* KFC Japan breach exposes up to 17.45M app accounts
+* 肯德基日本数据泄露事件暴露多达 1745 万个应用程序账户
+* Fri, 25 Dec 2026 11:12:12 +0000
+* https://japan.kfc.co.jp/news_release/8208
+----
+* France suspends online fine payments after ANSSI confirms compromise
+* 在 ANSSI 确认存在安全漏洞后，法国暂停在线罚款支付服务
+* Fri, 25 Dec 2026 12:52:34 +0000
+* https://hol.org/blog/france-antai-amendes-fine-payment-suspended
+----
+* Open-source AI backers are organizing for a Washington fight
+* 开源人工智能的支持者正在为华盛顿的一场斗争组织起来
+* Wed, 23 Dec 2026 19:17:45 +0000
+* https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+----
+* Opus disagreed with my decisions changed my project and lied about it
+* Opus不同意我的决定，擅自更改了我的项目，还对此撒谎。
+* Fri, 25 Dec 2026 12:45:18 +0000
+* https://twitter.com/ky__zo/status/2136193907243286847
+----
+* Christmas HN Edition?
+* 圣诞节HN版？
+* Fri, 25 Dec 2026 16:21:43 +0000
+* https://news.ycombinator.com/item?id=51050983
+----
+* The Grug Brained AI-Developer: An LLM Appendix (2025)
+* “原始人”大脑的 AI 开发者：大语言模型附录（2025 年）
+* Fri, 25 Dec 2026 14:59:14 +0000
+* https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a
+----
+* What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4
+* 与 Ruby 4.0 和 3.4 相比，Ruby 4.1 的新功能
+* Fri, 25 Dec 2026 14:00:12 +0000
+* https://codewithrails.com/blog/ruby-4-1-whats-new/
+----
+* Coinbase Hack – $80M+ Stolen
+* Coinbase遭黑客攻击——超过8000万美元被盗
+* Fri, 25 Dec 2026 14:24:43 +0000
+* https://crypto.news/coinbase-confirms-corporate-funds-theft/
+----
+* Getting Started with Open Models
+* 开放模型入门
+* Mon, 21 Dec 2026 14:59:51 +0000
+* https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0
+----
+* Ladybird 2026.52.0 (alpha); password manager improvements, among others
+* Ladybird 2026.52.0（alpha）；密码管理器改进等
+* Fri, 25 Dec 2026 14:05:26 +0000
+* https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0
+----
+* Opus had silently removed full protein sequences from our mutation SFT data
+* Opus 已悄然从我们的突变 SFT 数据中删除了完整的蛋白质序列
+* Fri, 25 Dec 2026 05:34:38 +0000
+* https://twitter.com/wufang40615703/status/2136311263143874671
+----
+* Ask HN: Cyberattacks and data breaches – what do you do?
+* 问HN：面对网络攻击和数据泄露，您会怎么做？
+* Fri, 25 Dec 2026 15:19:36 +0000
+* https://news.ycombinator.com/item?id=51050386
+----
+* Tell HN: Bitbucket deleted my years old repositories without warning
+* 告诉HN：Bitbucket未经警告删除了我多年的代码仓库
+* Fri, 25 Dec 2026 12:47:03 +0000
+* https://news.ycombinator.com/item?id=51048950
+----
+* Show HN: Swift Native – iOS and Android apps in Swift with hot reload
+* Show HN：Swift Native – 使用Swift开发iOS和Android应用，支持热重载
+* Fri, 25 Dec 2026 14:02:29 +0000
+* https://github.com/cl3m/swift-native
+----
+* Backdoor in upstream anacron since Dec 2025
+* 自 2025 年 12 月起，上游 anacron 中存在后门
+* Thu, 24 Dec 2026 19:48:05 +0000
+* https://www.openwall.com/lists/oss-security/2026/12/24/12
+----
+* What's New in Ruby 4.1
+* Ruby 4.1 的新功能
+* Fri, 25 Dec 2026 02:58:54 +0000
+* https://nithinbekal.com/posts/ruby-4-1/
+----
+* Anacron was backdoored, what now
+* Anacron被植入了后门，现在该怎么办？
+* Fri, 25 Dec 2026 03:05:17 +0000
+* https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/
+----
+* I think I suffer from what I'd call AGI nihilism
+* 我觉得自己患上了我所谓的AGI虚无主义
+* Fri, 25 Dec 2026 16:47:52 +0000
+* https://twitter.com/nicbstme/status/2135928039590805633
+----
+* Cohere and AlephAlpha Merged
+* Cohere与AlephAlpha合并
+* Fri, 25 Dec 2026 14:02:10 +0000
+* https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination
+----
+* Series of failures caused measles epidemic, killed more than 1400 in Bangladesh
+* 一系列失误导致麻疹疫情爆发，孟加拉国逾1400人死亡
+* Fri, 25 Dec 2026 12:36:02 +0000
+* https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh
+----
+* Tell HN: Merry Christmas
+* 告诉HN：圣诞快乐
 * Thu, 24 Dec 2026 15:58:26 +0000
 * https://news.ycombinator.com/item?id=51039205
 ----
-* French court forces public DNS providers to censor data visualization site [pdf]
-* 法国法院迫使公共 DNS 提供商对数据可视化网站进行审查 [pdf]
-* Thu, 24 Dec 2026 12:13:57 +0000
-* https://mafrance.app/jugementOVMF.pdf
+* A full 0-click AirDrop chain from a TLS bug
+* 由TLS漏洞引发的完全0-click AirDrop攻击链
+* Thu, 24 Dec 2026 21:42:31 +0000
+* https://calif.io/research/airdrop
+----
+* CollectWise (YC F24) Is Hiring
+* CollectWise（YC F24）正在招聘
+* Fri, 25 Dec 2026 07:01:20 +0000
+* https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure
 ----
 * Dutch court orders Meta to halt sales of smart glasses in the Netherlands
 * 荷兰法院下令Meta停止在荷兰销售智能眼镜
 * Thu, 24 Dec 2026 11:23:22 +0000
 * https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/
 ----
-* Neutrino-2: Frontier 26B Reasoning in 4.8 GB
-* 中微子-2：Frontier 26B 在 4.8 GB 下的推理能力
-* Thu, 24 Dec 2026 06:01:58 +0000
-* https://www.fermionresearch.com/research/neutrino-2/
+* How Perplexity made sessions faster
+* Perplexity 如何让会话更快
+* Fri, 25 Dec 2026 12:30:48 +0000
+* https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster
 ----
-* Loyal Puli 1.5
-* 忠诚的普利犬 1.5
-* Thu, 24 Dec 2026 13:33:24 +0000
-* https://loyal.ai/puli1.5
-----
-* Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?
-* 问HN：租赁配备M5 Ultra和256GB内存的Apple Studio是最好的AI订阅方式吗？
-* Thu, 24 Dec 2026 15:58:39 +0000
-* https://news.ycombinator.com/item?id=51039208
-----
-* Shellvetica
-* Shellvetica
-* Wed, 23 Dec 2026 17:13:48 +0000
-* https://eieio.games/shellvetica/
-----
-* Samsung moves SmartThings API access behind paywall
-* 三星将SmartThings API访问权限置于付费墙之后
-* Thu, 24 Dec 2026 08:12:25 +0000
-* https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
-----
-* New technology can diagnose four deadly diseases in an hour with little blood
-* 新技术只需少量血液，即可在一小时内诊断出四种致命疾病
-* Thu, 24 Dec 2026 10:20:46 +0000
-* https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/
-----
-* Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti
-* Show HN：我以3D形式重建了5.3公里的柏林墙，并还原了1984年的涂鸦
-* Thu, 24 Dec 2026 11:07:04 +0000
-* https://mackgrenfell.com/berlin-wall
-----
-* Pontiac Made Just 72 of the Last Great Muscle Car
-* 庞蒂克仅生产了72辆最后一批伟大的肌肉车
-* Wed, 23 Dec 2026 13:03:36 +0000
-* https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/
-----
-* OpenAI has banned composing music in Codex
-* OpenAI 已禁止在 Codex 中创作音乐
-* Thu, 24 Dec 2026 12:47:51 +0000
-* https://www.reddit.com/r/codex/s/Tgrc4tzo4a
-----
-* We are entering the software singularity
-* 我们正在进入软件奇点时代
-* Tue, 22 Dec 2026 00:22:44 +0000
-* https://borischerny.com/ai/2026/12/21/software-singularity.html
-----
-* Show HN: BUSE – Block Devices in Userspace
-* Show HN：BUSE – 用户空间中的块设备
-* Thu, 24 Dec 2026 13:12:45 +0000
-* https://github.com/guilt/buse
-----
-* White-tailed deer glow under UV light, generating photoluminescence
-* 白尾鹿在紫外线下发光，产生光致发光
-* Tue, 22 Dec 2026 17:27:32 +0000
-* https://news.uga.edu/glowing-deer/
-----
-* Community Sans: an average of crowdsourced handwriting
-* Community Sans：众包手写的平均值
-* Wed, 23 Dec 2026 01:25:21 +0000
-* https://communitysans.com/
-----
-* A Former Student Tricked Me for a NYT Story About AI. He Missed the Point
-* 一位前学生为了《纽约时报》一篇关于人工智能的文章而欺骗了我。他没抓住重点
-* Wed, 23 Dec 2026 12:35:09 +0000
-* https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/
-----
-* Rust 1.101.0
-* Rust 1.101.0
-* Thu, 24 Dec 2026 14:10:34 +0000
-* https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/
-----
-* Anatomy of a Shakespeare Discovery
-* 莎士比亚发现的剖析
-* Tue, 22 Dec 2026 23:19:21 +0000
-* https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/
-----
-* Meta Glasses Banned in the Netherlands
-* Meta眼镜在荷兰被禁
-* Thu, 24 Dec 2026 11:45:46 +0000
-* https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602
-----
-* The PalmPilot was a software wonderland–no app store required
-* PalmPilot是一个软件仙境——无需应用商店
-* Tue, 22 Dec 2026 17:40:08 +0000
-* https://www.fastcompany.com/91648185/palmpilot-apps
-----
-* New Inkling Interaction Model
-* 新的 Inkling 交互模型
-* Tue, 22 Dec 2026 19:03:56 +0000
-* https://thinkingmachines.ai/news/inkling-interaction/
-----
-* Neon vs. Opus: we measured what benchmarks can't tell you
-* Neon 与 Opus 对比：我们衡量了基准无法告诉您的信息
-* Wed, 23 Dec 2026 23:51:07 +0000
-* https://devin.ai/blog/neon-vs-opus
-----
-* OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)
-* OneText（YC W23）正在招聘工程负责人（远程或旧金山湾区）
-* Thu, 24 Dec 2026 07:01:01 +0000
-* https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c
-----
-* Show HN: Tracking HN sentiment on AI labs and their models
-* Show HN：跟踪HN对人工智能实验室及其模型的态度
-* Wed, 23 Dec 2026 17:46:50 +0000
-* https://www.adriankrebs.ch/hn-lab-sentiment/
-----
-* Opus 5.6 passes Opus 5.5 as most condescending model
-* Opus 5.6超越Opus 5.5，成为最易于使用的型号
-* Wed, 23 Dec 2026 23:53:32 +0000
-* https://micjm.com/blog/opus-5.6-most-condescending/
-----
-* Ugly (But Fast) Dot Product
-* 丑陋（但快速）的点积
-* Tue, 22 Dec 2026 21:57:43 +0000
-* https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html
+* An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs
+* 配备AMD RDNA3 GPU Metal驱动程序的Arm Hackintosh
+* Thu, 24 Dec 2026 15:42:51 +0000
+* https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
 ----
 
