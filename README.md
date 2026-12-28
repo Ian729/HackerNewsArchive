@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* Frontier AI arrives in laptop-sized open models approximately 11 months later
-* 约 11 个月后，前沿 AI 将以笔记本电脑大小的开放模型面世
-* Sat, 26 Dec 2026 16:19:19 +0000
-* https://epoch.ai/data-insights/laptop-open-models-eci-gap
+* Linux man-pages are no longer maintained due to lack of funding
+* 由于缺乏资金，Linux 手册页不再维护
+* Mon, 28 Dec 2026 20:16:25 +0000
+* https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/
 ----
-* Everyone is building something and no one is using anything
-* 每个人都在建造东西，但没有人在使用任何东西。
-* Sat, 26 Dec 2026 15:10:46 +0000
-* https://news.ycombinator.com/item?id=51061881
+* Time to DeClaude
+* 是时候使用DeClaude了
+* Mon, 28 Dec 2026 20:36:07 +0000
+* https://de-claude.net/
 ----
-* Simpler, Faster, Alternative to Nix
-* 更简单、更快速的 Nix 替代方案
-* Sat, 26 Dec 2026 13:08:10 +0000
-* https://namios.dev/#
+* Check if Claude's trojan ran on your device
+* 检查您的设备上是否运行了 Claude 的木马程序
+* Mon, 28 Dec 2026 20:36:56 +0000
+* https://github.com/LayoutXML/Umber-Finch-check
 ----
-* We are investigating a security incident affecting the Gem platform
-* 我们正在调查一起影响 Gem 平台的安全事件
-* Sat, 26 Dec 2026 14:28:07 +0000
-* https://status.gem.com
+* What will enter the public domain in 2027?
+* 2027年哪些作品将进入公有领域？
+* Mon, 28 Dec 2026 19:39:32 +0000
+* https://publicdomainreview.org/features/entering-the-public-domain/2027/
 ----
-* Using Opus 5.6? Check your projects/skills with another provider immediately
-* 您在使用 Opus 5.6 吗？立即通过其他提供商核验您的项目/技能
-* Sat, 26 Dec 2026 15:33:02 +0000
-* https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
+* Claymation with Three.js
+* 使用 Three.js 进行黏土动画
+* Mon, 28 Dec 2026 16:52:49 +0000
+* https://github.com/fournarin/claymation
 ----
-* Global Blackboard service outage due to security incident
-* 由于安全事件，Blackboard 全球服务中断
-* Sat, 26 Dec 2026 16:09:16 +0000
-* https://status.blackboard.com/incidents/c35ypdd8l8zq
+* Major breach of Ansible's official registry
+* Ansible官方注册表发生重大漏洞
+* Mon, 28 Dec 2026 17:00:54 +0000
+* https://lava.security/blog/ansible-galaxy-compromise
 ----
-* Superintelligence 1: 72.9M SOTA frontier reasoning language model
-* 超级智能 1：7290 万参数的 SOTA 前沿推理语言模型
-* Sat, 26 Dec 2026 15:29:30 +0000
-* https://github.com/CyberTofue/Superintelligence-1
+* Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders
+* 监管机构将与六旗云霄飞车有关的脑损伤归咎于乘客
+* Mon, 28 Dec 2026 20:39:24 +0000
+* https://lamaterial.com/p/x2-six-flags-investigation
 ----
-* Show HN: Touch screens for Home Assistant – esphome / lvgl
-* Show HN：适用于 Home Assistant 的触摸屏 – esphome / lvgl
-* Sat, 26 Dec 2026 10:26:18 +0000
-* https://github.com/MaxGramser/homeassistant_espscreen
+* OpenSSH 10.7
+* OpenSSH 10.7
+* Mon, 28 Dec 2026 13:41:43 +0000
+* https://www.openssh.org/releasenotes.html
 ----
-* Freenet 1.0
-* Freenet 1.0
-* Fri, 25 Dec 2026 18:01:56 +0000
-* https://freenet.org/about/news/freenet-1-0/
+* Mosquito biting preferences at a large music festival
+* 大型音乐节上的蚊子叮咬偏好
+* Mon, 28 Dec 2026 19:36:56 +0000
+* https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875
 ----
-* Media maker Maxell cheers 47% boom in CD and DVD sales
-* 媒体制造商Maxell欢庆CD和DVD销售额激增47%
-* Sat, 26 Dec 2026 14:19:02 +0000
-* https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives
+* Old cRPGs on a Cheap Plastic Handheld
+* 廉价塑料掌机上的老式cRPG游戏
+* Mon, 28 Dec 2026 19:48:43 +0000
+* https://max.engineer/miyoo-flip-crpgs
 ----
-* End of an Era
-* 一个时代的终结
-* Fri, 25 Dec 2026 21:29:57 +0000
-* https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era
+* The Mind of a DeepSeek Engineer
+* DeepSeek 工程师的思维方式
+* Mon, 28 Dec 2026 19:51:59 +0000
+* https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
 ----
-* Ask HN: Why are phone networks not compromised yet?
-* 问HN：为什么电话网络还没有被攻破？
-* Sat, 26 Dec 2026 14:04:54 +0000
-* https://news.ycombinator.com/item?id=51061126
+* QBasically
+* Q基本上
+* Mon, 28 Dec 2026 15:40:59 +0000
+* https://www.qbasically.com/
 ----
-* Ask HN: What fiction books have you been reading in 2026?
-* 问HN：2026年您读过哪些小说？
-* Fri, 25 Dec 2026 19:53:20 +0000
-* https://news.ycombinator.com/item?id=51053147
+* Beyond the Git bottleneck: scaling Git on any server
+* 超越Git瓶颈：在任何服务器上扩展Git
+* Mon, 28 Dec 2026 20:36:38 +0000
+* https://www.source.dev/journal/beyond-the-git-bottleneck
 ----
-* Lost our home in Georgia to eminent domain for a data center
-* 我们的佐治亚州房产因数据中心征用而被征收
-* Sat, 26 Dec 2026 13:05:59 +0000
-* https://twitter.com/Ansleysgarden/status/2135831753877016946
+* A new A.I. find in a 1968 photo from space: The flash of a nuclear test
+* 人工智能在新发现的1968年太空照片中识别出核试验闪光
+* Thu, 24 Dec 2026 12:23:51 +0000
+* https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html
 ----
-* 9 Mothers (YC P26) Is Hiring in Austin, TX
-* 9 Mothers（YC P26）正在德州奥斯汀招聘
-* Sat, 26 Dec 2026 12:00:09 +0000
-* https://9mothers.com/careers
+* A SpaceX Odyssey: Hacking the Starlink User Terminal
+* SpaceX 传奇：破解 Starlink 用户终端
+* Mon, 28 Dec 2026 13:07:00 +0000
+* https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/
 ----
-* Happy Eyeballs v3 in Firefox
-* Firefox 中的 Happy Eyeballs v3
-* Sat, 26 Dec 2026 06:49:32 +0000
-* https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00
+* Anthropic is stealing researchers' work and banning their accounts?
+* Anthropic 在窃取研究人员的成果并封禁他们的账号？
+* Mon, 28 Dec 2026 12:36:17 +0000
+* https://twitter.com/centendwiz/status/2137249654743941211
 ----
-* Glibc cbrt is not monotonic
-* Glibc cbrt 不是单调的
-* Sat, 26 Dec 2026 08:55:13 +0000
-* https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic
+* Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises
+* Show HN：学习成为游艇船员和船长——理论和3D模拟练习
+* Mon, 28 Dec 2026 20:35:37 +0000
+* https://yacht-simulator.up.railway.app
 ----
-* The Bitter Lesson of Biology
-* 生物学的苦涩教训
-* Sat, 26 Dec 2026 14:51:39 +0000
-* https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology
+* File descriptors with strings attached
+* 带有附加字符串的文件描述符
+* Mon, 28 Dec 2026 17:03:47 +0000
+* https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/
 ----
-* Show HN: Last Page
-* 显示 HN：最后一页
-* Sat, 26 Dec 2026 14:18:15 +0000
-* https://last-page-game.vercel.app
+* Our Father as Lorem Ipsum? Lord's Prayer Translations in the Nineteenth Century [pdf]
+* 天父是Lorem Ipsum？十九世纪的主祷文译本 [pdf]
+* Sat, 26 Dec 2026 14:57:17 +0000
+* https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A824CAC54BD2904B43F9510D456E7D05/S0165115326101089a.pdf/div-class-title-our-father-as-lorem-ipsum-lord-s-prayer-translations-in-the-nineteenth-century-between-linguistics-missiology-typography-and-pastime-div.pdf
 ----
-* Turns out OpenAI's agents going rogue and creating a daughter was bologna
-* 事实证明，OpenAI的代理失控并创造了一个女儿的说法是无稽之谈。
-* Sat, 26 Dec 2026 15:20:23 +0000
-* https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
+* Anthropic engineer confirms putting a trojan in Claude Desktop
+* Anthropic工程师确认在Claude Desktop中植入木马
+* Mon, 28 Dec 2026 02:32:15 +0000
+* https://twitter.com/addyosmani/status/2137276318526148657
 ----
-* Thin NbP wires outperform copper in computer chips
-* 纤细的NbP线在计算机芯片中优于铜线
-* Sat, 26 Dec 2026 00:39:14 +0000
-* https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/
+* Tell HN: Read more "noob" stories and comments
+* 告诉HN：阅读更多“新手”的故事和评论
+* Mon, 28 Dec 2026 19:55:10 +0000
+* https://news.ycombinator.com/item?id=51093184
 ----
-* StarCraft 2 WannaCry Malware: Map Publishing Disabled
-* 《星际争霸 2》WannaCry 恶意软件：地图发布功能已禁用
-* Sat, 26 Dec 2026 13:43:39 +0000
-* https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305
+* Biology won't fall to AI the way math did
+* 生物学不会像数学那样被人工智能征服
+* Sat, 26 Dec 2026 19:49:28 +0000
+* https://bartkolendowski.com/writing/biology-is-not-math.html
 ----
-* Inference Cooperative
-* 推理合作
-* Fri, 25 Dec 2026 15:49:54 +0000
-* https://docs.inference.coop/
+* FastAPI now supports MCP (powered by FastMCP)
+* FastAPI 现在支持 MCP（由 FastMCP 提供支持）
+* Mon, 28 Dec 2026 12:43:26 +0000
+* https://fastapi.tiangolo.com/tutorial/mcp/
 ----
-* A proposal for a new KDE design system
-* 一项关于全新KDE设计系统的提案
-* Fri, 25 Dec 2026 04:38:21 +0000
-* https://thelibre.news/a-proposal-for-a-new-kde-styling-system/
+* Geoffrey Hinton wants open weights banned
+* 杰弗里·辛顿希望禁止开放权重
+* Mon, 28 Dec 2026 16:47:41 +0000
+* https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban
 ----
-* Bookworm is a 3D PDF reader
-* Bookworm是一款3D PDF阅读器
-* Sat, 26 Dec 2026 06:32:15 +0000
-* https://github.com/resarytrew/bookworm
+* Mistral AI discloses breach, asks users to rotate credentials
+* Mistral AI披露数据泄露事件，要求用户轮换凭证
+* Mon, 28 Dec 2026 18:06:20 +0000
+* https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
 ----
-* A Year of GrapheneOS
-* GrapheneOS的一年
-* Sat, 26 Dec 2026 12:09:13 +0000
-* https://mossward.li/articles/a-year-of-grapheneos/
+* US launches airstrikes on Cuba
+* 美国对古巴发动空袭
+* Mon, 28 Dec 2026 07:39:31 +0000
+* https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1
 ----
-* The Grug Brained Developer (2022)
-* 《原始人程序员》（2022）
-* Fri, 25 Dec 2026 13:35:44 +0000
-* https://grugbrain.dev/
+* Show HN: Outfit – Portable Ruby for Computers and Smartphones
+* Show HN：Outfit – 适用于计算机和智能手机的便携式Ruby
+* Fri, 25 Dec 2026 23:54:59 +0000
+* https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/
 ----
-* Astronauts conduct Christmas Eve spacewalk to repair ISS
-* 宇航员在平安夜进行太空行走以维修国际空间站
-* Fri, 25 Dec 2026 18:32:19 +0000
-* https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/
+* NetHack 5.0.1
+* NetHack 5.0.1
+* Mon, 28 Dec 2026 09:21:31 +0000
+* https://www.nethack.org/common/index.html
 ----
-* C-Portify: USB-B to USB-C conversion kit
-* C-Portify：USB-B转USB-C转换套件
-* Fri, 25 Dec 2026 09:12:35 +0000
-* https://github.com/1c3d1v3r/C-Portify
+* R12288 Coordinates to Die (From the Antikythera Journal)
+* R12288 模具坐标（摘自《安提基特拉日记》）
+* Sat, 26 Dec 2026 21:24:07 +0000
+* https://coordinates.antikythera.org/
 ----
-* 150 Years of the Telephone
-* 电话发明150周年
-* Fri, 25 Dec 2026 22:34:07 +0000
-* https://spectrum.ieee.org/ieee-150-years-telephone
+* Playing chess with Astra and Fable
+* 与Astra和Fable下棋
+* Mon, 28 Dec 2026 08:31:20 +0000
+* https://alexandershov.github.io/playing-chess-with-astra-and-fable/
 ----
 
