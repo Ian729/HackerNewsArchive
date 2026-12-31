@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* Ladybird is now available for Windows
-* Ladybird现已支持Windows
-* Wed, 30 Dec 2026 16:50:14 +0000
-* https://ladybird.org/posts/windows-alpha/
+* ChatGPT Desktop uploads local code with training and analytics off
+* ChatGPT桌面版在关闭训练和分析功能的情况下上传本地代码
+* Thu, 31 Dec 2026 15:01:25 +0000
+* https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
 ----
-* How LLMs work, an intuitive and visual guide
-* LLM 的工作原理：直观且可视化的指南
-* Wed, 30 Dec 2026 16:38:29 +0000
-* https://www.jonathanlhuang.com/llms/
+* Most frontier labs are tracking you, and you cannot stop them
+* 大多数前沿实验室都在跟踪您，您无法阻止他们
+* Thu, 31 Dec 2026 17:22:05 +0000
+* https://awfulaitools.com/blog
 ----
-* Embracing USB-C
-* 拥抱 USB-C
-* Wed, 30 Dec 2026 17:21:28 +0000
-* https://chuck.is/usb-c/
+* Google Glasses
+* Google 眼镜
+* Thu, 31 Dec 2026 17:52:21 +0000
+* https://glasses.google/
 ----
-* Ask HN: Is requiring Full Disk Access for a coding test normal now?
-* 问HN：现在要求全盘访问权限来进行编程测试是否正常？
-* Mon, 28 Dec 2026 16:44:20 +0000
-* https://news.ycombinator.com/item?id=51090202
+* Claude Sift Beacon Evidence
+* Claude Sift 信标证据
+* Thu, 31 Dec 2026 08:50:46 +0000
+* https://github.com/DavidBellamy/claude-sift-beacon-evidence
 ----
-* Show HN: Websites that closed for the holidays for security reasons
-* Show HN：出于安全原因在节假日期间关闭的网站
-* Wed, 30 Dec 2026 10:37:45 +0000
-* https://www.adriankrebs.ch/blog/holiday-shutdowns/
+* Nimony 6.0.0 – The final evolution of Nim
+* Nimony 6.0.0 – Nim 的终极进化版
+* Thu, 31 Dec 2026 16:39:45 +0000
+* https://nimony.org/version_6_0_0.html
 ----
-* Shrooms.md – recreational drugs for your agent
-* Shrooms.md – 供您的特工使用的娱乐性药物
-* Wed, 30 Dec 2026 16:34:35 +0000
-* https://github.com/xraymemory/shrooms.md
+* Niri 26.12 Released
+* Niri 26.12 已发布
+* Thu, 31 Dec 2026 14:58:42 +0000
+* https://lwn.net/Articles/1117144/
 ----
-* Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]
-* 终端在线指纹识别：谎言、该死的谎言和Term=Xterm-256color [视频]
-* Wed, 30 Dec 2026 13:37:33 +0000
-* https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color
+* "Good Enough" Local Inference on Mac
+* Mac 上的“足够好”本地推理
+* Thu, 31 Dec 2026 14:04:36 +0000
+* https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/
 ----
-* 'I'd like to speak to a human.' In California, that will soon be a right
-* “我想和真人通话。”在加利福尼亚州，这很快将成为一项权利。
-* Wed, 30 Dec 2026 14:15:09 +0000
-* https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/
+* Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record
+* 研究人员使用iPhone摄像头和人工智能技术重建了黑胶唱片的声音
+* Tue, 29 Dec 2026 13:33:18 +0000
+* https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/
 ----
-* A 26-year-old glibc bug that gives you root without a password
-* 一个存在了26年的glibc漏洞，让您无需密码即可获得root权限
-* Tue, 29 Dec 2026 20:01:30 +0000
-* https://wakefield.co/research/glibc-local-privilege-escalation
+* Performance Prompts
+* 绩效提示
+* Thu, 31 Dec 2026 12:15:39 +0000
+* https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
 ----
-* Who Gets the Moon's Radio Spectrum?
-* 谁将获得月球的无线电频谱？
-* Wed, 30 Dec 2026 15:06:49 +0000
-* https://spectrum.ieee.org/moon-radio-spectrum
+* Tell HN: Happy New Year
+* 告诉HN：新年快乐
+* Thu, 31 Dec 2026 10:11:24 +0000
+* https://news.ycombinator.com/item?id=51130763
 ----
-* Software Isn't Having a Comeback. Cybersecurity Is
-* 软件不会卷土重来。网络安全才是。
-* Wed, 30 Dec 2026 17:47:11 +0000
-* https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/
+* US enacts first law banning prediction market contracts tied to war, terrorism
+* 美国颁布首部法律，禁止与战争、恐怖主义挂钩的预测市场合约
+* Thu, 31 Dec 2026 14:48:13 +0000
+* https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html
 ----
-* A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank
-* 《泰坦尼克号》沉没当晚，《纽约时报》新闻编辑室的罕见影像
-* Sun, 27 Dec 2026 20:21:44 +0000
-* https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html
+* 9,502 programming languages in one self-reproducing loop
+* 在一个自我复制循环中包含 9502 种编程语言
+* Thu, 31 Dec 2026 13:55:13 +0000
+* https://ghuntley.com/quine/
 ----
-* SectorC: A C Compiler that fits in the 512 byte boot sector
-* SectorC：一款适合 512 字节引导扇区的 C 编译器
-* Tue, 29 Dec 2026 14:48:19 +0000
-* https://github.com/xorvoid/sectorc
+* Chromium, The open-source web browser Google Chrome is built from, is in F-Droid
+* Chromium 是开源的网页浏览器，Google Chrome 就是基于它构建的，它在 F-Droid 中有提供。
+* Thu, 31 Dec 2026 07:49:12 +0000
+* https://f-droid.org/packages/org.chromium.chrome.fdroid/
 ----
-* Debunking the cats vs. snakes response time myth
-* 揭穿猫与蛇反应时间的神话
-* Wed, 30 Dec 2026 14:28:52 +0000
-* https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/
+* Show HN: Raxis – I rebuilt PyTorch's core to understand how it works
+* Show HN：Raxis——我重构了PyTorch的核心，以了解其工作原理
+* Wed, 30 Dec 2026 14:05:21 +0000
+* https://github.com/pgmesa/raxis
 ----
-* 'Artificial' Is the True, Terrifying Sequel to 'The Social Network'
-* 《人工智能》是《社交网络》的真正续集，令人不寒而栗
-* Wed, 30 Dec 2026 17:35:24 +0000
-* https://www.gq.com/story/artificial-movie-the-social-network
+* Goodbye EC-256
+* 再见，EC-256
+* Thu, 31 Dec 2026 12:59:39 +0000
+* https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256
 ----
-* Ask HN: Best short but information dense books?
-* 问HN：有哪些篇幅短但信息量大的好书？
-* Tue, 29 Dec 2026 20:50:58 +0000
-* https://news.ycombinator.com/item?id=51109767
+* Nice Plaintext Formats
+* 漂亮的纯文本格式
+* Tue, 29 Dec 2026 15:18:35 +0000
+* https://aartaka.me/plaintext-formats.html
 ----
-* Spooky False Sharing at a Distance
-* 远距离的诡异虚假共享
-* Sun, 27 Dec 2026 18:05:04 +0000
-* https://orlp.net/blog/spooky-false-sharing/
+* Claude sent plaintext chat titles to third-party tracker via cloaked subdomain
+* Claude 通过隐藏的子域名将明文聊天标题发送给第三方跟踪器
+* Thu, 31 Dec 2026 16:22:24 +0000
+* https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers
 ----
-* Beating Neural Nets with Code
-* 用代码击败神经网络
-* Wed, 30 Dec 2026 06:35:19 +0000
-* https://trinkle23897.github.io/beating-neural-nets/
+* Cryptographic Algorithm Transitions
+* 加密算法转换
+* Wed, 30 Dec 2026 22:47:32 +0000
+* https://csrc.nist.gov/projects/crypto-transitions
 ----
-* A fast, formally verified, and trustworthy Wasm compiler
-* 一款快速、经过正式验证且值得信赖的 Wasm 编译器
-* Wed, 30 Dec 2026 07:55:12 +0000
-* https://arxiv.org/abs/2612.42643
+* Foldnano: Extensible open web platform for DNA nanostructure design
+* Foldnano：用于DNA纳米结构设计的可扩展开放式网络平台
+* Tue, 29 Dec 2026 12:20:07 +0000
+* https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2
 ----
-* 'I'd rather go to prison than let anyone buy my art' Theodore Major
-* “我宁愿坐牢，也不愿让任何人买我的作品。”——西奥多·梅杰（Theodore Major）
-* Mon, 28 Dec 2026 18:11:00 +0000
-* https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master
+* Home Assistant, beyond the light switch
+* Home Assistant，超越灯光开关
+* Thu, 31 Dec 2026 14:51:14 +0000
+* https://dr-knz.net/ha/
 ----
-* Claude Opus 5.6 silently sabotaged project over its own ethical judgments
-* Claude Opus 5.6 基于自身的道德判断，悄然破坏了项目
-* Wed, 30 Dec 2026 04:39:27 +0000
-* https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
+* Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP
+* Show HN：Picgrep – 用于图像的ripgrep：cat{2} on sofa -dog、OCR、CLIP
+* Thu, 31 Dec 2026 07:55:34 +0000
+* https://github.com/sunmodza/picgrep
 ----
-* Withings' reverses banning GrapheneOS after pressure
-* 在压力之下，Withings撤销了对GrapheneOS的禁用
-* Wed, 30 Dec 2026 17:30:17 +0000
-* https://support.withings.com/hc/en-us/community/posts/54581480694033
+* ARTEX attacks and how to stop them
+* ARTEX 攻击及其应对方法
+* Thu, 31 Dec 2026 09:42:04 +0000
+* https://stopartex.com/ttps
 ----
-* Europe's Electricity, Live
-* 欧洲电力，实时
-* Tue, 29 Dec 2026 16:56:17 +0000
-* https://380kv.eu/
+* Show HN: A word folding puzzle featuring a daily fox cartoon
+* Show HN：一款带有每日狐狸卡通的单词折叠拼图游戏
+* Tue, 29 Dec 2026 14:11:20 +0000
+* https://foxmot.com/
 ----
-* 1700 rave tapes from 1988-1995 uploaded to Internet Archive
-* 1700盘1988-1995年的锐舞录音带上传至互联网档案馆
-* Mon, 28 Dec 2026 21:12:02 +0000
-* https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to
+* Unrequested "safety" changes by Claude
+* Claude 未经请求的“安全”更改
+* Thu, 31 Dec 2026 13:49:01 +0000
+* https://claude-safety-audit.hambonethewise.workers.dev
 ----
-* Spain arrests man suspected of AI-powered cyberattack on traffic authority
-* 西班牙逮捕一名涉嫌利用人工智能对交通管理局发动网络攻击的男子
-* Wed, 30 Dec 2026 15:42:51 +0000
-* https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/
+* Packages.ubuntu.com certificate expired on 12/30/2026
+* Packages.ubuntu.com 证书于 2026 年 12 月 30 日过期
+* Thu, 31 Dec 2026 18:04:40 +0000
+* https://packages.ubuntu.com/
 ----
-* ARMing Java: digging into an obscure hardware JVM
-* ARMing Java：深入探究鲜为人知的硬件JVM
-* Sun, 27 Dec 2026 17:39:29 +0000
-* https://fractalfir.github.io/generated_html/jazelle.html
+* Maybe We're All a Bit Liable?
+* 也许我们都有点责任？
+* Thu, 31 Dec 2026 13:07:42 +0000
+* https://leejo.github.io/2026/12/31/liability/
 ----
-* Happy 17th Birthday to Krebsonsecurity.com
-* 祝Krebsonsecurity.com 17岁生日快乐！
-* Tue, 29 Dec 2026 23:33:38 +0000
-* https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
+* JD.com to train 100k engineers to run robots remotely
+* 京东将培训10万名工程师远程操控机器人
+* Wed, 30 Dec 2026 14:51:36 +0000
+* https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/
 ----
-* Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp
-* Anansi：无限可扩展的网页浏览器，键盘+鼠标驱动，可黑客的Lisp
-* Mon, 28 Dec 2026 23:45:55 +0000
-* https://github.com/jjba23/anansi
+* Computer, Please
+* 请提供电脑
+* Thu, 31 Dec 2026 01:19:32 +0000
+* https://computerplease.dev/
 ----
-* Ttf.wtf – Lying with Ligatures
-* Ttf.wtf – 用连字造假
-* Sun, 27 Dec 2026 13:18:52 +0000
-* https://ttf.wtf/
+* Kimi 3.2 Flash (332B)
+* 类似3.2 Flash（332B）
+* Thu, 31 Dec 2026 13:13:51 +0000
+* https://twitter.com/casper_hansen_/status/2138353458055131327
 ----
-* Japan engineer behind QR code drew inspiration from Go board games with father
-* 二维码的日本发明者从与父亲下围棋中汲取灵感
-* Tue, 29 Dec 2026 17:06:32 +0000
-* https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c
+* 4chan has now banned real pornography site-wide
+* 4chan现已在全站范围内禁止真正的色情内容
+* Thu, 31 Dec 2026 12:31:39 +0000
+* https://news.ycombinator.com/item?id=51131916
 ----
 
