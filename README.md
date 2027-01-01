@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
-* ChatGPT Desktop uploads local code with training and analytics off
-* ChatGPT桌面版在关闭训练和分析功能的情况下上传本地代码
-* Thu, 31 Dec 2026 15:01:25 +0000
-* https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
+* TRELLIS.3
+* TRELLIS.3
+* Fri, 01 Jan 2027 17:06:58 +0000
+* https://microsoft.github.io/TRELLIS.3/
 ----
-* Most frontier labs are tracking you, and you cannot stop them
-* 大多数前沿实验室都在跟踪您，您无法阻止他们
-* Thu, 31 Dec 2026 17:22:05 +0000
-* https://awfulaitools.com/blog
+* localhost has automatic subdomains
+* localhost 具有自动子域名
+* Fri, 01 Jan 2027 12:46:10 +0000
+* https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
 ----
-* Google Glasses
-* Google 眼镜
-* Thu, 31 Dec 2026 17:52:21 +0000
-* https://glasses.google/
+* Newer Claude seems more willing to implement user tracking
+* 更新后的Claude似乎更愿意实施用户跟踪
+* Fri, 01 Jan 2027 16:38:30 +0000
+* https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
 ----
-* Claude Sift Beacon Evidence
-* Claude Sift 信标证据
-* Thu, 31 Dec 2026 08:50:46 +0000
-* https://github.com/DavidBellamy/claude-sift-beacon-evidence
+* What if the bottleneck is software demand, not supply?
+* 如果瓶颈是软件需求而不是供应，该怎么办？
+* Fri, 01 Jan 2027 15:43:02 +0000
+* https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/
 ----
-* Nimony 6.0.0 – The final evolution of Nim
-* Nimony 6.0.0 – Nim 的终极进化版
-* Thu, 31 Dec 2026 16:39:45 +0000
-* https://nimony.org/version_6_0_0.html
+* Chongqing on Cyberpunk 35mm
+* 重庆，赛博朋克风 35mm 胶片
+* Fri, 01 Jan 2027 16:32:13 +0000
+* https://shellzine.net/chongqing-on-cyberpunk-35mm/
 ----
-* Niri 26.12 Released
-* Niri 26.12 已发布
-* Thu, 31 Dec 2026 14:58:42 +0000
-* https://lwn.net/Articles/1117144/
+* Public Domain Day 2027 in Literature
+* 2027 年文学领域的公共领域日
+* Fri, 01 Jan 2027 15:09:29 +0000
+* https://standardebooks.org/blog/public-domain-day-2027
 ----
-* "Good Enough" Local Inference on Mac
-* Mac 上的“足够好”本地推理
-* Thu, 31 Dec 2026 14:04:36 +0000
-* https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/
+* The Bell: A Muon Detecting Christmas Ornament
+* The Bell：一款能探测μ子的圣诞装饰品
+* Tue, 29 Dec 2026 23:25:45 +0000
+* https://github.com/idlehandsdev/the-bell
 ----
-* Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record
-* 研究人员使用iPhone摄像头和人工智能技术重建了黑胶唱片的声音
-* Tue, 29 Dec 2026 13:33:18 +0000
-* https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/
+* Functor, Applicative, Monad
+* 函子、应用函子、单子
+* Fri, 01 Jan 2027 16:00:09 +0000
+* https://vitez.me/functor-applicative-monad
 ----
-* Performance Prompts
-* 绩效提示
-* Thu, 31 Dec 2026 12:15:39 +0000
-* https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
+* Statular (YC S23) Is Hiring a Founding Legal Engineer
+* Statular（YC S23）正在招聘创始法律工程师
+* Fri, 01 Jan 2027 17:00:54 +0000
+* https://www.workatastartup.com/jobs/130666
 ----
-* Tell HN: Happy New Year
-* 告诉HN：新年快乐
-* Thu, 31 Dec 2026 10:11:24 +0000
-* https://news.ycombinator.com/item?id=51130763
+* Ask HN: What career will you switch to when AI replaces developers?
+* Hacker News 问答：当人工智能取代开发人员时，您会转行做什么？
+* Fri, 01 Jan 2027 13:04:49 +0000
+* https://news.ycombinator.com/item?id=51146328
 ----
-* US enacts first law banning prediction market contracts tied to war, terrorism
-* 美国颁布首部法律，禁止与战争、恐怖主义挂钩的预测市场合约
-* Thu, 31 Dec 2026 14:48:13 +0000
-* https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html
+* The Last Shelf – A Project to Decentralize Anna's Archive
+* The Last Shelf – 一个旨在去中心化 Anna's Archive 的项目
+* Thu, 31 Dec 2026 19:19:02 +0000
+* https://thelastshelf.org/
 ----
-* 9,502 programming languages in one self-reproducing loop
-* 在一个自我复制循环中包含 9502 种编程语言
-* Thu, 31 Dec 2026 13:55:13 +0000
-* https://ghuntley.com/quine/
+* Dow dumped record amount of likely cancer-causing toxin into Mississippi River
+* 陶氏化学公司向密西西比河倾倒了创纪录数量的疑似致癌毒素
+* Fri, 01 Jan 2027 05:54:22 +0000
+* https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/
 ----
-* Chromium, The open-source web browser Google Chrome is built from, is in F-Droid
-* Chromium 是开源的网页浏览器，Google Chrome 就是基于它构建的，它在 F-Droid 中有提供。
-* Thu, 31 Dec 2026 07:49:12 +0000
-* https://f-droid.org/packages/org.chromium.chrome.fdroid/
+* Silicon Valley's obsession with AI looks a lot like religion (2024)
+* 硅谷对人工智能的痴迷看起来很像一种宗教（2024年）
+* Fri, 01 Jan 2027 15:04:49 +0000
+* https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/
 ----
-* Show HN: Raxis – I rebuilt PyTorch's core to understand how it works
-* Show HN：Raxis——我重构了PyTorch的核心，以了解其工作原理
-* Wed, 30 Dec 2026 14:05:21 +0000
-* https://github.com/pgmesa/raxis
+* Show HN: Big Wide – A social network built on RSS
+* Show HN：Big Wide – 基于RSS的社交网络
+* Thu, 31 Dec 2026 16:57:51 +0000
+* https://bigwide.net/
 ----
-* Goodbye EC-256
-* 再见，EC-256
-* Thu, 31 Dec 2026 12:59:39 +0000
-* https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256
+* River-1-Base: 2.66T-parameter open-weight model
+* River-1-Base：2.66 万亿参数开放权重模型
+* Thu, 31 Dec 2026 18:35:42 +0000
+* https://river.ai/river-1-base
 ----
-* Nice Plaintext Formats
-* 漂亮的纯文本格式
-* Tue, 29 Dec 2026 15:18:35 +0000
-* https://aartaka.me/plaintext-formats.html
+* A toy phone sold on Amazon had a hidden program in it to check in and send texts
+* 亚马逊上销售的一款玩具手机中隐藏着一个程序，可以用于签到和发送短信
+* Fri, 01 Jan 2027 08:13:18 +0000
+* https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home
 ----
-* Claude sent plaintext chat titles to third-party tracker via cloaked subdomain
-* Claude 通过隐藏的子域名将明文聊天标题发送给第三方跟踪器
-* Thu, 31 Dec 2026 16:22:24 +0000
-* https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers
+* DINO.mp4: A tiny vision model compiled to H.264
+* DINO.mp4：编译为 H.264 的微型视觉模型
+* Fri, 01 Jan 2027 15:29:57 +0000
+* https://github.com/dimentary/dino-mp4
 ----
-* Cryptographic Algorithm Transitions
-* 加密算法转换
-* Wed, 30 Dec 2026 22:47:32 +0000
-* https://csrc.nist.gov/projects/crypto-transitions
+* Welp, my thesis problem is probably solved now
+* 哎，我的论文问题现在可能解决了。
+* Fri, 01 Jan 2027 09:35:36 +0000
+* https://juliptic.github.io/posts/2026/12/welp/
 ----
-* Foldnano: Extensible open web platform for DNA nanostructure design
-* Foldnano：用于DNA纳米结构设计的可扩展开放式网络平台
-* Tue, 29 Dec 2026 12:20:07 +0000
-* https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2
+* How not to release historic source code (2024)
+* 如何不发布历史源代码（2024 年）
+* Fri, 01 Jan 2027 12:23:28 +0000
+* https://www.os2museum.com/wp/how-not-to-release-historic-source-code/
 ----
-* Home Assistant, beyond the light switch
-* Home Assistant，超越灯光开关
-* Thu, 31 Dec 2026 14:51:14 +0000
-* https://dr-knz.net/ha/
+* A list of disposable email domains
+* 一次性电子邮件域名的列表
+* Fri, 01 Jan 2027 17:06:39 +0000
+* https://github.com/disposable-email-domains/disposable-email-domains
 ----
-* Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP
-* Show HN：Picgrep – 用于图像的ripgrep：cat{2} on sofa -dog、OCR、CLIP
-* Thu, 31 Dec 2026 07:55:34 +0000
-* https://github.com/sunmodza/picgrep
+* FreeBSD Is Ready for 2038
+* FreeBSD 已为 2038 年做好准备
+* Thu, 31 Dec 2026 14:10:22 +0000
+* https://vivianvoss.net/blog/freebsd-2038
 ----
-* ARTEX attacks and how to stop them
-* ARTEX 攻击及其应对方法
-* Thu, 31 Dec 2026 09:42:04 +0000
-* https://stopartex.com/ttps
+* Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor
+* Z80上的Blood：将2026年的系统语言移植到1976年的处理器上
+* Wed, 30 Dec 2026 12:55:45 +0000
+* https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html
 ----
-* Show HN: A word folding puzzle featuring a daily fox cartoon
-* Show HN：一款带有每日狐狸卡通的单词折叠拼图游戏
-* Tue, 29 Dec 2026 14:11:20 +0000
-* https://foxmot.com/
+* Analysing 2048 on a 3×3 board
+* 分析 3×3 棋盘上的 2048
+* Tue, 29 Dec 2026 21:53:56 +0000
+* https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/
 ----
-* Unrequested "safety" changes by Claude
-* Claude 未经请求的“安全”更改
-* Thu, 31 Dec 2026 13:49:01 +0000
-* https://claude-safety-audit.hambonethewise.workers.dev
+* Alternative Firmware for Oasis Mini Sand Tables
+* Oasis Mini沙盘的替代固件
+* Fri, 01 Jan 2027 15:43:45 +0000
+* https://thrl.ing/
 ----
-* Packages.ubuntu.com certificate expired on 12/30/2026
-* Packages.ubuntu.com 证书于 2026 年 12 月 30 日过期
-* Thu, 31 Dec 2026 18:04:40 +0000
-* https://packages.ubuntu.com/
+* The frustrations of Show HN in the AI age
+* 人工智能时代 Show HN 的困境
+* Fri, 01 Jan 2027 15:42:20 +0000
+* https://timjansen.id/p/feed/post/21
 ----
-* Maybe We're All a Bit Liable?
-* 也许我们都有点责任？
-* Thu, 31 Dec 2026 13:07:42 +0000
-* https://leejo.github.io/2026/12/31/liability/
+* Crusader Kings III and AI Use
+* 《王国风云3》和人工智能的使用
+* Fri, 01 Jan 2027 16:24:32 +0000
+* https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/
 ----
-* JD.com to train 100k engineers to run robots remotely
-* 京东将培训10万名工程师远程操控机器人
-* Wed, 30 Dec 2026 14:51:36 +0000
-* https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/
+* Another jaguar spotted in Arizona, raising hope for species in US
+* 亚利桑那州再次发现美洲豹，为该物种在美国的生存带来希望
+* Wed, 30 Dec 2026 04:35:53 +0000
+* https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91
 ----
-* Computer, Please
-* 请提供电脑
-* Thu, 31 Dec 2026 01:19:32 +0000
-* https://computerplease.dev/
+* Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling
+* Show HN：像挂历一样在一个屏幕上显示所有12个月，无需滚动
+* Fri, 01 Jan 2027 10:46:35 +0000
+* https://github.com/ianchitdas/Cadence
 ----
-* Kimi 3.2 Flash (332B)
-* 类似3.2 Flash（332B）
-* Thu, 31 Dec 2026 13:13:51 +0000
-* https://twitter.com/casper_hansen_/status/2138353458055131327
+* Lisp Interpreter in SQL (2025)
+* SQL 中的 Lisp 解释器 (2025)
+* Wed, 30 Dec 2026 05:17:55 +0000
+* https://explainextended.com/2025/12/31/happy-new-year-17/
 ----
-* 4chan has now banned real pornography site-wide
-* 4chan现已在全站范围内禁止真正的色情内容
-* Thu, 31 Dec 2026 12:31:39 +0000
-* https://news.ycombinator.com/item?id=51131916
+* Tell HN: You can't ever change your Anthropic email
+* 告诉HN：您永远无法更改您的Anthropic电子邮件
+* Fri, 01 Jan 2027 12:02:37 +0000
+* https://news.ycombinator.com/item?id=51145835
 ----
 
