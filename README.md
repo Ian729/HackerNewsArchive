@@ -2,154 +2,154 @@
 Auto HackerNews and Translate
 
 ## HackerNews
+* CoMaps release 2026.12.27 – Indoor maps
+* CoMaps 2026.12.27 版本 – 室内地图
+* Sat, 02 Jan 2027 13:29:44 +0000
+* https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/
+----
+* 3D cutaway of the USS Enterprise (NCC-1701-D)
+* 联邦星舰企业号（NCC-1701-D）的 3D 剖视图
+* Sat, 02 Jan 2027 12:08:03 +0000
+* https://42-decks.vercel.app/
+----
+* Old Dell Optiplex running 27B model at 15 tps
+* 运行 27B 型号的旧款 Dell Optiplex，15 tps
+* Sat, 02 Jan 2027 15:19:13 +0000
+* https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/
+----
+* France Wants More ID Checks. Its ID Agency Just Got Hacked. Again
+* 法国希望加强身份核验。其身份证件签发机构刚刚又被黑客入侵了。
+* Sat, 02 Jan 2027 15:42:35 +0000
+* https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks
+----
+* Stewart Brand has died
+* 斯图尔特·布兰德去世了
+* Sat, 02 Jan 2027 02:42:33 +0000
+* https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html
+----
+* Blood language: More sweat and tears than proper benchmarking
+* 血泪教训：流的汗水和泪水比正规的对标多得多
+* Sat, 02 Jan 2027 05:49:21 +0000
+* https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1
+----
+* Amazon loads its lorries onto trains to cross the Alps
+* 亚马逊将卡车装上火车，以穿越阿尔卑斯山
+* Wed, 30 Dec 2026 22:20:21 +0000
+* https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/
+----
+* Secret Messages in the New York Times
+* 《纽约时报》中的秘密信息
+* Sat, 02 Jan 2027 16:34:03 +0000
+* https://glthr.com/secret-messages-in-the-new-york-times
+----
+* Toronto Subway (Typeface)
+* 多伦多地铁（字体）
+* Wed, 30 Dec 2026 20:33:37 +0000
+* https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)
+----
+* AI doesn't seem to have lifted productivity
+* 人工智能似乎并没有提高生产力
+* Sat, 02 Jan 2027 16:32:42 +0000
+* https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity
+----
+* Ask HN: What tools are you using to avoid AI lock in?
+* 向HN提问：您使用哪些工具来避免陷入AI锁定？
+* Fri, 01 Jan 2027 14:12:19 +0000
+* https://news.ycombinator.com/item?id=51147014
+----
+* Maple Mono 8: open-source rounded monospace font with variable weight
+* Maple Mono 8：开源圆角等宽字体，支持可变粗细
+* Sat, 02 Jan 2027 08:15:53 +0000
+* https://font.subf.dev/?v=8
+----
+* I don't get the 'Weight-Space Programming' hype
+* 我不明白“体重空间编程”的炒作
+* Sat, 02 Jan 2027 14:31:53 +0000
+* https://char.lt/blog/2027/01/on-weight-space-programming/
+----
+* CP/M 2.2 on Physical Hardware
+* 物理硬件上的 CP/M 2.2
+* Sat, 02 Jan 2027 14:10:34 +0000
+* https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html
+----
+* StarCraft Ghost Full Game Restored (Mostly)
+* 《星际争霸：幽灵》完整版游戏已（基本）恢复
+* Sat, 02 Jan 2027 04:13:42 +0000
+* https://ghost.hack.build
+----
+* My 250-kilowatt home radar system
+* 我的250千瓦家用雷达系统
+* Wed, 30 Dec 2026 23:56:19 +0000
+* https://beala.substack.com/p/my-250-kilowatt-home-radar-system
+----
+* Show HN: Japanese Bug Fights but it's just a signed distance field
+* Show HN：日本甲虫格斗，但它只是一个有符号距离场
+* Wed, 30 Dec 2026 15:30:57 +0000
+* https://hellojomp.com/sdf/
+----
+* 3D printing: How we print our own server parts
+* 3D 打印：我们如何打印自己的服务器部件
+* Wed, 30 Dec 2026 18:55:50 +0000
+* https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/
+----
+* Fonts Can Do What?
+* 字体能做什么？
+* Wed, 30 Dec 2026 16:18:18 +0000
+* https://techiavellian.com/fonts-can-do-what
+----
+* Anthropic Apologizes for Sharing Claude Chat and Location Data
+* Anthropic就分享Claude聊天记录和位置数据一事致歉
+* Sat, 02 Jan 2027 15:07:19 +0000
+* https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data
+----
+* 2026 in LLMs: The year of tools in a loop
+* 2026年的大语言模型：工具循环的一年
+* Sat, 02 Jan 2027 01:14:47 +0000
+* https://simonwillison.net/2027/Jan/1/2026-in-llms/
+----
+* Evolution as Puppeteer
+* 作为木偶操纵者的进化
+* Thu, 31 Dec 2026 14:00:09 +0000
+* https://www.asimov.press/p/evolution-puppet
+----
 * TRELLIS.3
 * TRELLIS.3
 * Fri, 01 Jan 2027 17:06:58 +0000
 * https://microsoft.github.io/TRELLIS.3/
 ----
-* localhost has automatic subdomains
-* localhost 具有自动子域名
-* Fri, 01 Jan 2027 12:46:10 +0000
-* https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
+* Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work
+* Grok 使用条款主张对您的作品拥有不可撤销的使用、复制和再分发权利
+* Fri, 01 Jan 2027 21:44:14 +0000
+* https://spacexsi.com/legal/terms-of-service
 ----
-* Newer Claude seems more willing to implement user tracking
-* 更新后的Claude似乎更愿意实施用户跟踪
-* Fri, 01 Jan 2027 16:38:30 +0000
-* https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
+* How to Turn Off Smart TV Snooping Features
+* 如何关闭智能电视的窥探功能
+* Sat, 02 Jan 2027 15:54:16 +0000
+* https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/
+----
+* How many hours does it take to make a friend?
+* 交一个朋友需要多少小时？
+* Thu, 31 Dec 2026 09:24:37 +0000
+* https://journals.sagepub.com/doi/epub/10.1177/0265407518761225
 ----
 * What if the bottleneck is software demand, not supply?
 * 如果瓶颈是软件需求而不是供应，该怎么办？
 * Fri, 01 Jan 2027 15:43:02 +0000
 * https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/
 ----
-* Chongqing on Cyberpunk 35mm
-* 重庆，赛博朋克风 35mm 胶片
-* Fri, 01 Jan 2027 16:32:13 +0000
-* https://shellzine.net/chongqing-on-cyberpunk-35mm/
+* Vim flaw allows Linux, macOS command execution when opening files
+* Vim漏洞导致在打开文件时可执行Linux、macOS命令
+* Mon, 28 Dec 2026 19:09:21 +0000
+* https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh
 ----
-* Public Domain Day 2027 in Literature
-* 2027 年文学领域的公共领域日
-* Fri, 01 Jan 2027 15:09:29 +0000
-* https://standardebooks.org/blog/public-domain-day-2027
-----
-* The Bell: A Muon Detecting Christmas Ornament
-* The Bell：一款能探测μ子的圣诞装饰品
-* Tue, 29 Dec 2026 23:25:45 +0000
-* https://github.com/idlehandsdev/the-bell
-----
-* Functor, Applicative, Monad
-* 函子、应用函子、单子
-* Fri, 01 Jan 2027 16:00:09 +0000
-* https://vitez.me/functor-applicative-monad
-----
-* Statular (YC S23) Is Hiring a Founding Legal Engineer
-* Statular（YC S23）正在招聘创始法律工程师
-* Fri, 01 Jan 2027 17:00:54 +0000
-* https://www.workatastartup.com/jobs/130666
-----
-* Ask HN: What career will you switch to when AI replaces developers?
-* Hacker News 问答：当人工智能取代开发人员时，您会转行做什么？
-* Fri, 01 Jan 2027 13:04:49 +0000
-* https://news.ycombinator.com/item?id=51146328
-----
-* The Last Shelf – A Project to Decentralize Anna's Archive
-* The Last Shelf – 一个旨在去中心化 Anna's Archive 的项目
-* Thu, 31 Dec 2026 19:19:02 +0000
-* https://thelastshelf.org/
-----
-* Dow dumped record amount of likely cancer-causing toxin into Mississippi River
-* 陶氏化学公司向密西西比河倾倒了创纪录数量的疑似致癌毒素
-* Fri, 01 Jan 2027 05:54:22 +0000
-* https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/
-----
-* Silicon Valley's obsession with AI looks a lot like religion (2024)
-* 硅谷对人工智能的痴迷看起来很像一种宗教（2024年）
-* Fri, 01 Jan 2027 15:04:49 +0000
-* https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/
-----
-* Show HN: Big Wide – A social network built on RSS
-* Show HN：Big Wide – 基于RSS的社交网络
-* Thu, 31 Dec 2026 16:57:51 +0000
-* https://bigwide.net/
+* Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer
+* Show HN：OoOpsie – 无序流水线模拟器和交互式浏览器
+* Fri, 01 Jan 2027 13:29:19 +0000
+* https://ooopsie.dev/
 ----
 * River-1-Base: 2.66T-parameter open-weight model
 * River-1-Base：2.66 万亿参数开放权重模型
 * Thu, 31 Dec 2026 18:35:42 +0000
 * https://river.ai/river-1-base
-----
-* A toy phone sold on Amazon had a hidden program in it to check in and send texts
-* 亚马逊上销售的一款玩具手机中隐藏着一个程序，可以用于签到和发送短信
-* Fri, 01 Jan 2027 08:13:18 +0000
-* https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home
-----
-* DINO.mp4: A tiny vision model compiled to H.264
-* DINO.mp4：编译为 H.264 的微型视觉模型
-* Fri, 01 Jan 2027 15:29:57 +0000
-* https://github.com/dimentary/dino-mp4
-----
-* Welp, my thesis problem is probably solved now
-* 哎，我的论文问题现在可能解决了。
-* Fri, 01 Jan 2027 09:35:36 +0000
-* https://juliptic.github.io/posts/2026/12/welp/
-----
-* How not to release historic source code (2024)
-* 如何不发布历史源代码（2024 年）
-* Fri, 01 Jan 2027 12:23:28 +0000
-* https://www.os2museum.com/wp/how-not-to-release-historic-source-code/
-----
-* A list of disposable email domains
-* 一次性电子邮件域名的列表
-* Fri, 01 Jan 2027 17:06:39 +0000
-* https://github.com/disposable-email-domains/disposable-email-domains
-----
-* FreeBSD Is Ready for 2038
-* FreeBSD 已为 2038 年做好准备
-* Thu, 31 Dec 2026 14:10:22 +0000
-* https://vivianvoss.net/blog/freebsd-2038
-----
-* Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor
-* Z80上的Blood：将2026年的系统语言移植到1976年的处理器上
-* Wed, 30 Dec 2026 12:55:45 +0000
-* https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html
-----
-* Analysing 2048 on a 3×3 board
-* 分析 3×3 棋盘上的 2048
-* Tue, 29 Dec 2026 21:53:56 +0000
-* https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/
-----
-* Alternative Firmware for Oasis Mini Sand Tables
-* Oasis Mini沙盘的替代固件
-* Fri, 01 Jan 2027 15:43:45 +0000
-* https://thrl.ing/
-----
-* The frustrations of Show HN in the AI age
-* 人工智能时代 Show HN 的困境
-* Fri, 01 Jan 2027 15:42:20 +0000
-* https://timjansen.id/p/feed/post/21
-----
-* Crusader Kings III and AI Use
-* 《王国风云3》和人工智能的使用
-* Fri, 01 Jan 2027 16:24:32 +0000
-* https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/
-----
-* Another jaguar spotted in Arizona, raising hope for species in US
-* 亚利桑那州再次发现美洲豹，为该物种在美国的生存带来希望
-* Wed, 30 Dec 2026 04:35:53 +0000
-* https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91
-----
-* Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling
-* Show HN：像挂历一样在一个屏幕上显示所有12个月，无需滚动
-* Fri, 01 Jan 2027 10:46:35 +0000
-* https://github.com/ianchitdas/Cadence
-----
-* Lisp Interpreter in SQL (2025)
-* SQL 中的 Lisp 解释器 (2025)
-* Wed, 30 Dec 2026 05:17:55 +0000
-* https://explainextended.com/2025/12/31/happy-new-year-17/
-----
-* Tell HN: You can't ever change your Anthropic email
-* 告诉HN：您永远无法更改您的Anthropic电子邮件
-* Fri, 01 Jan 2027 12:02:37 +0000
-* https://news.ycombinator.com/item?id=51145835
 ----
 
